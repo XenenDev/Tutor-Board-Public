@@ -1,0 +1,403 @@
+[
+    {
+        "question": "If you could change one thing about the education system, what would it be and why?",
+        "category": "Education",
+        "id": "deep_001"
+    },
+    {
+        "question": "Is it more important to be kind or to be honest when the two conflict?",
+        "category": "Ethics",
+        "id": "deep_002"
+    },
+    {
+        "question": "What responsibility do we have to future generations?",
+        "category": "Philosophy",
+        "id": "deep_003"
+    },
+    {
+        "question": "Should social media platforms be responsible for the mental health of their users?",
+        "category": "Society",
+        "id": "deep_004"
+    },
+    {
+        "question": "If artificial intelligence becomes more intelligent than humans, what should our relationship with it be?",
+        "category": "Future",
+        "id": "deep_005"
+    },
+    {
+        "question": "Is it possible to be truly objective, or are we all biased by our experiences?",
+        "category": "Philosophy",
+        "id": "deep_006"
+    },
+    {
+        "question": "What is the difference between being educated and being intelligent?",
+        "category": "Education",
+        "id": "deep_007"
+    },
+    {
+        "question": "Should we prioritize individual freedom or collective well-being when they conflict?",
+        "category": "Ethics",
+        "id": "deep_008"
+    },
+    {
+        "question": "How will human connection change as we become more digitally connected?",
+        "category": "Society",
+        "id": "deep_009"
+    },
+    {
+        "question": "If you could know the exact date of your death, would you want to know?",
+        "category": "Philosophy",
+        "id": "deep_010"
+    },
+    {
+        "question": "Is competition in schools beneficial or harmful to learning?",
+        "category": "Education",
+        "id": "deep_011"
+    },
+    {
+        "question": "What does it mean to live a meaningful life?",
+        "category": "Philosophy",
+        "id": "deep_012"
+    },
+    {
+        "question": "Should we judge historical figures by today's moral standards?",
+        "category": "Ethics",
+        "id": "deep_013"
+    },
+    {
+        "question": "How might climate change reshape human society in the next 50 years?",
+        "category": "Future",
+        "id": "deep_014"
+    },
+    {
+        "question": "Is privacy a fundamental human right in the digital age?",
+        "category": "Society",
+        "id": "deep_015"
+    },
+    {
+        "question": "If you could have any superpower, but it came with a significant personal cost, what would it be?",
+        "category": "Personal",
+        "id": "deep_016"
+    },
+    {
+        "question": "Do you think technology brings us closer together or further apart?",
+        "category": "Technology",
+        "id": "deep_017"
+    },
+    {
+        "question": "What is the most important lesson you have learned from a mistake?",
+        "category": "Personal",
+        "id": "deep_018"
+    },
+    {
+        "question": "If you could travel to any point in history, where and when would you go and why?",
+        "category": "History",
+        "id": "deep_019"
+    },
+    {
+        "question": "What do you think is the biggest challenge facing your generation?",
+        "category": "Society",
+        "id": "deep_020"
+    },
+    {
+        "question": "Is it better to be a big fish in a small pond or a small fish in a big pond?",
+        "category": "Personal",
+        "id": "deep_021"
+    },
+    {
+        "question": "How should we balance the need for security with the right to freedom?",
+        "category": "Ethics",
+        "id": "deep_022"
+    },
+    {
+        "question": "What role does art play in society?",
+        "category": "Culture",
+        "id": "deep_023"
+    },
+    {
+        "question": "If you could design a school of the future, what would it look like?",
+        "category": "Education",
+        "id": "deep_024"
+    },
+    {
+        "question": "What scientific discovery would most benefit humanity?",
+        "category": "Science",
+        "id": "deep_025"
+    },
+    {
+        "question": "Do you believe in fate, or do you think we create our own destiny?",
+        "category": "Philosophy",
+        "id": "deep_026"
+    },
+    {
+        "question": "How can we create a more inclusive and equitable society?",
+        "category": "Society",
+        "id": "deep_027"
+    },
+    {
+        "question": "What impact will automation have on the job market?",
+        "category": "Future",
+        "id": "deep_028"
+    },
+    {
+        "question": "What is the value of failure?",
+        "category": "Personal",
+        "id": "deep_029"
+    },
+    {
+        "question": "Should there be limits to freedom of speech?",
+        "category": "Ethics",
+        "id": "deep_030"
+    }
+        ,
+        {
+            "question": "What does success mean to you, and how has that definition changed over time?",
+            "category": "Personal",
+            "id": "deep_031"
+        },
+        {
+            "question": "Should scientific research ever be restricted for ethical reasons? If so, how?",
+            "category": "Ethics",
+            "id": "deep_032"
+        },
+        {
+            "question": "How much control do we truly have over our lives?",
+            "category": "Philosophy",
+            "id": "deep_033"
+        },
+        {
+            "question": "What responsibilities come with free speech in an online world?",
+            "category": "Society",
+            "id": "deep_034"
+        },
+        {
+            "question": "Could universal basic income improve society, or create new problems?",
+            "category": "Society",
+            "id": "deep_035"
+        },
+        {
+            "question": "Is ignorance ever bliss?",
+            "category": "Philosophy",
+            "id": "deep_036"
+        },
+        {
+            "question": "How should schools assess learning beyond exams?",
+            "category": "Education",
+            "id": "deep_037"
+        },
+        {
+            "question": "What makes a community feel like home?",
+            "category": "Society",
+            "id": "deep_038"
+        },
+        {
+            "question": "Are humans inherently good, bad, or shaped by context?",
+            "category": "Philosophy",
+            "id": "deep_039"
+        },
+        {
+            "question": "What should be the limits of surveillance by governments and companies?",
+            "category": "Society",
+            "id": "deep_040"
+        },
+        {
+            "question": "How do you decide which traditions to keep and which to change?",
+            "category": "Culture",
+            "id": "deep_041"
+        },
+        {
+            "question": "When is it right to break a rule?",
+            "category": "Ethics",
+            "id": "deep_042"
+        },
+        {
+            "question": "Will space colonization make humanity safer or more divided?",
+            "category": "Future",
+            "id": "deep_043"
+        },
+        {
+            "question": "What role should failure play in education?",
+            "category": "Education",
+            "id": "deep_044"
+        },
+        {
+            "question": "Can empathy be taught?",
+            "category": "Education",
+            "id": "deep_045"
+        },
+        {
+            "question": "What does it mean to think critically?",
+            "category": "Education",
+            "id": "deep_046"
+        },
+        {
+            "question": "How do power and privilege shape opportunity?",
+            "category": "Society",
+            "id": "deep_047"
+        },
+        {
+            "question": "What would a truly sustainable lifestyle look like?",
+            "category": "Future",
+            "id": "deep_048"
+        },
+        {
+            "question": "How should we use AI in decision-making that affects people's lives?",
+            "category": "Technology",
+            "id": "deep_049"
+        },
+        {
+            "question": "Is it more important to be right or to be kind in leadership?",
+            "category": "Ethics",
+            "id": "deep_050"
+        },
+        {
+            "question": "What makes an identity 'authentic' in a world of performance?",
+            "category": "Philosophy",
+            "id": "deep_051"
+        },
+        {
+            "question": "How do you balance ambition with contentment?",
+            "category": "Personal",
+            "id": "deep_052"
+        },
+        {
+            "question": "What does justice require: equality, equity, or something else?",
+            "category": "Ethics",
+            "id": "deep_053"
+        },
+        {
+            "question": "How would you redesign a city for people, not cars?",
+            "category": "Society",
+            "id": "deep_054"
+        },
+        {
+            "question": "What is something you believe that most people disagree with?",
+            "category": "Personal",
+            "id": "deep_055"
+        },
+        {
+            "question": "How should we measure progress as a society?",
+            "category": "Society",
+            "id": "deep_056"
+        },
+        {
+            "question": "What risks are worth taking?",
+            "category": "Personal",
+            "id": "deep_057"
+        },
+        {
+            "question": "Where do you find meaning during difficult times?",
+            "category": "Personal",
+            "id": "deep_058"
+        },
+        {
+            "question": "What is the purpose of art in an age of algorithms?",
+            "category": "Culture",
+            "id": "deep_059"
+        },
+        {
+            "question": "Should voting be mandatory?",
+            "category": "Society",
+            "id": "deep_060"
+        },
+        {
+            "question": "What would you do differently if you knew you could not fail?",
+            "category": "Personal",
+            "id": "deep_061"
+        },
+        {
+            "question": "How can we disagree better?",
+            "category": "Society",
+            "id": "deep_062"
+        },
+        {
+            "question": "Is there such a thing as objective truth?",
+            "category": "Philosophy",
+            "id": "deep_063"
+        },
+        {
+            "question": "What are the trade-offs of convenience?",
+            "category": "Technology",
+            "id": "deep_064"
+        },
+        {
+            "question": "What is the most important problem no one is talking about?",
+            "category": "Society",
+            "id": "deep_065"
+        },
+        {
+            "question": "How much privacy would you give up for a better service?",
+            "category": "Technology",
+            "id": "deep_066"
+        },
+        {
+            "question": "What is a good life in the digital age?",
+            "category": "Philosophy",
+            "id": "deep_067"
+        },
+        {
+            "question": "How should history be taught to be both honest and unifying?",
+            "category": "History",
+            "id": "deep_068"
+        },
+        {
+            "question": "What do we owe to animals and the natural world?",
+            "category": "Ethics",
+            "id": "deep_069"
+        },
+        {
+            "question": "How do stories shape what we believe?",
+            "category": "Culture",
+            "id": "deep_070"
+        },
+        {
+            "question": "Should students have a say in how schools are run?",
+            "category": "Education",
+            "id": "deep_071"
+        },
+        {
+            "question": "What is the line between persuasion and manipulation?",
+            "category": "Ethics",
+            "id": "deep_072"
+        },
+        {
+            "question": "How will climate migration change culture and politics?",
+            "category": "Future",
+            "id": "deep_073"
+        },
+        {
+            "question": "What is something you changed your mind about and why?",
+            "category": "Personal",
+            "id": "deep_074"
+        },
+        {
+            "question": "What makes friendship endure?",
+            "category": "Personal",
+            "id": "deep_075"
+        },
+        {
+            "question": "Should science prioritize curing disease or enhancing humans?",
+            "category": "Science",
+            "id": "deep_076"
+        },
+        {
+            "question": "How can technology reduce—not widen—inequality?",
+            "category": "Technology",
+            "id": "deep_077"
+        },
+        {
+            "question": "What does forgiveness mean, and who is it for?",
+            "category": "Philosophy",
+            "id": "deep_078"
+        },
+        {
+            "question": "Do rights come with duties? Which ones?",
+            "category": "Ethics",
+            "id": "deep_079"
+        },
+        {
+            "question": "What would you teach everyone in the world if you could?",
+            "category": "Education",
+            "id": "deep_080"
+        }
+    ]

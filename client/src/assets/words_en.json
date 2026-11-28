@@ -1,0 +1,2312 @@
+[
+    {
+        "word": "ephemeral",
+        "meaning": "Lasting for a very short time.",
+        "example": "The beauty of the sunset was ephemeral, fading away within moments."
+    },
+    {
+        "word": "serendipity",
+        "meaning": "The occurrence of events by chance in a happy or beneficial way.",
+        "example": "Finding that quaint little caf\u00e9 on our walk was pure serendipity."
+    },
+    {
+        "word": "quixotic",
+        "meaning": "Exceedingly idealistic; unrealistic and impractical in pursuit of ideals.",
+        "example": "His quixotic dreams of saving the world often led him to overlook the more immediate issues in his community."
+    },
+    {
+        "word": "conundrum",
+        "meaning": "a confusing and difficult problem or question.",
+        "example": "The students faced a conundrum when they were tasked with solving the ethical implications of artificial intelligence."
+    },
+    {
+        "word": "ascertain",
+        "meaning": "To find out or discover something with certainty, often through examination or inquiry.",
+        "example": "The researchers conducted a series of experiments to ascertain the relationship between the variable factors."
+    },
+    {
+        "word": "perspicuous",
+        "meaning": "Clearly expressed and easily understood; lucid in meaning",
+        "example": "The professor's perspicuous explanation of the concept ensured that all the students grasped the material swiftly."
+    },
+    {
+        "word": "acrimonious",
+        "meaning": "Having an angry and bitter tone, often in speech or debate.",
+        "example": "The meeting ended in an acrimonious argument that left everyone feeling uneasy."
+    },
+    {
+        "word": "eclectic",
+        "meaning": "Deriving ideas, style, or taste from a broad and diverse range of sources.",
+        "example": "The professor's eclectic approach to teaching literature drew from numerous genres and historical periods, engaging students with its diversity."
+    },
+    {
+        "word": "cogent",
+        "meaning": "Clear, logical, and convincing in argument or presentation.",
+        "example": "The lawyer presented a cogent case that persuaded the jury to acquit her client."
+    },
+    {
+        "word": "obfuscate",
+        "meaning": "To deliberately make something unclear or difficult to understand.",
+        "example": "The politician attempted to obfuscate the truth during the debate, leaving the audience confused about his actual stance."
+    },
+    {
+        "word": "ubiquitous",
+        "meaning": "Present, appearing, or found everywhere.",
+        "example": "The use of smartphones has become ubiquitous in modern society, influencing communication and access to information."
+    },
+    {
+        "word": "equanimity",
+        "meaning": "Mental calmness, composure, and evenness of temper, especially in difficult situations.",
+        "example": "Despite the mounting pressure during the final exam, she maintained her equanimity, which allowed her to perform exceptionally well."
+    },
+    {
+        "word": "immutable",
+        "meaning": "Unchanging over time or unable to be changed.",
+        "example": "Despite the rapid technological advancements, some fundamental human rights remain immutable."
+    },
+    {
+        "word": "ineffable",
+        "meaning": "Incapable of being expressed in words; too great or extreme to be described.",
+        "example": "The beauty of the sunset was ineffable, leaving the spectators in a reverent silence."
+    },
+    {
+        "word": "pecuniary",
+        "meaning": "Relating to or consisting of money or financial matters.",
+        "example": "The pecuniary interests of the board members were scrutinized to prevent any conflicts of interest."
+    },
+    {
+        "word": "ameliorate",
+        "meaning": "to make a situation better or improve a condition.",
+        "example": "The new policies were designed to ameliorate the impact of poverty on the community."
+    },
+    {
+        "word": "sycophant",
+        "meaning": "A person who acts obsequiously toward someone important in order to gain advantage; a servile flatterer.",
+        "example": "The manager surrounded himself with sycophants who were eager to praise his every decision."
+    },
+    {
+        "word": "omnipotent",
+        "meaning": "Having unlimited power or authority.",
+        "example": "Throughout history, various cultures have worshipped deities they believed to be omnipotent."
+    },
+    {
+        "word": "facetious",
+        "meaning": "Treating serious issues with deliberately inappropriate humour.",
+        "example": "His facetious remarks during the meeting were not appreciated by the chairman."
+    },
+    {
+        "word": "tenacity",
+        "meaning": "The quality of being determined and persistent in purpose or action.",
+        "example": "Her tenacity in pursuing her research project led to groundbreaking discoveries that impressed her peers."
+    },
+    {
+        "word": "dauntless",
+        "meaning": "Showing fearlessness and determination.",
+        "example": "Her dauntless spirit inspired others to pursue their dreams, regardless of the obstacles that lay ahead."
+    },
+    {
+        "word": "aesthetic",
+        "meaning": "Concerned with beauty or the appreciation of beauty.",
+        "example": "The aesthetic qualities of the painting captivated viewers with its vibrant colours and intricate details."
+    },
+    {
+        "word": "vicissitude",
+        "meaning": "A change of circumstances or fortune, typically one that is unwelcome or unpleasant.",
+        "example": "The vicissitude of life often challenges one's resilience, forcing individuals to adapt to unforeseen changes."
+    },
+    {
+        "word": "inscrutable",
+        "meaning": "Difficult to understand or interpret; mysterious.",
+        "example": "Despite her inscrutable expression, it was clear she held a wealth of thoughts beneath the surface."
+    },
+    {
+        "word": "erudition",
+        "meaning": "The quality of having or showing great knowledge or learning; the accumulation of knowledge through study and education.",
+        "example": "His erudition in philosophy and literature made him a sought-after lecturer at the university."
+    },
+    {
+        "word": "quotidian",
+        "meaning": "Occurring or encountered on a daily basis; commonplace or mundane.",
+        "example": "Although the philosopher's insights seemed extraordinary at first, upon reflection, they addressed the quotidian challenges of human existence."
+    },
+    {
+        "word": "pugnacious",
+        "meaning": "Eager to argue, quarrel, or fight; having a combative or aggressive nature.",
+        "example": "The pugnacious student frequently challenged the professor's assertions during the lecture."
+    },
+    {
+        "word": "proclivity",
+        "meaning": "A natural inclination or tendency towards a particular behaviour or action.",
+        "example": "His proclivity for storytelling made him a captivating speaker at the conference."
+    },
+    {
+        "word": "reticent",
+        "meaning": "Inclined to be silent or uncommunicative; reserved in expression.",
+        "example": "Despite her vast knowledge on the subject, she remained reticent during the meeting, choosing to observe rather than contribute."
+    },
+    {
+        "word": "munificent",
+        "meaning": "Characterised by great generosity; giving more than is usual or expected.",
+        "example": "The munificent donation from the alumni significantly enhanced the university's scholarship programme."
+    },
+    {
+        "word": "esoteric",
+        "meaning": "Intended for or likely to be understood by only a small number of people with a specialised knowledge or interest.",
+        "example": "The professor's lecture was so esoteric that only a handful of students grasped the complex theories he introduced."
+    },
+    {
+        "word": "sagacious",
+        "meaning": "Having or showing keen mental discernment and good judgment; wise.",
+        "example": "The sagacious scholar provided insights that challenged conventional perspectives and stimulated profound discussions."
+    },
+    {
+        "word": "inevitable",
+        "meaning": "Certain to happen; unavoidable.",
+        "example": "The historian argued that the collapse of the empire was inevitable given the mounting internal and external pressures."
+    },
+    {
+        "word": "alacrity",
+        "meaning": "Brisk and cheerful readiness to do something.",
+        "example": "She accepted the invitation with alacrity, eager to participate in the event."
+    },
+    {
+        "word": "capricious",
+        "meaning": "Given to sudden and unaccountable changes of mood or behaviour.",
+        "example": "The professor's capricious grading style made it difficult for students to predict their final scores."
+    },
+    {
+        "word": "maudlin",
+        "meaning": "Excessively sentimental, often in a self-pitying way.",
+        "example": "The film was praised for its honest portrayal of grief, but some critics found its narrative to be overly maudlin."
+    },
+    {
+        "word": "bucolic",
+        "meaning": "Relating to the pleasant aspects of the countryside and country life.",
+        "example": "The poet's verses captured the bucolic charm of the rural landscape perfectly."
+    },
+    {
+        "word": "munificence",
+        "meaning": "The quality or action of being extremely generous.",
+        "example": "The university benefited greatly from the munificence of its alumni, who helped fund many scholarships."
+    },
+    {
+        "word": "paradigm",
+        "meaning": "A typical example or pattern of something; a model that shapes the way something is understood, often used in a theoretical context.",
+        "example": "The shift in scientific understanding is often referred to as a paradigm shift, as it changes how researchers view and interpret data."
+    },
+    {
+        "word": "assiduous",
+        "meaning": "Showing great care, attention, and perseverance in carrying out tasks or duties.",
+        "example": "Her assiduous research habits ensured that her thesis was both comprehensive and detailed."
+    },
+    {
+        "word": "verisimilitude",
+        "meaning": "The appearance of being true or real; the quality of seeming likely or probable.",
+        "example": "The novel's verisimilitude was enhanced by the author's extensive research into the historical context."
+    },
+    {
+        "word": "ebullient",
+        "meaning": "Characterised by energetic enthusiasm and excitement.",
+        "example": "Her ebullient personality made her the life of the party, captivating everyone with her vibrant energy."
+    },
+    {
+        "word": "prolific",
+        "meaning": "Producing a large amount of something, especially in terms of intellectual, artistic, or productive output.",
+        "example": "The prolific author published multiple novels each year, earning acclaim for her extensive bibliography and creative prowess."
+    },
+    {
+        "word": "sagacity",
+        "meaning": "The quality of being wise or having good judgment, often based on experience.",
+        "example": "The leader's sagacity was evident in his ability to navigate complex political landscapes."
+    },
+    {
+        "word": "juxtaposition",
+        "meaning": "The act or placement of two or more things side by side, often to highlight their contrasting qualities or to create an interesting effect.",
+        "example": "The juxtaposition of the vibrant city life with the serene countryside in the novel profoundly illustrated the protagonist's internal conflict."
+    },
+    {
+        "word": "bildungsroman",
+        "meaning": "A literary genre focusing on the psychological and moral growth of the protagonist from youth to adulthood.",
+        "example": "Charles Dickens' 'David Copperfield' is often cited as a classic example of a bildungsroman."
+    },
+    {
+        "word": "magnanimous",
+        "meaning": "generous or forgiving, especially towards a rival or less powerful person.",
+        "example": "Despite being on the losing side of the debate, she remained magnanimous, congratulating her opponents on a well-deserved victory."
+    },
+    {
+        "word": "ratiocinate",
+        "meaning": "To engage in logical reasoning and critical thinking.",
+        "example": "The philosopher was known to ratiocinate meticulously about the fundamental nature of reality."
+    },
+    {
+        "word": "loquacious",
+        "meaning": "tending to talk a great deal; talkative.",
+        "example": "The loquacious professor delighted his students with in-depth lectures filled with anecdotes."
+    },
+    {
+        "word": "petrichor",
+        "meaning": "The pleasant, earthy smell that occurs after a rainfall, particularly when rain first falls on dry soil.",
+        "example": "The petrichor that filled the air after the storm brought a sense of renewal and nostalgia for many residents."
+    },
+    {
+        "word": "lugubrious",
+        "meaning": "Looking or sounding sad and dismal to an exaggerated degree.",
+        "example": "The critic's review of the play was so lugubrious that it cast a sombre mood over the entire audience."
+    },
+    {
+        "word": "obsequious",
+        "meaning": "Excessively eager to please or obey; overly submissive or attentively compliant, often to gain favour or advantage.",
+        "example": "His obsequious behaviour towards the management made his colleagues wary of his intentions."
+    },
+    {
+        "word": "inexorable",
+        "meaning": "Relentless and unyielding; impossible to stop or prevent.",
+        "example": "The inexorable advance of technology reshaped the way we communicate, leaving traditional methods obsolete."
+    },
+    {
+        "word": "pulchritude",
+        "meaning": "Physical beauty; comeliness.",
+        "example": "The pulchritude of the landscape took her breath away, inspiring her to paint the scene with fervour."
+    },
+    {
+        "word": "deleterious",
+        "meaning": "Harmful, often in a subtle or unexpected way.",
+        "example": "The researcher explored the deleterious effects of pollution on marine life."
+    },
+    {
+        "word": "recalcitrant",
+        "meaning": "Having an obstinately uncooperative attitude towards authority or discipline.",
+        "example": "The recalcitrant student frequently challenged the teacher's instructions, leading to a disruptive classroom environment."
+    },
+    {
+        "word": "antithesis",
+        "meaning": "A contrast or opposition between two things, often used to highlight a difference in ideas or sentiments.",
+        "example": "The poet employed antithesis to underscore the stark contrast between love and hate, illustrating the complexities of human emotions."
+    },
+    {
+        "word": "insipid",
+        "meaning": "Lacking flavour, excitement, or interest; dull or bland.",
+        "example": "The lecture was so insipid that many students struggled to stay awake."
+    },
+    {
+        "word": "aplomb",
+        "meaning": "Self-confidence or assurance, especially when in a demanding situation.",
+        "example": "She handled the complex negotiations with aplomb, impressing everyone with her poise and capability."
+    },
+    {
+        "word": "extricate",
+        "meaning": "To free someone or something from a constraint or difficulty.",
+        "example": "The team worked tirelessly to extricate the trapped hikers from the avalanche."
+    },
+    {
+        "word": "taciturn",
+        "meaning": "Reserved or uncommunicative in speech; saying little.",
+        "example": "Despite the lively atmosphere of the gathering, John remained taciturn, opting to listen rather than engage in conversation."
+    },
+    {
+        "word": "palliative",
+        "meaning": "A remedy that relieves pain or alleviates a problem without addressing the underlying cause.",
+        "example": "While the medication provided significant palliative effects for the patient's discomfort, it did not cure the underlying illness."
+    },
+    {
+        "word": "sonorous",
+        "meaning": "Producing or capable of producing a deep or ringing sound.",
+        "example": "The sonorous chimes of the cathedral bells echoed across the town, marking the hour with a resonant melody."
+    },
+    {
+        "word": "plenitude",
+        "meaning": "The condition of being full or complete; abundance or sufficiency.",
+        "example": "The library's collection offered a plenitude of resources, catering to a wide array of academic inquiries."
+    },
+    {
+        "word": "cogitate",
+        "meaning": "to think deeply or carefully about something; to ponder.",
+        "example": "In order to develop a comprehensive thesis, the scholar needed to cogitate on the implications of her research findings."
+    },
+    {
+        "word": "lachrymose",
+        "meaning": "Characterised by tears or a tendency to weep; often used to describe a sad or mournful situation.",
+        "example": "The film's lachrymose ending left the audience in a state of emotional turmoil, as they reflected on the fleeting nature of happiness."
+    },
+    {
+        "word": "amelioration",
+        "meaning": "The act or process of making something better or improving a situation.",
+        "example": "The amelioration of public health policies led to a noticeable decline in infectious diseases."
+    },
+    {
+        "word": "anathema",
+        "meaning": "A person or thing detested or loathed; a formal curse by a religious leader, often accompanied by excommunication.",
+        "example": "To many in the community, the idea of abandoning traditional values was considered anathema."
+    },
+    {
+        "word": "tantamount",
+        "meaning": "Equivalent in seriousness or value; virtually the same as.",
+        "example": "The lack of proper evidence was tantamount to an admission of guilt in the eyes of the jury."
+    },
+    {
+        "word": "propensity",
+        "meaning": "A natural inclination or tendency to behave in a particular way.",
+        "example": "Despite her propensity for meticulous planning, she embraced the unexpected changes with grace."
+    },
+    {
+        "word": "synergy",
+        "meaning": "The interaction or cooperation of two or more entities, substances, or agents to produce a combined effect greater than the sum of their separate effects.",
+        "example": "The synergy between the departments was evident, as their collaborative efforts resulted in a groundbreaking innovation."
+    },
+    {
+        "word": "clamorous",
+        "meaning": "Characterised by loud and confused noise or outcry; vociferous.",
+        "example": "The clamorous crowd demanded answers from the politician during the heated debate."
+    },
+    {
+        "word": "corroborate",
+        "meaning": "To confirm or give support to a statement, theory, or finding; to strengthen with evidence.",
+        "example": "The archaeologist's discovery of pottery shards served to corroborate the theory of an ancient trade route."
+    },
+    {
+        "word": "intransigent",
+        "meaning": "Unwilling or refusing to change one's views or to agree about something.",
+        "example": "The negotiations failed due to the intransigent stance taken by both parties, each unwilling to compromise on their key demands."
+    },
+    {
+        "word": "probity",
+        "meaning": "The quality of having strong moral principles; honesty and decency.",
+        "example": "The judge was known for his probity, earning the respect and trust of all who appeared in his courtroom."
+    },
+    {
+        "word": "truculent",
+        "meaning": "Eager or quick to argue or fight; aggressively defiant.",
+        "example": "His truculent attitude at the debate made meaningful dialogue virtually impossible."
+    },
+    {
+        "word": "disseminate",
+        "meaning": "To spread or distribute information, knowledge, or ideas widely.",
+        "example": "The professor used various digital platforms to disseminate research findings to a global audience."
+    },
+    {
+        "word": "resplendent",
+        "meaning": "Shining brilliantly; radiant or luminous; dazzling in appearance.",
+        "example": "The resplendent sunset cast a golden hue over the horizon, captivating everyone who witnessed its beauty."
+    },
+    {
+        "word": "convivial",
+        "meaning": "Friendly, lively, and enjoyable, especially in the context of a social event or atmosphere.",
+        "example": "The convivial atmosphere of the dinner party made everyone feel at ease and facilitated delightful conversations."
+    },
+    {
+        "word": "euphemism",
+        "meaning": "A mild or indirect word or expression substituted for one considered too harsh or blunt when referring to something unpleasant or embarrassing.",
+        "example": "The company used the euphemism 'downsizing' to refer to staff layoffs."
+    },
+    {
+        "word": "venerable",
+        "meaning": "Accorded a great deal of respect, especially because of age, wisdom, or character.",
+        "example": "The venerable professor captivated the audience with his profound insights into classical literature."
+    },
+    {
+        "word": "perspicacious",
+        "meaning": "having a ready insight into and understanding of things; perceptive.",
+        "example": "Her perspicacious analysis of the complex text revealed nuances that many had overlooked."
+    },
+    {
+        "word": "pedantic",
+        "meaning": "Excessively concerned with minor details or rules; showing off academic knowledge in a way that is overly complex or nitpicky.",
+        "example": "His pedantic attention to detail made the report accurate but somewhat exhausting to read."
+    },
+    {
+        "word": "obfuscation",
+        "meaning": "The act of deliberately making something unclear or difficult to understand.",
+        "example": "The politician's speech was filled with obfuscation, leaving the audience confused about his actual stance on the issue."
+    },
+    {
+        "word": "effulgent",
+        "meaning": "Shining brightly; radiant, often used to describe someone or something that emits light or positivity.",
+        "example": "The effulgent sunset illuminated the sky with hues of orange and pink, creating a breathtaking view."
+    },
+    {
+        "word": "pedagogy",
+        "meaning": "The method and practice of teaching, especially as an academic subject or theoretical concept.",
+        "example": "Dr. Smith emphasised the importance of innovative pedagogy in improving student engagement and learning outcomes."
+    },
+    {
+        "word": "salubrious",
+        "meaning": "Favourable to health or well-being; beneficial.",
+        "example": "The salubrious climate of the coastal region attracted many to seek better health and a more vigorous lifestyle."
+    },
+    {
+        "word": "cognizant",
+        "meaning": "Having knowledge or awareness of something; being fully informed or conscious.",
+        "example": "The researchers were cognizant of the ethical implications of their study and took measures to ensure participant safety."
+    },
+    {
+        "word": "recalcitrance",
+        "meaning": "A stubborn refusal to obey authority or follow orders.",
+        "example": "The student's recalcitrance in face of school regulations led to numerous disciplinary actions."
+    },
+    {
+        "word": "veracity",
+        "meaning": "the quality of being truthful and accurate",
+        "example": "The veracity of her claims was called into question after the lack of evidence was revealed."
+    },
+    {
+        "word": "incisive",
+        "meaning": "Having the ability to think clearly and analytically; demonstrating keen insight or intelligence.",
+        "example": "The incisive critique of the novel revealed underlying themes that had gone unnoticed by most readers."
+    },
+    {
+        "word": "gregarious",
+        "meaning": "Fond of company; sociable.",
+        "example": "Her gregarious nature made her the most popular student in the university."
+    },
+    {
+        "word": "preponderance",
+        "meaning": "The quality or fact of being greater in number, quantity, or importance.",
+        "example": "The preponderance of evidence suggested that climate change was a significant factor in the increased frequency of extreme weather events."
+    },
+    {
+        "word": "mellifluous",
+        "meaning": "Having a smooth, rich, and pleasant sound; often used to describe a voice or melody that is soothing and honeyed.",
+        "example": "The mellifluous tones of the singer captivated the audience, creating an atmosphere of serene enchantment."
+    },
+    {
+        "word": "abstruse",
+        "meaning": "Difficult to understand; obscure or complex in meaning.",
+        "example": "The professor's lecture on quantum mechanics was so abstruse that many students struggled to grasp the fundamental concepts."
+    },
+    {
+        "word": "anachronism",
+        "meaning": "A thing belonging or appropriate to a period other than that in which it exists, often used to highlight a discrepancy in time.",
+        "example": "The presence of modern technology in a film set in the Middle Ages created a glaring anachronism that detracted from the overall historical authenticity."
+    },
+    {
+        "word": "efficacious",
+        "meaning": "Effective in producing a desired outcome or result.",
+        "example": "The new teaching methods were found to be particularly efficacious, significantly improving student engagement and understanding."
+    },
+    {
+        "word": "didactic",
+        "meaning": "Intended to teach, particularly in having moral instruction as an ulterior motive.",
+        "example": "The novel was not only entertaining but also didactic, offering valuable lessons on human nature throughout its narrative."
+    },
+    {
+        "word": "pernicious",
+        "meaning": "Having a harmful effect, especially in a gradual or subtle way.",
+        "example": "The pernicious influence of misinformation can subtly undermine public trust in institutions."
+    },
+    {
+        "word": "portentous",
+        "meaning": "Ominous or predictive of future events, often suggesting something significant or momentous is about to occur.",
+        "example": "The professor's portentous tone suggested that the upcoming announcement would likely alter the future of the university's research programme."
+    },
+    {
+        "word": "lament",
+        "meaning": "To express deep sorrow, mourning, or regret for something, often in a demonstrative way.",
+        "example": "The professor lamented the decline of student interest in classical literature."
+    },
+    {
+        "word": "perfunctory",
+        "meaning": "Carried out with a minimum of effort or reflection, often lacking care or enthusiasm.",
+        "example": "Her perfunctory response to his heartfelt question revealed her lack of interest in the conversation."
+    },
+    {
+        "word": "callow",
+        "meaning": "Lacking experience of life, immature or inexperienced.",
+        "example": "Despite his intellect, his callow nature was evident in his inability to manage the responsibilities of leadership."
+    },
+    {
+        "word": "subterfuge",
+        "meaning": "A tactic or strategy used to hide one's true motives or intentions, often involving deception.",
+        "example": "In his quest for promotion, he resorted to subterfuge, masking his ambitions behind a fa\u00e7ade of cooperation."
+    },
+    {
+        "word": "ineluctable",
+        "meaning": "Impossible to avoid or escape; unavoidable.",
+        "example": "The ineluctable passage of time affects all living beings, reminding us of the transient nature of life."
+    },
+    {
+        "word": "capitulate",
+        "meaning": "To cease to resist an opponent or an unwelcome demand; surrender.",
+        "example": "Facing insurmountable odds, the army had no choice but to capitulate to the invading forces."
+    },
+    {
+        "word": "nonchalant",
+        "meaning": "Appearing relaxed and calm, often in a way that suggests an indifference or lack of concern.",
+        "example": "Despite the chaos around him, he remained nonchalant, seemingly unaffected by the turmoil."
+    },
+    {
+        "word": "inchoate",
+        "meaning": "Just begun and not fully formed or developed; rudimentary.",
+        "example": "The student's inchoate ideas gradually evolved into a well-structured argument during the course of the semester."
+    },
+    {
+        "word": "punctilious",
+        "meaning": "Showing great attention to detail or correct behaviour.",
+        "example": "Her punctilious adherence to the rules earned her the respect of her peers."
+    },
+    {
+        "word": "axiomatic",
+        "meaning": "Self-evident or unquestionable; taken as a given without requiring proof.",
+        "example": "In philosophy, it is often considered axiomatic that knowledge is power."
+    },
+    {
+        "word": "apotheosis",
+        "meaning": "The highest point in the development of something; a culmination or climax.",
+        "example": "The composer\u2019s final symphony is often regarded as the apotheosis of their artistic career, embodying the pinnacle of their musical evolution."
+    },
+    {
+        "word": "vexillology",
+        "meaning": "The study of flags, their history, symbolism, and usage.",
+        "example": "Her passion for vexillology led her to amass an impressive collection of historical flag replicas from around the world."
+    },
+    {
+        "word": "catharsis",
+        "meaning": "The process of releasing, and thereby providing relief from, strong or repressed emotions; a purification or purgation of emotions, often through art or literature.",
+        "example": "The film offered a catharsis for the audience, allowing them to confront their own repressed feelings through the protagonist's struggles."
+    },
+    {
+        "word": "apocryphal",
+        "meaning": "Of doubtful authenticity, often used to describe a story or statement that is widely circulated as true but is not verified or established.",
+        "example": "The apocryphal tales of her heroic deeds, while popular among the townsfolk, lacked any historical evidence."
+    },
+    {
+        "word": "felicitous",
+        "meaning": "Well-suited or apt; marked by good fortune.",
+        "example": "Her felicitous choice of poem for the occasion moved everyone at the gathering."
+    },
+    {
+        "word": "circumspect",
+        "meaning": "Wary and unwilling to take risks; considering all possible outcomes before acting.",
+        "example": "Given the potential repercussions of her decision, she approached the matter with a circumspect attitude, weighing every possible consequence."
+    },
+    {
+        "word": "grandiloquent",
+        "meaning": "Characterized by pompous or extravagant language, style, or manner, especially in a way that is intended to impress.",
+        "example": "The professor's grandiloquent lecture left many students bewildered rather than enlightened."
+    },
+    {
+        "word": "misanthropy",
+        "meaning": "A general dislike, distrust, or disdain for the human species or human nature.",
+        "example": "The author's misanthropy was evident in his writings, as he often critiqued society's flaws and foibles."
+    },
+    {
+        "word": "reverberate",
+        "meaning": "To echo back or resound repeatedly, often creating an impact or influence that is felt widely or over a period of time.",
+        "example": "The consequences of the decision continued to reverberate throughout the community, affecting changes well beyond its initial scope."
+    },
+    {
+        "word": "renegade",
+        "meaning": "A person who deserts and betrays an organization, country, or set of principles.",
+        "example": "The renegade scientist defied the conventions of his field, revolutionising the way we understand neural networks."
+    },
+    {
+        "word": "panacea",
+        "meaning": "A solution or remedy for all difficulties or diseases.",
+        "example": "Many believe that technological advancements could be a panacea for the world\u2019s economic and social issues."
+    },
+    {
+        "word": "beguile",
+        "meaning": "To charm or enchant someone, often in a deceptive way.",
+        "example": "The speaker's eloquence was enough to beguile the audience into supporting the controversial proposal."
+    },
+    {
+        "word": "sedulous",
+        "meaning": "Showing dedication and diligence in pursuit of a task or goal.",
+        "example": "Her sedulous nature ensured that she meticulously researched every aspect of the project."
+    },
+    {
+        "word": "transient",
+        "meaning": "lasting only for a short time; impermanent.",
+        "example": "The transient beauty of the sunset captivated everyone at the beach, as they all knew it would soon be followed by darkness."
+    },
+    {
+        "word": "conviviality",
+        "meaning": "The quality of being friendly, lively, and enjoyable; sociability.",
+        "example": "The conviviality of the gathering was evident as laughter and animated conversations echoed throughout the room."
+    },
+    {
+        "word": "ebullience",
+        "meaning": "The quality of being cheerful and full of energy; exuberance.",
+        "example": "The ebullience of the students was palpable as they celebrated their graduation day."
+    },
+    {
+        "word": "mellifluent",
+        "meaning": "Having a smooth, flowing sound that is pleasing to hear.",
+        "example": "The speaker's mellifluent voice captivated the audience, holding their attention effortlessly."
+    },
+    {
+        "word": "abdicate",
+        "meaning": "To formally relinquish a sovereign power or responsibility, often referring to a throne or high office.",
+        "example": "King Edward VIII famously chose to abdicate the throne in order to marry Wallis Simpson."
+    },
+    {
+        "word": "propitious",
+        "meaning": "Favourable or advantageous; giving good chance of success.",
+        "example": "The weather was propitious for the outdoor festival, allowing it to proceed without any complications."
+    },
+    {
+        "word": "sinecure",
+        "meaning": "A position or office that requires little or no work but provides a salary or other benefits.",
+        "example": "The board member's role at the charity turned out to be largely a sinecure, with few responsibilities attached to the title."
+    },
+    {
+        "word": "effervescent",
+        "meaning": "Lively, enthusiastic, and full of energy; also used to describe a liquid that bubbles and fizzes.",
+        "example": "Her effervescent personality made her an instant favourite among her peers, as she seemed to bring a vibrant energy to every room she entered."
+    },
+    {
+        "word": "ignominious",
+        "meaning": "Deserving or causing public disgrace or shame.",
+        "example": "The political leader's involvement in the scandal marked an ignominious chapter in his career."
+    },
+    {
+        "word": "temerity",
+        "meaning": "Excessive confidence or boldness; audacity.",
+        "example": "His temerity in confronting the administration was both admirable and reckless."
+    },
+    {
+        "word": "courtesy",
+        "meaning": "The showing of politeness in one's attitude and behavior towards others.",
+        "example": "The professor's courtesy towards her students created an inclusive and supportive academic environment."
+    },
+    {
+        "word": "zeitgeist",
+        "meaning": "The defining spirit or mood of a particular period of history as shown by the ideas and beliefs of the time.",
+        "example": "The novel brilliantly captures the zeitgeist of the 1960s, with its themes of liberation and social upheaval."
+    },
+    {
+        "word": "epitome",
+        "meaning": "A person or thing that is a perfect example of a particular quality or type.",
+        "example": "She is the epitome of professionalism, always punctual and prepared for meetings."
+    },
+    {
+        "word": "indefatigable",
+        "meaning": "Persisting tirelessly and remaining energetic and determined despite fatigue.",
+        "example": "The indefatigable scholar continued her research late into the night, undeterred by the challenges she faced."
+    },
+    {
+        "word": "hermeneutics",
+        "meaning": "The theory and methodology of interpretation, especially of scriptural texts or literary works.",
+        "example": "His profound understanding of hermeneutics allowed him to offer new insights into classical literature."
+    },
+    {
+        "word": "mercurial",
+        "meaning": "Subject to sudden or unpredictable changes in mood or mind.",
+        "example": "The professor's mercurial temperament kept his students on their toes, as they never knew whether he would be jovial or irritable from one moment to the next."
+    },
+    {
+        "word": "fortuitous",
+        "meaning": "occurring by chance rather than intention, often in a beneficial way.",
+        "example": "Her fortuitous encounter with an old friend led to an unexpected job opportunity."
+    },
+    {
+        "word": "specious",
+        "meaning": "Deceptively attractive or plausible, but actually wrong or misleading.",
+        "example": "The politician's argument was specious, promising benefits that were not feasible in reality."
+    },
+    {
+        "word": "trenchant",
+        "meaning": "Vigorous or incisive in expression or style, showing keen understanding and insight.",
+        "example": "The journalist's trenchant analysis of the political situation was both enlightening and provocative."
+    },
+    {
+        "word": "aberration",
+        "meaning": "A departure from what is normal, usual, or expected, typically an unwelcome one.",
+        "example": "The scientist viewed the unexpected results of the experiment as an aberration, deviating significantly from the predicted outcomes."
+    },
+    {
+        "word": "proboscis",
+        "meaning": "A long, flexible snout or trunk, often observed in some animals like elephants and in some insect species for feeding or sensory purposes.",
+        "example": "The butterfly's proboscis uncoiled to delicately sip nectar from the flower."
+    },
+    {
+        "word": "perfidious",
+        "meaning": "Deceitful and untrustworthy; characterised by a breach of faith or trust.",
+        "example": "The perfidious actions of the traitor ultimately led to the downfall of the once united faction."
+    },
+    {
+        "word": "soliloquy",
+        "meaning": "A speech made by a character in a play, expressing their thoughts and feelings to the audience, often while alone on stage.",
+        "example": "In Shakespeare's play 'Hamlet', the famous soliloquy 'To be, or not to be' reveals the protagonist's inner turmoil."
+    },
+    {
+        "word": "ostensible",
+        "meaning": "Stated or appearing to be true, but not necessarily so; intended for outward display or made for show.",
+        "example": "The ostensible reason for his visit was to check on the project, but he seemed more interested in the office gossip."
+    },
+    {
+        "word": "perspicacity",
+        "meaning": "The ability to notice and understand things that are not obvious; perceptiveness.",
+        "example": "The detective's perspicacity in solving the intricate crime amazed his colleagues."
+    },
+    {
+        "word": "plenipotentiary",
+        "meaning": "A person, especially a diplomat, who has been given the full powers to act on behalf of their government.",
+        "example": "The plenipotentiary attended the summit to negotiate the peace treaty with full authority from his nation."
+    },
+    {
+        "word": "atavistic",
+        "meaning": "Relating to or characterized by reversion to something ancient or ancestral.",
+        "example": "The researchers noted atavistic behaviours in the wolf pack, reminiscent of their distant ancestors."
+    },
+    {
+        "word": "cynosure",
+        "meaning": "A person or thing that is the centre of attention or admiration.",
+        "example": "The professor\u2019s groundbreaking research made her the cynosure of the academic symposium."
+    },
+    {
+        "word": "disparate",
+        "meaning": "essentially different in kind; not allowing comparison.",
+        "example": "The research project brought together experts from disparate fields, including sociology, neuroscience, and philosophy."
+    },
+    {
+        "word": "meticulous",
+        "meaning": "showing great attention to detail; very careful and precise.",
+        "example": "The researcher conducted a meticulous analysis of the data to ensure that all results were accurate and reliable."
+    },
+    {
+        "word": "sedentary",
+        "meaning": "Characterized by or requiring a lot of sitting and minimal physical activity; often related to a lifestyle with little exercise.",
+        "example": "The study found that the majority of office workers led a sedentary lifestyle, contributing to various health issues."
+    },
+    {
+        "word": "plethora",
+        "meaning": "An excessive or superabundant quantity or supply of something.",
+        "example": "The library boasted a plethora of resources available to students, making it an invaluable asset for research."
+    },
+    {
+        "word": "palimpsest",
+        "meaning": "A manuscript or piece of writing material on which the original writing has been effaced to make room for later writing but of which traces remain.",
+        "example": "The ancient scroll was a palimpsest, revealing layers of history as scholars painstakingly uncovered the faded texts beneath the more recent inscriptions."
+    },
+    {
+        "word": "fulminate",
+        "meaning": "To express vehement protest or to issue a denouncement.",
+        "example": "The professor would often fulminate against the administrative policies that hindered academic freedom."
+    },
+    {
+        "word": "halcyon",
+        "meaning": "Denoting a period of time in the past that was idyllically happy and peaceful.",
+        "example": "The halcyon days of summer were remembered fondly by the scholars, as they reflected on their enjoyable field trips and the camaraderie they shared."
+    },
+    {
+        "word": "rhapsodic",
+        "meaning": "Characterised by expressing great enthusiasm and ecstasy.",
+        "example": "Her rhapsodic description of the painting captured the audience's imagination and transported them to a world of vibrant colours and emotions."
+    },
+    {
+        "word": "incipient",
+        "meaning": "In an initial stage; beginning to happen or develop.",
+        "example": "The incipient signs of unrest were evident in the small protests that started springing up across the city."
+    },
+    {
+        "word": "ameliorative",
+        "meaning": "Serving to improve or make better; acts as a remedy or positive change.",
+        "example": "The new policy was seen as an ameliorative measure in addressing the longstanding socioeconomic disparities."
+    },
+    {
+        "word": "epistemology",
+        "meaning": "The study of knowledge, its nature, sources, and limits; a branch of philosophy concerned with the definition and differentiation of knowledge.",
+        "example": "Epistemology plays a crucial role in understanding how we acquire knowledge and the validity of our beliefs."
+    },
+    {
+        "word": "chimerical",
+        "meaning": "Highly imaginative or fanciful; based on unrealistic dreams or visions.",
+        "example": "The scientist's chimerical ideas were initially dismissed, but they eventually led to groundbreaking developments."
+    },
+    {
+        "word": "garrulous",
+        "meaning": "Excessively talkative, especially on trivial matters.",
+        "example": "The garrulous student monopolised the discussion, often digressing to unrelated anecdotes."
+    },
+    {
+        "word": "prosaic",
+        "meaning": "Having the style or diction of prose; lacking poetic beauty; commonplace or unromantic.",
+        "example": "Despite the prosaic nature of the report, it contained vital information that could not be overlooked."
+    },
+    {
+        "word": "cursory",
+        "meaning": "Hasty and not thorough or detailed.",
+        "example": "During his cursory review of the manuscript, he failed to notice several crucial errors."
+    },
+    {
+        "word": "sartorial",
+        "meaning": "Relating to clothing, tailoring, or style of dress.",
+        "example": "The professor was known for his sartorial elegance, often seen wearing bespoke suits."
+    },
+    {
+        "word": "conflagration",
+        "meaning": "A large and destructive fire; a situation or event marked by intense and widespread destruction or conflict.",
+        "example": "The historical city suffered extensive damage during the conflagration that swept through its historical district, leaving ruins in its wake."
+    },
+    {
+        "word": "liminal",
+        "meaning": "Relating to a transitional or initial stage of a process, or occupying a position at, or on both sides of, a boundary or threshold.",
+        "example": "The liminal space between sleep and wakefulness can be a source of vivid and strange thoughts."
+    },
+    {
+        "word": "anachronistic",
+        "meaning": "Belonging to a period other than that being portrayed; not in its correct historical or temporal context.",
+        "example": "The film's anachronistic depiction of medieval life included characters using modern slang and technology."
+    },
+    {
+        "word": "capitulation",
+        "meaning": "The act of surrendering or yielding, typically under agreed terms or conditions.",
+        "example": "The general's forces faced inevitable defeat, leading to their eventual capitulation."
+    },
+    {
+        "word": "parsimony",
+        "meaning": "Extreme unwillingness to spend money or use resources.",
+        "example": "The library's parsimony in acquiring new books frustrated the academic community seeking more recent resources."
+    },
+    {
+        "word": "egregious",
+        "meaning": "Outstandingly bad; shocking.",
+        "example": "The scientist's egregious breach of ethics led to widespread condemnation."
+    },
+    {
+        "word": "sycophantic",
+        "meaning": "Behaving or done in an obsequious way in order to gain advantage.",
+        "example": "His sycophantic behaviour at the office made him unpopular among his colleagues."
+    },
+    {
+        "word": "enervate",
+        "meaning": "To weaken or drain of energy or vitality.",
+        "example": "The oppressive heat seemed to enervate the entire team, leaving them lethargic and unfocused during the match."
+    },
+    {
+        "word": "epithet",
+        "meaning": "A descriptive term or phrase expressing a quality or attribute regarded as characteristic of the person or thing mentioned.",
+        "example": "Homer often uses epithets in his epic poems, such as referring to the sea as 'wine-dark'."
+    },
+    {
+        "word": "quixotry",
+        "meaning": "A visionary or impractical idea, often representing unattainable ideals or romantic notions that defy practicality.",
+        "example": "His plan to transform the small village into a global city was dismissed as mere quixotry by the sceptical town council."
+    },
+    {
+        "word": "antiquated",
+        "meaning": "Outdated or no longer in use; obsolete.",
+        "example": "The university's library was filled with antiquated books that were rarely consulted by modern scholars."
+    },
+    {
+        "word": "pragmatic",
+        "meaning": "Dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations.",
+        "example": "The committee took a pragmatic approach to resolving the budget issues, prioritising actionable solutions over theoretical discussions."
+    },
+    {
+        "word": "confluent",
+        "meaning": "Having merged or flowing together; being in a state of convergence or union.",
+        "example": "The confluent rivers created a vast delta that nurtured the surrounding ecosystem."
+    },
+    {
+        "word": "solipsism",
+        "meaning": "The philosophical idea that only one's own mind and its experiences are sure to exist, emphasizing an extreme focus on the self.",
+        "example": "Her solipsism was evident as she dismissed others' perspectives, convinced that her own experiences were the sole reality."
+    },
+    {
+        "word": "panegyric",
+        "meaning": "A public speech or published text in praise of someone or something.",
+        "example": "The professor delivered a panegyric in honour of her colleague's groundbreaking contributions to the field of neuroscience."
+    },
+    {
+        "word": "pedestrian",
+        "meaning": "Lacking inspiration or excitement; boring.",
+        "example": "The professor's lecture was disappointingly pedestrian, failing to engage the inquisitive minds of the students."
+    },
+    {
+        "word": "supercilious",
+        "meaning": "Behaving or looking as though one thinks one is superior to others.",
+        "example": "His supercilious attitude alienated colleagues who perceived his behaviour as arrogant and dismissive."
+    },
+    {
+        "word": "obstreperous",
+        "meaning": "Noisy and difficult to control.",
+        "example": "The obstreperous crowd made it challenging for the speaker to be heard over the din."
+    },
+    {
+        "word": "circumlocution",
+        "meaning": "The use of unnecessarily wordy and indirect language to express an idea, often to avoid being straightforward.",
+        "example": "The politician's speech was full of circumlocution, leaving the audience unsure of his true intentions."
+    },
+    {
+        "word": "speculative",
+        "meaning": "Engaged in, expressing, or based on conjecture rather than knowledge, often involving high risk and uncertainty.",
+        "example": "The scholar offered a speculative interpretation of the ancient text, suggesting its influence on later literary traditions."
+    },
+    {
+        "word": "nuance",
+        "meaning": "A subtle difference or distinction in expression, meaning, or response.",
+        "example": "The lecturer emphasised the nuance in philosophical argument, pointing out how small variations in wording could lead to vastly different interpretations."
+    },
+    {
+        "word": "polyglot",
+        "meaning": "A person who is able to speak or write in several languages.",
+        "example": "The conference was attended by a polyglot who effortlessly conversed with delegates from around the globe."
+    },
+    {
+        "word": "attenuate",
+        "meaning": "To reduce in force, effect, or physical thickness.",
+        "example": "The research aimed to attenuate the harmful effects of the pollutant on marine life."
+    },
+    {
+        "word": "adamant",
+        "meaning": "Unshakably determined or insistent, often in one's opinions or habits.",
+        "example": "Despite numerous criticisms, she was adamant in her decision to pursue the controversial research."
+    },
+    {
+        "word": "ostentatious",
+        "meaning": "Characterised by vulgar or pretentious display, designed to impress or attract notice.",
+        "example": "The mansion's ostentatious d\u00e9cor drew admiration from some guests, but others found it gaudy."
+    },
+    {
+        "word": "insouciant",
+        "meaning": "Showing a casual lack of concern; indifferent.",
+        "example": "Despite the gravity of the situation, she remained insouciant, treating the impending deadline as if it were a minor inconvenience."
+    },
+    {
+        "word": "anodyne",
+        "meaning": "Something that alleviates pain or soothes discomfort, often used metaphorically to describe anything bland or inoffensive that avoids causing distress.",
+        "example": "The diplomat's speech was carefully crafted as an anodyne message to prevent any potential international discord."
+    },
+    {
+        "word": "pulchritudinous",
+        "meaning": "Possessing great physical beauty and appeal.",
+        "example": "The pulchritudinous landscapes of the English countryside are often depicted in romantic poetry."
+    },
+    {
+        "word": "belligerent",
+        "meaning": "Hostile and aggressive; eager to engage in conflict or war.",
+        "example": "The belligerent stance of the new government threatened to escalate tensions in the region."
+    },
+    {
+        "word": "pensive",
+        "meaning": "Engaged in serious thought or reflection, often with a hint of melancholy.",
+        "example": "The philosopher sat by the window, pensive as he contemplated the mysteries of existence."
+    },
+    {
+        "word": "paradox",
+        "meaning": "A statement or proposition that, despite sound reasoning from acceptable premises, leads to a conclusion that seems senseless, logically unacceptable, or self-contradictory.",
+        "example": "The paradox of the 'liar's paradox' challenges logic by questioning whether statements that refer to themselves can truly convey truth or falsehood."
+    },
+    {
+        "word": "anthropomorphic",
+        "meaning": "Describing something that is not human in terms of human characteristics or behavior.",
+        "example": "The anthropomorphic depiction of animals in children's literature helps young readers relate to the stories."
+    },
+    {
+        "word": "intransigence",
+        "meaning": "Refusal to change one's views or to agree about something.",
+        "example": "The intransigence of the negotiators hindered the progress of the peace talks, as neither side was willing to compromise."
+    },
+    {
+        "word": "perspicuity",
+        "meaning": "The quality of being clear and easily understood; lucidity.",
+        "example": "The perspicuity of the author\u2019s writing made complex ideas accessible to a wide audience."
+    },
+    {
+        "word": "cognizance",
+        "meaning": "Awareness or knowledge of something; the state of being informed or conscious.",
+        "example": "The researcher conducted the study with full cognizance of the ethical implications involved."
+    },
+    {
+        "word": "inveterate",
+        "meaning": "Having a particular habit, activity, or interest that is long-established and unlikely to change.",
+        "example": "His inveterate tendency to procrastinate often resulted in last-minute work submissions."
+    },
+    {
+        "word": "circumscribe",
+        "meaning": "To restrict something within limits or boundaries.",
+        "example": "The student's research was circumscribed by limited access to historical documents."
+    },
+    {
+        "word": "quagmire",
+        "meaning": "A complex or hazardous situation that is difficult to escape from or resolve.",
+        "example": "The company found itself in a financial quagmire that required expert intervention to resolve."
+    },
+    {
+        "word": "laconic",
+        "meaning": "Using very few words to express much; succinct and concise in speech or writing.",
+        "example": "The speaker's laconic reply left the audience wanting more detail."
+    },
+    {
+        "word": "cognate",
+        "meaning": "A word that has a common origin with another word or forms part of the same family, typically used in the context of language or linguistics.",
+        "example": "The English word 'father' is cognate with the German word 'Vater', both deriving from the same Proto-Indo-European root."
+    },
+    {
+        "word": "disquisition",
+        "meaning": "A formal discourse or written examination of a subject, often conducted in great detail.",
+        "example": "Her disquisition on Renaissance art offered new insights into the symbolic use of color during the period."
+    },
+    {
+        "word": "efficacy",
+        "meaning": "The ability to produce a desired or intended result.",
+        "example": "The efficacy of the new teaching methods was evident in the students\u2019 improved test scores."
+    },
+    {
+        "word": "substantiate",
+        "meaning": "To provide evidence to support or prove the truth of something.",
+        "example": "The researcher sought to substantiate her claims with empirical data gathered from recent experiments."
+    },
+    {
+        "word": "heuristic",
+        "meaning": "A technique enabling people to solve problems or learn new concepts using a practical approach that is not guaranteed to be perfect but sufficient for the immediate goals.",
+        "example": "In her maths class, she often used heuristic methods to make problem-solving more accessible for her students."
+    },
+    {
+        "word": "sublimate",
+        "meaning": "To divert or modify an instinctual impulse into a culturally higher or socially acceptable activity.",
+        "example": "The artist was able to sublimate his intense emotions into his paintings, transforming personal turmoil into creative masterpieces."
+    },
+    {
+        "word": "propinquity",
+        "meaning": "The state of being close to someone or something; proximity.",
+        "example": "The propinquity of the two scholars led to an inspiring collaboration that produced several influential papers."
+    },
+    {
+        "word": "polemic",
+        "meaning": "A strong verbal or written attack on someone or something.",
+        "example": "Her essay was a polemic against the inefficiencies of the current educational system."
+    },
+    {
+        "word": "invidious",
+        "meaning": "Likely to arouse resentment or anger in others, often because it seems unfair.",
+        "example": "The allocation of resources among departments was an invidious task, as it inevitably led to feelings of dissatisfaction among those who received less."
+    },
+    {
+        "word": "equivocate",
+        "meaning": "To speak in a way that is intentionally ambiguous and misleading in order to avoid the truth or commit oneself.",
+        "example": "The politician was accused of trying to equivocate on the issue, leaving the voters more confused rather than informed."
+    },
+    {
+        "word": "virtuoso",
+        "meaning": "A person highly skilled in music or another artistic pursuit.",
+        "example": "The young pianist was hailed as a virtuoso for her incredible performances at such a tender age."
+    },
+    {
+        "word": "iconoclast",
+        "meaning": "A person who challenges or criticises established beliefs, customs, or values, often in the context of religion or societal norms.",
+        "example": "As an iconoclast, her controversial views on traditional education systems sparked a lively debate among the faculty."
+    },
+    {
+        "word": "idiosyncratic",
+        "meaning": "Pertaining to the peculiar or distinctive characteristics of an individual or group, often reflecting a unique behaviour or personality.",
+        "example": "Her idiosyncratic approach to teaching encouraged students to think outside the box and explore unconventional ideas."
+    },
+    {
+        "word": "reciprocity",
+        "meaning": "The practice of exchanging things with others for mutual benefit, especially in social or international relations.",
+        "example": "The concept of reciprocity underpins many diplomatic agreements, ensuring that each party benefits from the cooperation."
+    },
+    {
+        "word": "sybaritic",
+        "meaning": "Fond of or devoted to luxury and indulgence in sensual pleasures.",
+        "example": "The sybaritic lifestyle he led was evident from his taste for fine dining and opulent surroundings."
+    },
+    {
+        "word": "autodidact",
+        "meaning": "A person who is self-taught, relying on their own efforts and resources to learn or master a subject.",
+        "example": "Despite never having formal education in languages, he became an autodidact, eventually becoming fluent in five different ones."
+    },
+    {
+        "word": "magniloquent",
+        "meaning": "Using lofty, grand, or extravagant language, often in a way that is overly formal or pompous.",
+        "example": "The politician's magniloquent speech was met with both admiration and scrutiny, as many questioned whether his lofty promises could ever be realised."
+    },
+    {
+        "word": "prognosticate",
+        "meaning": "To foretell or predict future events based on current signs or indications.",
+        "example": "The economist attempted to prognosticate the effects of the upcoming policy changes on the national economy."
+    },
+    {
+        "word": "insular",
+        "meaning": "Having a narrow view or being isolated; relating to or characteristic of an island.",
+        "example": "His insular views made it difficult for him to understand perspectives outside of his own community."
+    },
+    {
+        "word": "juxtapose",
+        "meaning": "to place different things side by side to compare or contrast them, or to create an interesting effect",
+        "example": "The artist's work juxtaposes urban landscapes with natural elements to highlight the contrast between human development and nature."
+    },
+    {
+        "word": "interminable",
+        "meaning": "Endless or seemingly without end; monotonously protracted.",
+        "example": "The professor's lecture felt interminable, stretching on for hours without a break."
+    },
+    {
+        "word": "solicitous",
+        "meaning": "Showing interest or concern, especially in an anxious or worried manner.",
+        "example": "The professor was solicitous about his students' understanding of the complex theory."
+    },
+    {
+        "word": "renounce",
+        "meaning": "To formally declare one's abandonment of a claim, right, or possession.",
+        "example": "The nobleman decided to renounce his title and live a life of simplicity."
+    },
+    {
+        "word": "anomaly",
+        "meaning": "Something that deviates from what is standard, normal, or expected.",
+        "example": "The anomalous results in the experiment prompted the researchers to re-evaluate their methodology."
+    },
+    {
+        "word": "vainglorious",
+        "meaning": "Excessively proud and boastful; having excessive vanity.",
+        "example": "The vainglorious ruler surrounded himself with luxury and demanded constant adoration from his subjects."
+    },
+    {
+        "word": "vicarious",
+        "meaning": "Experienced in the imagination through the feelings or actions of another person.",
+        "example": "Through her vicarious experiences in literature, she felt she had traveled the world without ever leaving her home."
+    },
+    {
+        "word": "schadenfreude",
+        "meaning": "A feeling of pleasure or satisfaction derived from seeing someone else's misfortune.",
+        "example": "His sense of schadenfreude was unmistakable as he watched his rival stumble during the presentation."
+    },
+    {
+        "word": "meritorious",
+        "meaning": "Deserving reward or praise due to being worthy or noble.",
+        "example": "Her meritorious efforts in environmental conservation earned her a prestigious award."
+    },
+    {
+        "word": "discordant",
+        "meaning": "Disagreeing or incongruous; characterized by conflict or dissonance.",
+        "example": "The discordant opinions among the committee members made it difficult to reach a consensus on the new policy."
+    },
+    {
+        "word": "loquacity",
+        "meaning": "The quality of being very talkative or tending to talk a great deal.",
+        "example": "Her loquacity during meetings was both a strength and occasionally an annoyance, as it sometimes overshadowed quieter colleagues' contributions."
+    },
+    {
+        "word": "ascetic",
+        "meaning": "A person who practices severe self-discipline and abstention from all forms of indulgence, typically for religious reasons.",
+        "example": "The ascetic life led by the monk was marked by simplicity and intense focus on spiritual matters."
+    },
+    {
+        "word": "diffident",
+        "meaning": "Shy or lacking in confidence; hesitant to assert oneself.",
+        "example": "Despite her diffident nature, she delivered a compelling presentation that impressed the entire audience."
+    },
+    {
+        "word": "abstemious",
+        "meaning": "Characterized by moderation and self-restraint, particularly in terms of consuming food and drink.",
+        "example": "His abstemious lifestyle was evident in his refusal of extravagant meals and alcoholic beverages during the festive season."
+    },
+    {
+        "word": "exegesis",
+        "meaning": "A critical explanation or interpretation of a text, especially a religious one.",
+        "example": "Her exegesis of the ancient manuscript revealed new insights into the cultural practices of the time."
+    },
+    {
+        "word": "circuitous",
+        "meaning": "Being longer than the most direct way; not going straight to the point.",
+        "example": "His explanation was so circuitous that it left everyone more confused than before."
+    },
+    {
+        "word": "pluvial",
+        "meaning": "Relating to or characterized by rainfall.",
+        "example": "The pluvial period significantly altered the geography of the valley, filling it with lush vegetation."
+    },
+    {
+        "word": "pulverize",
+        "meaning": "To reduce to fine particles by crushing or grinding.",
+        "example": "The ancient grain was pulverized into flour using a traditional stone mill."
+    },
+    {
+        "word": "atavism",
+        "meaning": "The recurrence of a trait or characteristic typical of ancestral forms and usually due to genetic recombination.",
+        "example": "In exploring human evolution, researchers often point to atavism to explain the reappearance of primitive features in modern humans."
+    },
+    {
+        "word": "camaraderie",
+        "meaning": "A spirit of friendship and community among individuals or groups, often arising from shared experiences or goals.",
+        "example": "The camaraderie among team members was evident as they celebrated their success after months of hard work."
+    },
+    {
+        "word": "rhapsody",
+        "meaning": "An enthusiastic or ecstatic expression of feeling, often in the form of an art piece or literary work.",
+        "example": "The poet's latest collection was a rhapsody of emotions, capturing the profound beauty of everyday life."
+    },
+    {
+        "word": "multifarious",
+        "meaning": "Having many varied parts or aspects; diverse.",
+        "example": "The multifarious nature of the university's curriculum allows students to explore a wide array of subjects."
+    },
+    {
+        "word": "effulgence",
+        "meaning": "A brilliant radiance or shining brightness.",
+        "example": "The effulgence of the morning sunlight flooding through the window awakened her gently from her sleep."
+    },
+    {
+        "word": "infinitesimal",
+        "meaning": "Extremely small; an amount or quantity so tiny as to be almost negligible.",
+        "example": "The impact on the environment was infinitesimal, barely measurable with current technological instruments."
+    },
+    {
+        "word": "elucidate",
+        "meaning": "To make something clear or explain it in detail.",
+        "example": "The professor sought to elucidate the complex theories with simple examples."
+    },
+    {
+        "word": "cathartic",
+        "meaning": "Providing psychological relief through the expression of strong emotions.",
+        "example": "Writing poetry can be a cathartic experience, allowing individuals to explore and release their deepest feelings."
+    },
+    {
+        "word": "perceptive",
+        "meaning": "Having a keen sense of understanding or discernment that allows for deep insight into situations or matters.",
+        "example": "Her perceptive analysis of the text shed new light on its underlying themes and symbolism."
+    },
+    {
+        "word": "unctuous",
+        "meaning": "Excessively flattering or ingratiating; oily in texture or quality.",
+        "example": "The speaker's unctuous compliments felt insincere, leaving the audience with a sense of discomfort."
+    },
+    {
+        "word": "polemical",
+        "meaning": "Relating to or involving strongly critical or contentious writing or speech.",
+        "example": "The scholar's polemical essay sparked intense debate among his peers, challenging widely accepted theories."
+    },
+    {
+        "word": "philippic",
+        "meaning": "A bitter or impassioned speech of denunciation; a tirade.",
+        "example": "In his latest article, the columnist delivered a philippic against the government's policies."
+    },
+    {
+        "word": "tacit",
+        "meaning": "Understood or implied without being stated openly.",
+        "example": "Although the agreement was not explicitly documented, there was a tacit understanding among the team members regarding their roles in the project."
+    },
+    {
+        "word": "impetuous",
+        "meaning": "Acting or done quickly and without thought or care; impulsive.",
+        "example": "His impetuous decision to leave the job caught everyone off guard."
+    },
+    {
+        "word": "inculcate",
+        "meaning": "To instil an idea, attitude, or habit by persistent instruction.",
+        "example": "The professor sought to inculcate a sense of critical thinking in her students through rigorous debate and analysis."
+    },
+    {
+        "word": "abrogate",
+        "meaning": "To formally abolish or repeal a law, right, or agreement.",
+        "example": "The government decided to abrogate the outdated treaty, citing irrelevance in the current geopolitical climate."
+    },
+    {
+        "word": "archetype",
+        "meaning": "A very typical example of a certain person or thing; an original that has been imitated.",
+        "example": "In literature, the archetype of the hero's journey is prevalent across cultures and time periods."
+    },
+    {
+        "word": "altruism",
+        "meaning": "The selfless concern for the well-being of others, often at a cost to oneself.",
+        "example": "His decision to donate anonymously to the charity was a true act of altruism."
+    },
+    {
+        "word": "ubiquity",
+        "meaning": "The state of being everywhere at once; omnipresence.",
+        "example": "The ubiquity of smartphones in modern society has transformed the way we communicate and access information."
+    },
+    {
+        "word": "recumbent",
+        "meaning": "Lying down or in a position of comfort or rest; reclining.",
+        "example": "The recumbent figure in the painting exuded a sense of peaceful repose."
+    },
+    {
+        "word": "ratiocination",
+        "meaning": "The process of logical reasoning or exact thinking, especially used in argumentation or problem-solving contexts.",
+        "example": "In the philosophy class, students were tested on their ability to engage in ratiocination to dissect complex arguments presented by the philosophers."
+    },
+    {
+        "word": "peregrination",
+        "meaning": "A long journey or period of wandering, particularly one undertaken with a specific purpose or goal.",
+        "example": "Her peregrination across the continents informed her comprehensive thesis on cultural exchange."
+    },
+    {
+        "word": "insuperable",
+        "meaning": "Impossible to overcome or defeat.",
+        "example": "The team faced insuperable odds but continued to fight fervently towards their goal."
+    },
+    {
+        "word": "ebullition",
+        "meaning": "The action of bubbling or boiling; a sudden outburst of emotion or violence.",
+        "example": "The professor's ebullition of enthusiasm invigorated the lecture, captivating students with his fervent delivery."
+    },
+    {
+        "word": "emollient",
+        "meaning": "A substance that softens or moisturizes the skin.",
+        "example": "The dermatologist recommended an emollient cream to alleviate the patient's dry and irritated skin."
+    },
+    {
+        "word": "extraneous",
+        "meaning": "Not constituting a vital part; irrelevant or unrelated to the subject being dealt with.",
+        "example": "His essay contained numerous extraneous details that distracted from the main argument."
+    },
+    {
+        "word": "subjugate",
+        "meaning": "To bring under control or domination, especially by conquest.",
+        "example": "The empire\u2019s primary goal was to subjugate neighbouring territories to expand its influence."
+    },
+    {
+        "word": "hermeneutic",
+        "meaning": "Related to the interpretation and understanding of texts, especially literary, biblical, or philosophical ones.",
+        "example": "The hermeneutic approach of the scholar offered new insights into the ancient manuscript."
+    },
+    {
+        "word": "impecunious",
+        "meaning": "Having little or no money; penniless or poor.",
+        "example": "The impecunious scholar relied on the university's financial aid to continue his studies."
+    },
+    {
+        "word": "labyrinthine",
+        "meaning": "Intricate and confusingly complex, resembling a labyrinth in form or complexity.",
+        "example": "The labyrinthine corridors of the ancient castle were difficult to navigate without a map."
+    },
+    {
+        "word": "recondite",
+        "meaning": "Little known or obscure; requiring special knowledge to understand.",
+        "example": "The professor's lecture on recondite theories of quantum mechanics left many students bewildered but intrigued."
+    },
+    {
+        "word": "paragon",
+        "meaning": "A person or thing regarded as a perfect example of a particular quality; a model of excellence.",
+        "example": "The professor was seen as a paragon of intellect and integrity by his students and colleagues alike."
+    },
+    {
+        "word": "obviate",
+        "meaning": "To anticipate and prevent a difficulty or to make an action unnecessary through effective measures.",
+        "example": "The new software update aims to obviate user security concerns by implementing stringent data protection protocols."
+    },
+    {
+        "word": "parsimonious",
+        "meaning": "Unwilling to spend money or use resources; stingy or frugal.",
+        "example": "Despite his wealth, the professor lived a parsimonious lifestyle, often choosing to mend his old clothes rather than buy new ones."
+    },
+    {
+        "word": "endemic",
+        "meaning": "Regularly found among particular people or in a certain area.",
+        "example": "The disease was endemic to the remote island, affecting nearly every household."
+    },
+    {
+        "word": "elucidation",
+        "meaning": "The act of clarifying or explaining something clearly.",
+        "example": "The professor's elucidation of the complex theory made it accessible to all the students in the class."
+    },
+    {
+        "word": "antediluvian",
+        "meaning": "Extremely old-fashioned or outdated; pertaining to the time before the biblical Flood.",
+        "example": "His antediluvian views on technology make him resistant to any digital innovations in the workplace."
+    },
+    {
+        "word": "ostracise",
+        "meaning": "To exclude someone from a society or group.",
+        "example": "After the controversy, the politician felt ostracised by his own party members."
+    },
+    {
+        "word": "interpolate",
+        "meaning": "To insert something, often words, between other things; in mathematics, it refers to estimating values within the range of a discrete set of known data points.",
+        "example": "In her research paper, she had to interpolate additional comments to clarify her argument."
+    },
+    {
+        "word": "quintessential",
+        "meaning": "Representing the most perfect or typical example of a quality or class.",
+        "example": "She is the quintessential student, always eager to learn and excel in her studies."
+    },
+    {
+        "word": "diaphanous",
+        "meaning": "Light, delicate, and translucent, especially of fabric.",
+        "example": "The diaphanous curtains fluttered in the gentle breeze, softly diffusing the afternoon light."
+    },
+    {
+        "word": "concatenate",
+        "meaning": "To link together in a series or chain.",
+        "example": "In her essay, she was careful to concatenate her arguments logically to support her thesis."
+    },
+    {
+        "word": "conciliatory",
+        "meaning": "Intended or likely to placate or pacify; making or willing to make concessions to overcome disagreement or hostility.",
+        "example": "The diplomat's conciliatory approach helped ease tensions between the two countries."
+    },
+    {
+        "word": "ineffaceable",
+        "meaning": "Impossible to be erased or forgotten.",
+        "example": "The trauma left an ineffaceable mark on his psyche that influenced his future interactions."
+    },
+    {
+        "word": "expiate",
+        "meaning": "To atone for guilt or sins by making amends or reparations.",
+        "example": "To expiate his past mistakes, he dedicated his time to helping those in need."
+    },
+    {
+        "word": "vociferous",
+        "meaning": "Expressing opinions or feelings loudly and forcefully.",
+        "example": "The vociferous debate in the lecture hall underscored the passionately held beliefs of the students."
+    },
+    {
+        "word": "quandary",
+        "meaning": "A state of perplexity or uncertainty over what to do in a difficult situation.",
+        "example": "Faced with a moral quandary, she struggled to choose between her loyalty to her friend and her commitment to honesty."
+    },
+    {
+        "word": "incongruous",
+        "meaning": "Not in harmony or keeping with the surroundings or other aspects of something; unsuited or inconsistent.",
+        "example": "The modern sculpture seemed incongruous against the backdrop of the ancient castle."
+    },
+    {
+        "word": "lacustrine",
+        "meaning": "Relating to or associated with lakes.",
+        "example": "The lacustrine deposits in the area provide significant insights into the palaeoenvironmental conditions of the region."
+    },
+    {
+        "word": "epistemic",
+        "meaning": "Relating to knowledge or the investigation of what distinguishes justified belief from opinion.",
+        "example": "The philosopher's epistemic inquiry into the nature of truth challenged the assumptions of many established theories."
+    },
+    {
+        "word": "cogitation",
+        "meaning": "The action of thinking deeply about something; contemplation or reflection.",
+        "example": "His cogitation on the complexities of human nature led him to profound insights."
+    },
+    {
+        "word": "spurious",
+        "meaning": "Not genuine, authentic, or true; not from a true, proper, or legitimate source.",
+        "example": "The historian dismissed the document as spurious, pointing out several inconsistencies in its details."
+    },
+    {
+        "word": "irenic",
+        "meaning": "Aiming at or conducive to peace or reconciliation.",
+        "example": "The diplomat's irenic approach helped to ease tensions between the two conflicting nations."
+    },
+    {
+        "word": "precarious",
+        "meaning": "Not securely held or in position; dangerously likely to fall or collapse; dependent on chance or uncertain conditions.",
+        "example": "The workers were in a precarious situation, balancing on the edge of the scaffolding without proper safety measures."
+    },
+    {
+        "word": "metamorphosis",
+        "meaning": "A marked change in appearance, character, or function, often involving a transformation that occurs at different stages of development or evolution.",
+        "example": "The caterpillar's metamorphosis into a butterfly is a classic example of transformation in nature."
+    },
+    {
+        "word": "bifurcate",
+        "meaning": "To divide or fork into two branches or parts.",
+        "example": "In the dense forest, the path seemed to bifurcate, leading in two entirely different directions."
+    },
+    {
+        "word": "reverie",
+        "meaning": "A state of being pleasantly lost in one's thoughts; a daydream.",
+        "example": "While gazing out the window, she was lost in a reverie, imagining herself in distant lands."
+    },
+    {
+        "word": "tenebrous",
+        "meaning": "Dark, shadowy, or obscure, often used to describe a gloomy or mysterious atmosphere.",
+        "example": "The tenebrous forest loomed before them, casting an eerie silence that suggested undiscovered secrets."
+    },
+    {
+        "word": "allegory",
+        "meaning": "A narrative technique in which characters and events represent broader themes and abstract concepts, often conveying moral, spiritual, or political meanings.",
+        "example": "George Orwell's 'Animal Farm' serves as a powerful allegory for the Russian Revolution, using a farm of talking animals to critique totalitarianism."
+    },
+    {
+        "word": "puissant",
+        "meaning": "Having great power or influence.",
+        "example": "The puissant leader shaped the futures of nations through his decisive actions and visionary policies."
+    },
+    {
+        "word": "raucous",
+        "meaning": "Making or constituting a disturbingly harsh and loud noise.",
+        "example": "The raucous laughter from the back of the room made it difficult for the teacher to maintain focus during the lecture."
+    },
+    {
+        "word": "peregrinate",
+        "meaning": "To travel or wander around from place to place, especially on foot.",
+        "example": "During his gap year, he chose to peregrinate across Europe, immersing himself in different cultures."
+    },
+    {
+        "word": "apothegm",
+        "meaning": "A concise, clever, and often paradoxical statement or saying.",
+        "example": "The professor was known for her frequent use of apothegms, which succinctly captured complex ideas in a few words."
+    },
+    {
+        "word": "ancillary",
+        "meaning": "providing support or assistance, often in a secondary capacity",
+        "example": "The ancillary services offered by the university, such as counselling and career advice, play a crucial role in enhancing student well-being."
+    },
+    {
+        "word": "quintessence",
+        "meaning": "The most perfect or typical example of a quality or class.",
+        "example": "Her performance in the play was the quintessence of grace and poise, captivating the audience with every movement."
+    },
+    {
+        "word": "aconite",
+        "meaning": "A type of poisonous flowering plant, also known as monkshood, which has historically been used in medicine and also as a poison.",
+        "example": "The ancient Greeks revered aconite for its medicinal properties, yet they also feared its toxic potential."
+    },
+    {
+        "word": "altruistic",
+        "meaning": "Showing a selfless concern for the well-being of others; unselfish.",
+        "example": "Her altruistic behaviour was evident when she volunteered countless hours to help the local charity without expecting anything in return."
+    },
+    {
+        "word": "bellicose",
+        "meaning": "Demonstrating aggression and willingness to fight.",
+        "example": "The bellicose rhetoric employed by the leaders of both nations raised concerns over the potential for conflict."
+    },
+    {
+        "word": "epiphany",
+        "meaning": "A moment of sudden revelation or insight, especially one that changes a person's understanding or perception.",
+        "example": "After years of contemplation, he experienced an epiphany that transformed his approach to life's challenges."
+    },
+    {
+        "word": "insidious",
+        "meaning": "Proceeding in a gradual, subtle way but with harmful effects.",
+        "example": "The insidious spread of misinformation can undermine public trust in institutions."
+    },
+    {
+        "word": "salient",
+        "meaning": "Most noticeable or important; standing out prominently.",
+        "example": "The salient features of the report highlighted the urgent need for policy reform."
+    },
+    {
+        "word": "voracious",
+        "meaning": "having a very eager approach to an activity; extremely greedy or enthusiastic.",
+        "example": "His voracious appetite for knowledge led him to read voraciously, consuming books on a multitude of subjects."
+    },
+    {
+        "word": "neophyte",
+        "meaning": "A person who is new to a subject, skill, or belief; a beginner.",
+        "example": "As a neophyte in the world of philosophy, she eagerly absorbed the teachings of her professors."
+    },
+    {
+        "word": "evocative",
+        "meaning": "bringing strong memories, feelings, or images to mind.",
+        "example": "The evocative language used in the poem transported the readers to a different time and place, stirring emotions long forgotten."
+    },
+    {
+        "word": "intrinsic",
+        "meaning": "Belonging naturally; essential or inherent to something.",
+        "example": "The intrinsic value of art lies not only in its aesthetic appeal but also in its ability to provoke thought and emotion."
+    },
+    {
+        "word": "pervasive",
+        "meaning": "Existing or being everywhere, often in a way that is difficult to detect; widespread.",
+        "example": "The pervasive influence of social media on contemporary communication cannot be overstated."
+    },
+    {
+        "word": "dichotomy",
+        "meaning": "A division or contrast between two things that are represented as being opposed or entirely different.",
+        "example": "The dichotomy between wealth and poverty in the city highlighted the growing social divide."
+    },
+    {
+        "word": "prodigious",
+        "meaning": "Remarkably impressive or extraordinary in size, quantity, or degree.",
+        "example": "The scientist's prodigious research output has significantly advanced the field of renewable energy."
+    },
+    {
+        "word": "melancholy",
+        "meaning": "A deep, persistent sadness or a reflective state of sorrow, often with an understanding of the causes behind the feeling.",
+        "example": "The melancholy that enveloped the room was palpable as the students contemplated the tragic ending of the novel."
+    },
+    {
+        "word": "languid",
+        "meaning": "Displaying or having a disinclination for physical exertion; slow and relaxed, often associated with a sense of weakness or fatigue.",
+        "example": "After several hours of studying, she felt languid and decided to take a break to recharge her energy."
+    },
+    {
+        "word": "austere",
+        "meaning": "Severe or strict in manner, attitude, or appearance; having a plain and simple design or nature.",
+        "example": "The monastery's austere surroundings reflected the monks' dedication to a life of simplicity and discipline."
+    },
+    {
+        "word": "pithy",
+        "meaning": "Concise and forcefully expressive; presenting an idea clearly and succinctly.",
+        "example": "The speaker's pithy remarks made the complex topic accessible to all attendees."
+    },
+    {
+        "word": "cacophony",
+        "meaning": "A harsh, discordant mixture of sounds.",
+        "example": "The cacophony of the city streets overwhelmed her senses as she tried to navigate through the throngs of people and vehicles."
+    },
+    {
+        "word": "transcendent",
+        "meaning": "Going beyond the limits of ordinary experience; surpassing; exceptional.",
+        "example": "The artist's work is often described as transcendent, as it evokes emotions that resonate deeply with the audience."
+    },
+    {
+        "word": "ethereal",
+        "meaning": "Extremely delicate and light in a way that seems too perfect for this world; otherworldly.",
+        "example": "The artist's painting depicted an ethereal landscape that seemed to exist beyond the confines of reality."
+    },
+    {
+        "word": "tenacious",
+        "meaning": "Holding fast; characterised by keeping a firm hold; persistent in maintaining, adhering to, or seeking something valued.",
+        "example": "The scientist's tenacious pursuit of knowledge led to significant breakthroughs in her field."
+    },
+    {
+        "word": "torpid",
+        "meaning": "Mentally or physically inactive; lethargic or sluggish.",
+        "example": "After several hours of intense discussion, the students felt torpid and struggled to engage with the new material."
+    },
+    {
+        "word": "resilient",
+        "meaning": "Able to recover quickly from difficulties or setbacks; displaying toughness and adaptability.",
+        "example": "The community proved to be incredibly resilient in the face of adversity, rebuilding their lives after the natural disaster."
+    },
+    {
+        "word": "neologism",
+        "meaning": "A newly coined word or expression that may be in the process of entering common usage.",
+        "example": "The rise of digital communication has led to the introduction of various neologisms, such as 'selfie' and 'ghosting'."
+    },
+    {
+        "word": "rhetoric",
+        "meaning": "The art of effective or persuasive speaking or writing, often including the use of figures of speech and other compositional techniques.",
+        "example": "Her rhetoric during the debate captivated the audience and effectively conveyed her argument."
+    },
+    {
+        "word": "antipathy",
+        "meaning": "A deep-seated feeling of aversion or dislike towards someone or something.",
+        "example": "Her antipathy for dishonesty was evident in her choice of friends."
+    },
+    {
+        "word": "dogmatic",
+        "meaning": "Characterised by the expression of opinions very strongly or positively as if they were facts; asserting opinions in an arrogant manner without consideration of evidence or the opinions of others.",
+        "example": "The professor's dogmatic approach to the subject left little room for debate, much to the dismay of his students who sought a more nuanced discussion."
+    },
+    {
+        "word": "imperturbable",
+        "meaning": "Unable to be upset or excited; calm.",
+        "example": "Despite the chaos surrounding her, the imperturbable teacher maintained her composure and continued with the lesson."
+    },
+    {
+        "word": "panoply",
+        "meaning": "A complete or impressive collection of things, often referring to a wide range of elements or a protective covering.",
+        "example": "The museum displayed a panoply of ancient artefacts, showcasing the rich heritage of several civilisations."
+    },
+    {
+        "word": "sanguine",
+        "meaning": "Optimistically cheerful and confident, especially in a difficult situation.",
+        "example": "Despite the numerous setbacks faced during the project, she remained sanguine, believing that their hard work would eventually pay off."
+    },
+    {
+        "word": "arduous",
+        "meaning": "Involving or requiring strenuous effort; difficult and tiring.",
+        "example": "The students found the task of writing a lengthy thesis to be an arduous journey that tested their resolve."
+    },
+    {
+        "word": "maverick",
+        "meaning": "An independent-minded person who does not conform to the norms of a particular group or organisation, often characterised by their unconventional approach.",
+        "example": "The maverick scientist conducted groundbreaking research that challenged established theories and sparked lively debate within the academic community."
+    },
+    {
+        "word": "intrepid",
+        "meaning": "Fearless and adventurous, often in the context of facing challenges or dangers.",
+        "example": "The intrepid explorers ventured deep into the uncharted forest, undeterred by the dangers that lay ahead."
+    },
+    {
+        "word": "phlegmatic",
+        "meaning": "Having an unemotional and stolidly calm disposition; not easily excited or upset.",
+        "example": "Despite the chaos around him, he remained phlegmatic, handling the situation with a level-headed indifference."
+    },
+    {
+        "word": " inefficacious",
+        "meaning": "not producing the desired effect or results; ineffective.",
+        "example": "Despite their best efforts, the new policies proved inefficacious in reducing the rate of unemployment."
+    },
+    {
+        "word": "tenet",
+        "meaning": "A principle or belief, especially one of the main principles of a religion or philosophy.",
+        "example": "The central tenet of democracy is the belief in the equality of all individuals."
+    },
+    {
+        "word": "paradoxical",
+        "meaning": "Seemingly self-contradictory or opposed to common sense, yet perhaps true in some way.",
+        "example": "The paradoxical nature of the statement sparked a vigorous debate among the philosophers."
+    },
+    {
+        "word": "mendacious",
+        "meaning": "Not telling the truth; lying or deceptive in nature.",
+        "example": "The politician's mendacious statements were ultimately uncovered, leading to a significant loss of public trust."
+    },
+    {
+        "word": "wheedle",
+        "meaning": "To employ flattery, persuasion, or deceit to influence someone to do something.",
+        "example": "Despite his initial reluctance, she managed to wheedle him into attending the social event by complimenting his literary skills."
+    },
+    {
+        "word": "nihilism",
+        "meaning": "A philosophical viewpoint that rejects generally accepted beliefs, norms, and values, often asserting that life is without objective meaning, purpose, or intrinsic value.",
+        "example": "The rise of nihilism in contemporary literature often reflects a deep disillusionment with traditional societal structures and beliefs."
+    },
+    {
+        "word": "luminous",
+        "meaning": "Emitting or reflecting light; bright or shining.",
+        "example": "The luminous stars illuminated the night sky, creating a breathtaking view."
+    },
+    {
+        "word": "sublime",
+        "meaning": "Of such excellence or beauty that it inspires great admiration or awe.",
+        "example": "The sublime landscape of the Scottish Highlands captivated every traveller with its majestic beauty."
+    },
+    {
+        "word": "equivocal",
+        "meaning": "Open to more than one interpretation; ambiguous.",
+        "example": "The politician's response was equivocal, leaving the public uncertain about his true intentions."
+    },
+    {
+        "word": "archipelagic",
+        "meaning": "Relating to or characteristic of an archipelago; often used to describe a series of islands or a region made up of many islands.",
+        "example": "The archipelagic nations of the Pacific are rich in biodiversity and cultural heritage, each island offering a unique perspective on life at sea."
+    },
+    {
+        "word": "profound",
+        "meaning": "having deep meaning or significance; showing great insight or understanding.",
+        "example": "The professor's lecture on existential philosophy was so profound that it left the students contemplating their own beliefs for days."
+    },
+    {
+        "word": "dissonance",
+        "meaning": "A lack of harmony among musical notes or a disagreement or clash between ideas, beliefs, or attitudes.",
+        "example": "The dissonance between the politician's promises and their actions led to widespread public scepticism."
+    },
+    {
+        "word": "Lugubrious",
+        "meaning": "Looking or sounding sad and dismal.",
+        "example": "His lugubrious expression after hearing the bad news cast a shadow over the usually vibrant atmosphere of the gathering."
+    },
+    {
+        "word": "transmute",
+        "meaning": "to change in form, nature, or substance; to convert one thing into another.",
+        "example": "The scientist aimed to transmute base metals into gold through a series of complex chemical reactions."
+    },
+    {
+        "word": "transitory",
+        "meaning": "Lasting for a short period of time; temporary.",
+        "example": "The transitory nature of youth often leads individuals to embrace every fleeting moment."
+    },
+    {
+        "word": "soporific",
+        "meaning": "causing or tending to cause sleep; often used to describe something that induces drowsiness.",
+        "example": "The professor's monotone delivery had a soporific effect on the students, many of whom struggled to stay awake during the long lecture."
+    },
+    {
+        "word": "perambulate",
+        "meaning": "To walk or travel through a place, especially for the purpose of inspection or surveying.",
+        "example": "The researcher decided to perambulate the ancient ruins to better understand their historical context."
+    },
+    {
+        "word": "sophistry",
+        "meaning": "The use of fallacious arguments, especially with the intention of deceiving; a subtle or misleading reasoning.",
+        "example": "The politician's speech was filled with sophistry, aimed more at persuading the audience than presenting the truth."
+    },
+    {
+        "word": "nebulous",
+        "meaning": "Vague or ill-defined; lacking a clear form or limits.",
+        "example": "The professor's explanation of the concept remained nebulous, leaving students more confused than informed."
+    },
+    {
+        "word": "dichotomous",
+        "meaning": "Divided or dividing into two sharply distinguished or opposed parts or classifications.",
+        "example": "The dichotomous nature of the debate highlighted the stark differences in opinion between the two scholars."
+    },
+    {
+        "word": "antebellum",
+        "meaning": "Relating to the period before a war, especially the American Civil War.",
+        "example": "The antebellum period in the United States was marked by significant social, economic, and political changes that ultimately led to the Civil War."
+    },
+    {
+        "word": "inundate",
+        "meaning": "to overwhelm someone with things or people to be dealt with; to flood.",
+        "example": "The professor was inundated with requests for letters of recommendation at the end of the academic year."
+    },
+    {
+        "word": "pristine",
+        "meaning": "In its original condition; unspoilt or uncorrupted.",
+        "example": "The pristine beaches of the island remain untouched by pollution, attracting nature lovers from around the globe."
+    },
+    {
+        "word": "emulate",
+        "meaning": "to imitate with the intention of matching or surpassing the model",
+        "example": "In her pursuit of excellence, she sought to emulate the techniques of the great artists she admired."
+    },
+    {
+        "word": "coalesce",
+        "meaning": "To come together to form one mass or whole.",
+        "example": "The disparate ideas began to coalesce into a coherent theory during the discussion."
+    },
+    {
+        "word": "crucible",
+        "meaning": "A severe test or trial, often used metaphorically to describe a situation that brings out certain qualities or characteristics, especially in people.",
+        "example": "The harsh conditions of the expedition served as a crucible, revealing the true character of each member of the team."
+    },
+    {
+        "word": "articulate",
+        "meaning": "to express an idea or feeling fluently and coherently.",
+        "example": "The speaker was able to articulate his thoughts on the complex issue with remarkable clarity, making it easier for the audience to understand."
+    },
+    {
+        "word": "aegis",
+        "meaning": "protection, support, or sponsorship, often provided by a powerful entity.",
+        "example": "The research programme was conducted under the aegis of a renowned university, ensuring its credibility and financial backing."
+    },
+    {
+        "word": "fastidious",
+        "meaning": "very attentive to detail and accuracy, often excessively so; difficult to please.",
+        "example": "The fastidious editor spent hours revising the manuscript, ensuring that every word was precisely chosen."
+    },
+    {
+        "word": "pseudonym",
+        "meaning": "A fictitious name used by an author to conceal their identity.",
+        "example": "Many writers choose to publish under a pseudonym to maintain their privacy and separate their personal life from their literary work."
+    },
+    {
+        "word": "exacerbate",
+        "meaning": "To make a problem, bad situation, or negative feeling worse.",
+        "example": "The heavy rain and subsequent flooding served to exacerbate the already dire conditions in the affected region."
+    },
+    {
+        "word": "remonstrate",
+        "meaning": "To express earnest opposition or protest; to expostulate or argue against something.",
+        "example": "The students decided to remonstrate against the proposed changes to the curriculum, highlighting their concerns about the impact on their education."
+    },
+    {
+        "word": "imerance",
+        "meaning": "a state of intense romantic desire and longing for someone, often characterised by intrusive thoughts, idealisation, and an overwhelming need to be with the object of affection.",
+        "example": "His feelings of imerance were palpable as he couldn\u2019t focus on anything else, constantly daydreaming about their next encounter."
+    },
+    {
+        "word": "fortitude",
+        "meaning": "Courage and strength in facing adversity or difficulty.",
+        "example": "Despite the overwhelming challenges, her fortitude allowed her to persevere through the darkest times."
+    },
+    {
+        "word": "chiaroscuro",
+        "meaning": "The use of strong contrasts between light and dark to create a sense of volume in modelling three-dimensional objects and figures.",
+        "example": "The artist employed chiaroscuro to give depth and life to the figures in his painting, creating a striking interplay between shadow and illumination."
+    },
+    {
+        "word": "philanthropy",
+        "meaning": "The desire to promote the welfare of others, typically through the donation of money, resources, or time to charitable causes.",
+        "example": "Her philanthropic efforts have significantly improved the lives of many underprivileged children in the community."
+    },
+    {
+        "word": "effrontery",
+        "meaning": "A boldness or audacity that is often considered rude or disrespectful.",
+        "example": "The student's effrontery in questioning the teacher's authority shocked the entire classroom."
+    },
+    {
+        "word": "languor",
+        "meaning": "A state of weakness or fatigue, often accompanied by a dreamy or relaxed mood.",
+        "example": "After a long day of studying, she sank into the sofa, feeling a gentle languor envelop her as she drifted off to sleep."
+    },
+    {
+        "word": "dilatory",
+        "meaning": "Causing delay or slow to act; intended to waste time.",
+        "example": "The student's dilatory approach to completing assignments resulted in missed deadlines and disappointing grades."
+    },
+    {
+        "word": "metaphor",
+        "meaning": "A figure of speech in which a word or phrase is applied to an object or action to which it is not literally applicable, often used to suggest a likeness or analogy.",
+        "example": "The teacher used a metaphor to illustrate the complexity of human emotions, comparing them to a turbulent sea."
+    },
+    {
+        "word": "invigorate",
+        "meaning": "to give strength, energy, or vitality to someone or something.",
+        "example": "The coach's motivational speech was designed to invigorate the team before the big match."
+    },
+    {
+        "word": "inasmuch",
+        "meaning": "to the extent that; since; because",
+        "example": "Inasmuch as the project requires significant funding, we must seek external investment to ensure its success."
+    },
+    {
+        "word": "Lethargic",
+        "meaning": "Affected by lethargy; sluggish and apathetic in nature.",
+        "example": "After a night of restless sleep, she felt lethargic and found it difficult to concentrate during her morning classes."
+    },
+    {
+        "word": "concomitant",
+        "meaning": "Existing or occurring simultaneously with something else; accompanying or associated.",
+        "example": "The rise of digital technology has had concomitant effects on communication styles and social interactions."
+    },
+    {
+        "word": "sonder",
+        "meaning": "the profound feeling of realising that everyone around you has a life as vivid and complex as your own.",
+        "example": "As she watched the bustling crowd, she felt a sudden sense of sonder, appreciating that each individual had their own unique story and struggles."
+    },
+    {
+        "word": "polemics",
+        "meaning": "The art or practice of engaging in controversial debate or dispute; often involving strong verbal or written attacks against a specific doctrine, position, or individual.",
+        "example": "The author's latest book on climate change was notable for its polemics, challenging the complacency of governments in the face of environmental degradation."
+    },
+    {
+        "word": "interstice",
+        "meaning": "A small or narrow space between things or parts, often used to refer to gaps within a solid structure or framework.",
+        "example": "The artist cleverly utilised the interstice between the frames to create a sense of depth in the painting."
+    },
+    {
+        "word": "revere",
+        "meaning": "To regard someone or something with deep respect and admiration.",
+        "example": "Many cultures revere their ancestors, honouring their memory through rituals and stories."
+    },
+    {
+        "word": "vorfreude",
+        "meaning": "a German term that refers to the joyful, intense anticipation that one feels when waiting for something pleasurable or exciting.",
+        "example": "As the day of the concert approached, she was filled with vorfreude, eagerly counting down the hours until the event."
+    },
+    {
+        "word": "hubris",
+        "meaning": "Excessive pride or self-confidence, often leading to a downfall.",
+        "example": "The leader's hubris blinded him to the warnings of his advisors, resulting in disastrous consequences for the nation."
+    },
+    {
+        "word": "nefarious",
+        "meaning": "Wicked or criminal in nature; morally depraved.",
+        "example": "The nefarious plans of the villain were uncovered just in time to save the city from destruction."
+    },
+    {
+        "word": "antiquity",
+        "meaning": "The ancient past, especially the period before the Middle Ages.",
+        "example": "The study of antiquity reveals the rich tapestry of human civilization, encompassing the philosophies, art, and cultures of ancient societies."
+    },
+    {
+        "word": "sophrosyne",
+        "meaning": "A state of being where self-control, moderation, and balance are maintained, particularly in one's emotions and desires.",
+        "example": "The philosopher argued that true happiness could only be attained through sophrosyne, leading a life of moderation rather than excess."
+    },
+    {
+        "word": "scrutiny",
+        "meaning": "Critical observation or examination of something in detail.",
+        "example": "The researcher faced intense scrutiny from her peers regarding the validity of her experimental methods."
+    },
+    {
+        "word": "pluralistic",
+        "meaning": "Relating to or advocating for the coexistence of multiple different groups, ideas, or cultures within a society or context.",
+        "example": "The pluralistic nature of the city allowed for a rich tapestry of cultural expressions and interactions among its diverse inhabitants."
+    },
+    {
+        "word": "untenable",
+        "meaning": "Not able to be maintained or defended against attack or objection; incapable of being justified.",
+        "example": "The scientist argued that the theory was untenable as it contradicted established research and lacked empirical support."
+    },
+    {
+        "word": "translucent",
+        "meaning": "Allowing light to pass through, but not completely clear or transparent; partially transparent.",
+        "example": "The translucent fabric of the curtains filtered the sunlight, creating a soft glow in the room."
+    },
+    {
+        "word": "auspicious",
+        "meaning": "Conducive to success; favourable; giving signs of success or fortune.",
+        "example": "The clear blue skies on the day of the ceremony were seen as an auspicious sign for the couple\u2019s future together."
+    },
+    {
+        "word": "vitriolic",
+        "meaning": "filled with bitter criticism or malice; harshly scathing.",
+        "example": "The journalist's vitriolic review of the book caused a stir in the literary community, prompting discussions about the responsibilities of critics."
+    },
+    {
+        "word": "augmentation",
+        "meaning": "The process of making something greater by adding to it; an increase or enhancement.",
+        "example": "The professor proposed an augmentation of the curriculum to include more contemporary studies, ensuring it remained relevant to modern society."
+    },
+    {
+        "word": "eschew",
+        "meaning": "To deliberately avoid using or engaging in something.",
+        "example": "The professor advised her students to eschew vague generalisations in their essays and to focus on concrete evidence."
+    },
+    {
+        "word": "cognisant",
+        "meaning": "having knowledge or awareness of something",
+        "example": "The students were cognisant of the importance of academic integrity as they prepared for their examinations."
+    },
+    {
+        "word": "mendacity",
+        "meaning": "The quality of being untruthful or deceitful; a tendency to lie or misrepresent the truth.",
+        "example": "The politician's mendacity became evident when several fact-checkers debunked his claims during the debate."
+    },
+    {
+        "word": "incandescent",
+        "meaning": "Emitting light as a result of being heated; also, shining brightly or passionately; often used metaphorically to describe a person displaying intense emotion or brilliance.",
+        "example": "Her incandescent enthusiasm for literature inspired her peers to explore the depths of classic novels."
+    },
+    {
+        "word": "amorphous",
+        "meaning": "Lacking a definite shape or form; not organised or unified.",
+        "example": "The artist's work often conveyed an amorphous quality, suggesting emotions that were fluid and ever-changing."
+    },
+    {
+        "word": "erudite",
+        "meaning": "Having or showing great knowledge or learning.",
+        "example": "The erudite professor captivated the students with his extensive understanding of ancient civilisations."
+    },
+    {
+        "word": "innate",
+        "meaning": "Existing in one from birth; inborn; natural; inherent.",
+        "example": "The scientist proposed that the ability to learn language is an innate characteristic of humankind."
+    },
+    {
+        "word": "lachrymogenic",
+        "meaning": "Causing or producing tears.",
+        "example": "The film's lachrymogenic scenes brought many in the audience to tears."
+    },
+    {
+        "word": "opulent",
+        "meaning": "Characterised by wealth, luxury, and richness, often suggesting a lavish lifestyle or setting.",
+        "example": "The opulent decor of the palace reflected the grandeur of the royal family's extensive fortune."
+    },
+    {
+        "word": "subsume",
+        "meaning": "To include or absorb something into a larger category or group.",
+        "example": "The new theory tends to subsume previous theories under its broader framework, thus offering a more comprehensive understanding of the phenomenon."
+    },
+    {
+        "word": "lamentation",
+        "meaning": "The passionate expression of grief or sorrow; weeping or mourning.",
+        "example": "The lamentation of the artists conveyed deep emotional pain, resonating with the audience and interpreting loss vividly."
+    },
+    {
+        "word": "epistolary",
+        "meaning": "relating to the writing of letters or literary works in the form of letters.",
+        "example": "The novel was structured in an epistolary format, allowing readers to experience the characters' thoughts and emotions through their personal correspondence."
+    },
+    {
+        "word": "synthesis",
+        "meaning": "The combination of ideas to form a theory or system.",
+        "example": "The research team's synthesis of various theoretical perspectives led to a novel understanding of social dynamics."
+    },
+    {
+        "word": "magnanimity",
+        "meaning": "The quality of being generous or forgiving, especially towards a rival or less powerful person.",
+        "example": "His magnanimity was evident when he graciously congratulated his opponent after the debate."
+    },
+    {
+        "word": "redolent",
+        "meaning": "Strongly reminiscent or suggestive of something; having a strong, pleasant smell.",
+        "example": "The garden was redolent with the fragrance of blooming roses, evoking memories of summer afternoons."
+    },
+    {
+        "word": "inimitable",
+        "meaning": "Unique and impossible to imitate or replicate; having no equivalent.",
+        "example": "Her inimitable style set her apart from all other artists in the exhibition."
+    },
+    {
+        "word": "metaphysical",
+        "meaning": "Relating to the fundamental nature of reality and existence, often dealing with concepts that go beyond the physical or empirical, such as being, identity, and time.",
+        "example": "Philosophers have long debated metaphysical questions regarding the nature of existence and the universe."
+    },
+    {
+        "word": "elegiac",
+        "meaning": "Relating to or characteristic of a lament for the dead; mournful or expressing sorrow, often in a poetic context.",
+        "example": "The poet's elegiac verses captured the profound sense of loss experienced after the passing of a loved one."
+    },
+    {
+        "word": "ubiquitousness",
+        "meaning": "The state of being present everywhere at the same time; omnipresence.",
+        "example": "The ubiquitousness of smartphones in modern society has transformed the way we communicate and access information."
+    },
+    {
+        "word": "asseverate",
+        "meaning": "To declare or affirm solemnly and formally as true.",
+        "example": "The scientist was quick to asseverate the validity of her research findings, insisting that they were supported by robust evidence."
+    },
+    {
+        "word": "confluence",
+        "meaning": "The act or process of merging or flowing together, particularly of rivers or ideas.",
+        "example": "The confluence of diverse cultural perspectives in the discussion enriched the overall dialogue and fostered greater understanding among participants."
+    },
+    {
+        "word": "demagogue",
+        "meaning": "A political leader who seeks support by appealing to popular desires and prejudices rather than by using rational argument.",
+        "example": "The demagogue rallied the crowd by exploiting their fears and frustrations, promising easy solutions to complex issues."
+    },
+    {
+        "word": "extrapolate",
+        "meaning": "To extend the application of a concept or idea based on known data or trends, often used in the context of inferring unknown information.",
+        "example": "By analysing the current economic trends, the researchers were able to extrapolate potential future outcomes for the market."
+    },
+    {
+        "word": "gnosis",
+        "meaning": "Knowledge of spiritual mysteries; a deep, intuitive understanding.",
+        "example": "The ancient texts often speak of gnosis as a pathway to enlightenment and deeper awareness of the cosmos."
+    },
+    {
+        "word": "paradigmatic",
+        "meaning": "Serving as a typical example or pattern of something.",
+        "example": "The research provided a paradigmatic illustration of how effective teaching methodologies could enhance student engagement."
+    },
+    {
+        "word": "antithetical",
+        "meaning": "contradictory or directly opposed; representing a stark contrast.",
+        "example": "The antithetical views of the two philosophers ignited a fervent debate in the academic community."
+    },
+    {
+        "word": "inimical",
+        "meaning": "having a tendency to obstruct or harm; unfriendly or hostile.",
+        "example": "The inimical climate of the region made it difficult for any form of agriculture to thrive."
+    },
+    {
+        "word": "hegemony",
+        "meaning": "Leadership or dominance, especially by one country or social group over others.",
+        "example": "The hegemony of colonial powers in the 19th century shaped the political landscape of many regions around the world."
+    },
+    {
+        "word": "cogitative",
+        "meaning": "Relating to the process of thinking or contemplating; characterised by deep thought or reflection.",
+        "example": "The professor encouraged cogitative analysis of the literary text, prompting students to explore its deeper meanings."
+    },
+    {
+        "word": "dilapidated",
+        "meaning": "In a state of disrepair or ruin due to age or neglect.",
+        "example": "The once-grand mansion now stood dilapidated, with crumbling walls and overgrown gardens, a shadow of its former glory."
+    },
+    {
+        "word": "Liminal",
+        "meaning": "Relating to a transitional or intermediate stage, often associated with a threshold between different states or conditions.",
+        "example": "The concept of liminality is often explored in anthropology to understand the rituals that mark the transition from one phase of life to another."
+    },
+    {
+        "word": "oxymoron",
+        "meaning": "A figure of speech in which contradictory terms appear in conjunction.",
+        "example": "The phrase 'deafening silence' is a classic example of an oxymoron that encapsulates the paradox of a situation filled with overwhelming quiet."
+    },
+    {
+        "word": "garrulity",
+        "meaning": "The quality of being excessively talkative, especially on trivial matters.",
+        "example": "Her garrulity during the meeting distracted everyone from the important points being discussed."
+    },
+    {
+        "word": "idyllic",
+        "meaning": "charmingly simple and carefree, often suggesting a peaceful or picturesque scene.",
+        "example": "The village, nestled between the mountains and the sea, presented an idyllic retreat for weary travellers."
+    },
+    {
+        "word": "tranquility",
+        "meaning": "The state of being calm and peaceful; a serene state of mind often sought in stressful situations.",
+        "example": "Amid the chaos of city life, she found her tranquility in the quiet of the countryside."
+    },
+    {
+        "word": "quixotism",
+        "meaning": "The characteristic of being overly idealistic or romanticised in pursuit of noble ideals, often impractically so.",
+        "example": "His quixotism led him to embark on a mission to save every stray animal in the city, despite the challenges and limitations he faced."
+    },
+    {
+        "word": "impeccable",
+        "meaning": "In accordance with the highest standards; faultless, flawless or perfect.",
+        "example": "Her impeccable academic record made her a prime candidate for the prestigious scholarship."
+    },
+    {
+        "word": "subsidiary",
+        "meaning": "A company or organization controlled by another, usually larger one; or, something that is secondary or less important.",
+        "example": "The multinational corporation established a subsidiary in the region to enhance its market presence and operational efficiency."
+    },
+    {
+        "word": "temporal",
+        "meaning": "Relating to time; relating to worldly as opposed to spiritual affairs.",
+        "example": "The researchers studied how temporal changes in climate impacted the ecosystem over decades."
+    },
+    {
+        "word": "sacrilege",
+        "meaning": "The violation or desecration of something regarded as sacred.",
+        "example": "The vandalism of the historic church was seen as an act of sacrilege by the local community."
+    },
+    {
+        "word": "perpetuity",
+        "meaning": "The state of lasting forever or for an indefinitely long period of time.",
+        "example": "The trust was established to provide financial support to the community in perpetuity."
+    },
+    {
+        "word": "ethos",
+        "meaning": "The characteristic spirit, moral values, or beliefs of a particular community, culture, or organisation that influence its behaviour and practices.",
+        "example": "The university's ethos of academic excellence fosters a culture of inquiry and intellectual curiosity among its students."
+    },
+    {
+        "word": "grievous",
+        "meaning": "Causing great pain or suffering; serious or severe.",
+        "example": "The grievous consequences of the conflict left the community in mourning for years."
+    },
+    {
+        "word": "penultimate",
+        "meaning": "Referring to the second last item in a sequence.",
+        "example": "In the penultimate chapter of the novel, the protagonist faces their greatest challenge."
+    },
+    {
+        "word": "salience",
+        "meaning": "The quality of being particularly noticeable or important; prominence.",
+        "example": "The salience of the issue in the public debate highlighted the need for immediate policy intervention."
+    },
+    {
+        "word": "metonymy",
+        "meaning": "A figure of speech in which one word or phrase is substituted for another with which it is closely associated.",
+        "example": "In the phrase 'the pen is mightier than the sword', 'pen' is an example of metonymy referring to writing or words, while 'sword' refers to military force."
+    },
+    {
+        "word": "misanthrope",
+        "meaning": "A person who dislikes or distrusts humankind, often expressing a general disdain for human nature or society.",
+        "example": "The misanthrope would often retreat to solitude, finding solace away from the complexities and disappointments of other people's behaviours."
+    },
+    {
+        "word": "sentient",
+        "meaning": "Capable of perceiving, feeling, and experiencing sensations or emotions; having consciousness.",
+        "example": "The ethical implications of treating animals as sentient beings have become a significant topic in contemporary philosophy."
+    },
+    {
+        "word": "rapacious",
+        "meaning": "Having an insatiable greed for wealth or possessions; aggressively greedy or grasping.",
+        "example": "The rapacious corporate empire expanded its influence by absorbing smaller companies, leaving a trail of financial ruin in its wake."
+    },
+    {
+        "word": "lucid",
+        "meaning": "Expressed clearly and easy to understand; conveying clarity and coherence in thought or expression.",
+        "example": "The professor's lucid explanation of complex theories made the subject accessible to all students."
+    },
+    {
+        "word": "occlude",
+        "meaning": "To obstruct or prevent the passage of something; to shut something out or block it.",
+        "example": "The thick fog began to occlude the view of the once clear landscape, leaving the hikers disoriented."
+    },
+    {
+        "word": "conflate",
+        "meaning": "to combine or mix two or more distinct ideas, concepts, or entities into one, often leading to confusion or ambiguity.",
+        "example": "It is crucial not to conflate personal beliefs with factual information when presenting arguments in an academic paper."
+    },
+    {
+        "word": "lethargy",
+        "meaning": "A state of sluggishness, inactivity, and a lack of energy or enthusiasm.",
+        "example": "After staying up late studying for exams, she felt a wave of lethargy wash over her, making it difficult to concentrate in class."
+    },
+    {
+        "word": "arcane",
+        "meaning": "Understood by few; mysterious or secret.",
+        "example": "The professor's lecture on arcane historical texts captivated only a handful of students."
+    },
+    {
+        "word": "iniquitous",
+        "meaning": "Iniquitous refers to something that is grossly unfair and morally wrong.",
+        "example": "The iniquitous treatment of the workers highlighted the deep inequalities within the society."
+    },
+    {
+        "word": "autonomy",
+        "meaning": "The ability or right of individuals or groups to make their own decisions and govern themselves without external control.",
+        "example": "The university emphasised the importance of academic autonomy, allowing researchers to pursue their inquiries freely."
+    },
+    {
+        "word": "exemplary",
+        "meaning": "Serving as a desirable model or pattern; representing the best of its kind.",
+        "example": "Her exemplary conduct in the community earned her the respect and admiration of her peers."
+    },
+    {
+        "word": "redress",
+        "meaning": "To remedy or set right (an undesirable or unfair situation); to address or correct a grievance.",
+        "example": "The committee was formed to redress the complaints raised by the students about the lack of adequate facilities."
+    },
+    {
+        "word": "delineate",
+        "meaning": "To describe or portray something precisely and in detail; to indicate the exact position of something.",
+        "example": "The architect was asked to delineate the boundaries of the property before beginning the design process."
+    },
+    {
+        "word": "obdurate",
+        "meaning": "Stubbornly refusing to change one's opinion or course of action, often in the face of moral or ethical considerations.",
+        "example": "Despite the overwhelming evidence against his beliefs, he remained obdurate, unwilling to entertain any alternative viewpoints."
+    }
+]

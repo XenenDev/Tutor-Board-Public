@@ -1,0 +1,1232 @@
+{
+  "af": {
+    "name": "Afghanistan",
+    "hint": "Landlocked country in South Asia with a history of Silk Road trading.",
+    "capital": "Kabul"
+  },
+  "ax": {
+    "name": "Aland Islands",
+    "hint": "Autonomous region between Finland and Sweden.",
+    "capital": "Mariehamn"
+  },
+  "al": {
+    "name": "Albania",
+    "hint": "A Balkan country known for its castles and Adriatic coastline.",
+    "capital": "Tirana"
+  },
+  "dz": {
+    "name": "Algeria",
+    "hint": "Largest country in Africa with vast desert regions.",
+    "capital": "Algiers"
+  },
+  "as": {
+    "name": "American Samoa",
+    "hint": "U.S. territory in the South Pacific Ocean.",
+    "capital": "Pago pago"
+  },
+  "ad": {
+    "name": "Andorra",
+    "hint": "Small country located in the Pyrenees mountains between France and Spain.",
+    "capital": "Andorra la vella"
+  },
+  "ao": {
+    "name": "Angola",
+    "hint": "Southern African nation with Portuguese as its official language.",
+    "capital": "Luanda"
+  },
+  "ai": {
+    "name": "Anguilla",
+    "hint": "Caribbean island known for its beaches and coral reefs.",
+    "capital": "The valley"
+  },
+  "aq": {
+    "name": "Antarctica",
+    "hint": "The southernmost continent, covered in ice.",
+    "capital": "N/a"
+  },
+  "ag": {
+    "name": "Antigua and Barbuda",
+    "hint": "Caribbean nation made up of two main islands.",
+    "capital": "Saint john's"
+  },
+  "ar": {
+    "name": "Argentina",
+    "hint": "South American country famous for tango and the Andes mountains.",
+    "capital": "Buenos aires"
+  },
+  "am": {
+    "name": "Armenia",
+    "hint": "Landlocked country in the Caucasus region with ancient history.",
+    "capital": "Yerevan"
+  },
+  "aw": {
+    "name": "Aruba",
+    "hint": "Caribbean island with dry, sunny weather, part of the Kingdom of the Netherlands.",
+    "capital": "Oranjestad"
+  },
+  "au": {
+    "name": "Australia",
+    "hint": "Island continent known for unique wildlife and the Outback.",
+    "capital": "Canberra"
+  },
+  "at": {
+    "name": "Austria",
+    "hint": "Alpine country in Europe known for classical music and skiing.",
+    "capital": "Vienna"
+  },
+  "az": {
+    "name": "Azerbaijan",
+    "hint": "Caspian Sea country known for its oil reserves and mud volcanoes.",
+    "capital": "Baku"
+  },
+  "bs": {
+    "name": "Bahamas",
+    "hint": "Archipelago of islands in the Atlantic, popular for beaches and scuba diving.",
+    "capital": "Nassau"
+  },
+  "bh": {
+    "name": "Bahrain",
+    "hint": "Island country in the Persian Gulf with a rich history of pearling.",
+    "capital": "Manama"
+  },
+  "bd": {
+    "name": "Bangladesh",
+    "hint": "South Asian country with the Sundarbans mangrove forest.",
+    "capital": "Dhaka"
+  },
+  "bb": {
+    "name": "Barbados",
+    "hint": "Caribbean island known for its beaches and rum.",
+    "capital": "Bridgetown"
+  },
+  "by": {
+    "name": "Belarus",
+    "hint": "Eastern European country bordered by Russia and Ukraine.",
+    "capital": "Minsk"
+  },
+  "be": {
+    "name": "Belgium",
+    "hint": "Known for chocolates, waffles, and being the headquarters of the EU.",
+    "capital": "Brussels"
+  },
+  "bz": {
+    "name": "Belize",
+    "hint": "Central American country with the second-largest coral reef.",
+    "capital": "Belmopan"
+  },
+  "bj": {
+    "name": "Benin",
+    "hint": "West African country known as the birthplace of voodoo.",
+    "capital": "Porto-novo"
+  },
+  "bm": {
+    "name": "Bermuda",
+    "hint": "British island territory known for its triangle and pink-sand beaches.",
+    "capital": "Hamilton"
+  },
+  "bt": {
+    "name": "Bhutan",
+    "hint": "Landlocked Himalayan kingdom known for measuring Gross National Happiness.",
+    "capital": "Thimphu"
+  },
+  "bo": {
+    "name": "Bolivia",
+    "hint": "South American country with the Andes, Amazon, and Uyuni salt flats.",
+    "capital": "Sucre"
+  },
+  "ba": {
+    "name": "Bosnia and Herzegovina",
+    "hint": "Balkan country with medieval villages and Ottoman architecture.",
+    "capital": "Sarajevo"
+  },
+  "bw": {
+    "name": "Botswana",
+    "hint": "Southern African country known for the Okavango Delta.",
+    "capital": "Gaborone"
+  },
+  "bv": {
+    "name": "Bouvet Island",
+    "hint": "Uninhabited island in the South Atlantic, Norwegian territory.",
+    "capital": "N/a"
+  },
+  "br": {
+    "name": "Brazil",
+    "hint": "Largest South American country, known for the Amazon rainforest.",
+    "capital": "Bras\u00edlia"
+  },
+  "io": {
+    "name": "British Indian Ocean Territory",
+    "hint": "UK territory with a large U.S. military base.",
+    "capital": "N/a"
+  },
+  "bn": {
+    "name": "Brunei Darussalam",
+    "hint": "Rich oil-producing country on the island of Borneo.",
+    "capital": "Bandar seri begawan"
+  },
+  "bg": {
+    "name": "Bulgaria",
+    "hint": "European country known for its Black Sea coastline and mountains.",
+    "capital": "Sofia"
+  },
+  "bf": {
+    "name": "Burkina Faso",
+    "hint": "West African country with many ethnic groups and cultural heritage.",
+    "capital": "Ouagadougou"
+  },
+  "bi": {
+    "name": "Burundi",
+    "hint": "Landlocked African country with Lake Tanganyika on its border.",
+    "capital": "Gitega"
+  },
+  "kh": {
+    "name": "Cambodia",
+    "hint": "Southeast Asian country known for Angkor Wat temple complex.",
+    "capital": "Phnom penh"
+  },
+  "cm": {
+    "name": "Cameroon",
+    "hint": "Central African country known for diverse ecosystems.",
+    "capital": "Yaound\u00e9"
+  },
+  "ca": {
+    "name": "Canada",
+    "hint": "Second-largest country by area, known for natural beauty and cold climate.",
+    "capital": "Ottawa"
+  },
+  "cv": {
+    "name": "Cape Verde",
+    "hint": "Island nation off the northwest coast of Africa with a Creole culture.",
+    "capital": "Praia"
+  },
+  "ky": {
+    "name": "Cayman Islands",
+    "hint": "British territory in the Caribbean, known for banking and diving.",
+    "capital": "George town"
+  },
+  "cf": {
+    "name": "Central African Republic",
+    "hint": "Landlocked country in the heart of Africa.",
+    "capital": "Bangui"
+  },
+  "td": {
+    "name": "Chad",
+    "hint": "Large African country mostly covered by desert.",
+    "capital": "N'djamena"
+  },
+  "cl": {
+    "name": "Chile",
+    "hint": "Long, narrow South American country with the Andes and Pacific coastline.",
+    "capital": "Santiago"
+  },
+  "cn": {
+    "name": "China",
+    "hint": "Most populous country, known for the Great Wall and the Yangtze River.",
+    "capital": "Beijing"
+  },
+  "cx": {
+    "name": "Christmas Island",
+    "hint": "Australian territory in the Indian Ocean, famous for red crab migration.",
+    "capital": "The settlement"
+  },
+  "cc": {
+    "name": "Cocos (Keeling) Islands",
+    "hint": "Australian territory in the Indian Ocean, known for coral atolls.",
+    "capital": "N/a"
+  },
+  "co": {
+    "name": "Colombia",
+    "hint": "South American country known for coffee and diverse ecosystems.",
+    "capital": "Bogot\u00e1"
+  },
+  "km": {
+    "name": "Comoros",
+    "hint": "Island nation in the Indian Ocean, north of Madagascar.",
+    "capital": "Moroni"
+  },
+  "cg": {
+    "name": "Congo",
+    "hint": "Central African country with the Congo River.",
+    "capital": "Brazzaville"
+  },
+  "cd": {
+    "name": "Congo, Democratic Republic",
+    "hint": "Large Central African country, known for rainforests and mineral wealth.",
+    "capital": "Kinshasa"
+  },
+  "ck": {
+    "name": "Cook Islands",
+    "hint": "South Pacific islands in free association with New Zealand.",
+    "capital": "Avarua"
+  },
+  "cr": {
+    "name": "Costa Rica",
+    "hint": "Central American country known for biodiversity and eco-tourism.",
+    "capital": "San jos\u00e9"
+  },
+  "ci": {
+    "name": "Cote d'Ivoire",
+    "hint": "West African country known for cocoa production.",
+    "capital": "Yamoussoukro"
+  },
+  "hr": {
+    "name": "Croatia",
+    "hint": "European country with a stunning Adriatic coast.",
+    "capital": "Zagreb"
+  },
+  "cu": {
+    "name": "Cuba",
+    "hint": "Caribbean island nation known for cigars and music.",
+    "capital": "Havana"
+  },
+  "cy": {
+    "name": "Cyprus",
+    "hint": "Island country in the Mediterranean with Greek and Turkish influences.",
+    "capital": "Nicosia"
+  },
+  "cz": {
+    "name": "Czech Republic",
+    "hint": "European country known for its medieval capital, Prague.",
+    "capital": "Prague"
+  },
+  "dk": {
+    "name": "Denmark",
+    "hint": "Nordic country known for its Viking history and design.",
+    "capital": "Copenhagen"
+  },
+  "dj": {
+    "name": "Djibouti",
+    "hint": "Small country in the Horn of Africa, with a strategic location near the Red Sea.",
+    "capital": "Djibouti"
+  },
+  "dm": {
+    "name": "Dominica",
+    "hint": "Caribbean island known for its rainforests and volcanic landscapes.",
+    "capital": "Roseau"
+  },
+  "do": {
+    "name": "Dominican Republic",
+    "hint": "Caribbean nation, sharing an island with Haiti, known for its beaches and resorts.",
+    "capital": "Santo domingo"
+  },
+  "ec": {
+    "name": "Ecuador",
+    "hint": "Country in South America, known for the Gal\u00e1pagos Islands and the equator.",
+    "capital": "Quito"
+  },
+  "eg": {
+    "name": "Egypt",
+    "hint": "Northeastern African country famous for its ancient pyramids and the Nile River.",
+    "capital": "Cairo"
+  },
+  "sv": {
+    "name": "El Salvador",
+    "hint": "Small Central American country with a Pacific coastline and volcanic landscapes.",
+    "capital": "San salvador"
+  },
+  "gq": {
+    "name": "Equatorial Guinea",
+    "hint": "Central African country with both mainland and island regions.",
+    "capital": "Malabo"
+  },
+  "er": {
+    "name": "Eritrea",
+    "hint": "Horn of Africa country with a coastline along the Red Sea.",
+    "capital": "Asmara"
+  },
+  "ee": {
+    "name": "Estonia",
+    "hint": "Northern European country known for its medieval cities and digital innovation.",
+    "capital": "Tallinn"
+  },
+  "et": {
+    "name": "Ethiopia",
+    "hint": "Horn of Africa country known for its ancient history and unique alphabet.",
+    "capital": "Addis ababa"
+  },
+  "fk": {
+    "name": "Falkland Islands (Malvinas)",
+    "hint": "Group of islands in the South Atlantic Ocean, a British overseas territory.",
+    "capital": "Stanley"
+  },
+  "fo": {
+    "name": "Faroe Islands",
+    "hint": "Group of islands between Iceland and Norway, known for rugged landscapes.",
+    "capital": "T\u00f3rshavn"
+  },
+  "fj": {
+    "name": "Fiji",
+    "hint": "Pacific island nation famous for tropical beaches and coral reefs.",
+    "capital": "Suva"
+  },
+  "fi": {
+    "name": "Finland",
+    "hint": "Northern European country, known for its lakes, forests, and high quality of life.",
+    "capital": "Helsinki"
+  },
+  "fr": {
+    "name": "France",
+    "hint": "European country famous for its art, cuisine, and landmarks like the Eiffel Tower.",
+    "capital": "Paris"
+  },
+  "gf": {
+    "name": "French Guiana",
+    "hint": "French overseas region in South America, known for the Guiana Space Centre.",
+    "capital": "Cayenne"
+  },
+  "pf": {
+    "name": "French Polynesia",
+    "hint": "Group of islands in the South Pacific, famous for overwater bungalows.",
+    "capital": "Papeete"
+  },
+  "tf": {
+    "name": "French Southern Territories",
+    "hint": "French overseas territories located in the southern Indian and Pacific Oceans.",
+    "capital": "N/a"
+  },
+  "ga": {
+    "name": "Gabon",
+    "hint": "Central African country with lush rainforests and a rich biodiversity.",
+    "capital": "Libreville"
+  },
+  "gm": {
+    "name": "Gambia",
+    "hint": "Small West African country, surrounded by Senegal, with a coastline on the Atlantic Ocean.",
+    "capital": "Banjul"
+  },
+  "ge": {
+    "name": "Georgia",
+    "hint": "Country at the crossroads of Europe and Asia, known for its diverse landscapes.",
+    "capital": "Tbilisi"
+  },
+  "de": {
+    "name": "Germany",
+    "hint": "Central European country, known for its engineering, history, and beer.",
+    "capital": "Berlin"
+  },
+  "gh": {
+    "name": "Ghana",
+    "hint": "West African country known for its gold resources and coastal forts.",
+    "capital": "Accra"
+  },
+  "gi": {
+    "name": "Gibraltar",
+    "hint": "British overseas territory located at the southern tip of the Iberian Peninsula.",
+    "capital": "N/a"
+  },
+  "gr": {
+    "name": "Greece",
+    "hint": "Country in southeastern Europe, famous for its ancient ruins and Mediterranean cuisine.",
+    "capital": "Athens"
+  },
+  "gl": {
+    "name": "Greenland",
+    "hint": "Largest island in the world, an autonomous territory of Denmark.",
+    "capital": "Nuuk"
+  },
+  "gd": {
+    "name": "Grenada",
+    "hint": "Caribbean island known for its spice production, particularly nutmeg.",
+    "capital": "Saint george's"
+  },
+  "gp": {
+    "name": "Guadeloupe",
+    "hint": "French overseas region consisting of several islands in the Caribbean.",
+    "capital": "N/a"
+  },
+  "gu": {
+    "name": "Guam",
+    "hint": "U.S. territory in the Pacific, known for its military base and tropical beaches.",
+    "capital": "Hag\u00e5t\u00f1a"
+  },
+  "gt": {
+    "name": "Guatemala",
+    "hint": "Central American country known for its ancient Mayan ruins and volcanoes.",
+    "capital": "Guatemala city"
+  },
+  "gg": {
+    "name": "Guernsey",
+    "hint": "Channel Island with a British crown dependency, known for its maritime heritage.",
+    "capital": "St. peter port"
+  },
+  "gn": {
+    "name": "Guinea",
+    "hint": "West African country known for its natural resources, including bauxite.",
+    "capital": "Conakry"
+  },
+  "gw": {
+    "name": "Guinea-Bissau",
+    "hint": "West African country known for its biodiversity and colonial history.",
+    "capital": "Bissau"
+  },
+  "gy": {
+    "name": "Guyana",
+    "hint": "South American country, with a coastline on the Atlantic and a large interior rainforest.",
+    "capital": "Georgetown"
+  },
+  "ht": {
+    "name": "Haiti",
+    "hint": "Caribbean country sharing the island of Hispaniola with the Dominican Republic.",
+    "capital": "Port-au-prince"
+  },
+  "hm": {
+    "name": "Heard Island & McDonald Islands",
+    "hint": "Remote Australian territories in the Southern Ocean, uninhabited and largely unspoiled.",
+    "capital": "N/a"
+  },
+  "va": {
+    "name": "Holy See (Vatican City State)",
+    "hint": "Small independent city-state in Rome, the center of the Roman Catholic Church.",
+    "capital": "Vatican city"
+  },
+  "hn": {
+    "name": "Honduras",
+    "hint": "Central American country with rich rainforests and ancient Mayan ruins.",
+    "capital": "Tegucigalpa"
+  },
+  "hk": {
+    "name": "Hong Kong",
+    "hint": "Special administrative region of China, known for its skyline and harbor.",
+    "capital": "N/a"
+  },
+  "hu": {
+    "name": "Hungary",
+    "hint": "Landlocked country in Central Europe, famous for its thermal baths and paprika.",
+    "capital": "Budapest"
+  },
+  "is": {
+    "name": "Iceland",
+    "hint": "Island nation in the North Atlantic, known for volcanoes, glaciers, and hot springs.",
+    "capital": "Reykjavik"
+  },
+  "in": {
+    "name": "India",
+    "hint": "South Asian country, rich in culture and home to the Taj Mahal.",
+    "capital": "New delhi"
+  },
+  "id": {
+    "name": "Indonesia",
+    "hint": "Southeast Asian archipelago known for its diverse culture, wildlife, and volcanoes.",
+    "capital": "Jakarta"
+  },
+  "ir": {
+    "name": "Iran",
+    "hint": "Middle Eastern country with a rich history, including ancient Persia.",
+    "capital": "Tehran"
+  },
+  "iq": {
+    "name": "Iraq",
+    "hint": "Middle Eastern country known for its ancient civilizations, including Mesopotamia.",
+    "capital": "Baghdad"
+  },
+  "ie": {
+    "name": "Ireland",
+    "hint": "Island nation in Europe, famous for its green countryside and folklore.",
+    "capital": "Dublin"
+  },
+  "im": {
+    "name": "Isle of Man",
+    "hint": "British Crown dependency located in the Irish Sea, known for its motorsport races.",
+    "capital": "N/a"
+  },
+  "il": {
+    "name": "Israel",
+    "hint": "Middle Eastern country with a rich religious history and diverse culture.",
+    "capital": "Jerusalem"
+  },
+  "it": {
+    "name": "Italy",
+    "hint": "European country known for its art, cuisine, and historical landmarks.",
+    "capital": "Rome"
+  },
+  "jm": {
+    "name": "Jamaica",
+    "hint": "Caribbean island nation, famous for reggae music and beaches.",
+    "capital": "Kingston"
+  },
+  "jp": {
+    "name": "Japan",
+    "hint": "Island nation in East Asia, known for its technology and traditional culture.",
+    "capital": "Tokyo"
+  },
+  "je": {
+    "name": "Jersey",
+    "hint": "British Crown dependency located in the English Channel, known for dairy farming.",
+    "capital": "Saint helier"
+  },
+  "jo": {
+    "name": "Jordan",
+    "hint": "Middle Eastern country with ancient ruins, including Petra, and the Dead Sea.",
+    "capital": "Amman"
+  },
+  "kz": {
+    "name": "Kazakhstan",
+    "hint": "Central Asian country known for its vast steppes and rich mineral resources.",
+    "capital": "Astana"
+  },
+  "ke": {
+    "name": "Kenya",
+    "hint": "East African country, famous for safaris and the Great Rift Valley.",
+    "capital": "Nairobi"
+  },
+  "ki": {
+    "name": "Kiribati",
+    "hint": "Pacific island nation spread across 33 atolls, with a focus on marine conservation.",
+    "capital": "South tarawa"
+  },
+  "kr": {
+    "name": "Korea",
+    "hint": "Peninsula with two countries: North Korea and South Korea, known for its historical divide.",
+    "capital": "Seoul"
+  },
+  "kp": {
+    "name": "North Korea",
+    "hint": "Authoritarian state known for its secretive government and military presence.",
+    "capital": "Pyongyang"
+  },
+  "kw": {
+    "name": "Kuwait",
+    "hint": "Small oil-rich country in the Persian Gulf, known for modern architecture.",
+    "capital": "Kuwait city"
+  },
+  "kg": {
+    "name": "Kyrgyzstan",
+    "hint": "Landlocked country in Central Asia with mountainous terrain and nomadic culture.",
+    "capital": "Bishkek"
+  },
+  "la": {
+    "name": "Lao People's Democratic Republic",
+    "hint": "Landlocked country in Southeast Asia, known for its mountainous terrain and Buddhist temples.",
+    "capital": "Vientiane"
+  },
+  "lv": {
+    "name": "Latvia",
+    "hint": "Baltic country known for its forests, lakes, and art nouveau architecture.",
+    "capital": "Riga"
+  },
+  "lb": {
+    "name": "Lebanon",
+    "hint": "Middle Eastern country with a Mediterranean coastline and rich ancient history.",
+    "capital": "Beirut"
+  },
+  "ls": {
+    "name": "Lesotho",
+    "hint": "Landlocked country completely surrounded by South Africa, with mountainous landscapes.",
+    "capital": "Maseru"
+  },
+  "lr": {
+    "name": "Liberia",
+    "hint": "West African country founded by freed American slaves, known for its rainforests.",
+    "capital": "Monrovia"
+  },
+  "ly": {
+    "name": "Libyan Arab Jamahiriya",
+    "hint": "North African country known for its vast deserts and ancient ruins.",
+    "capital": "Tripoli"
+  },
+  "li": {
+    "name": "Liechtenstein",
+    "hint": "Small landlocked country between Switzerland and Austria, known for its alpine scenery.",
+    "capital": "Vaduz"
+  },
+  "lt": {
+    "name": "Lithuania",
+    "hint": "Baltic state, known for its medieval history and beautiful coastlines.",
+    "capital": "Vilnius"
+  },
+  "lu": {
+    "name": "Luxembourg",
+    "hint": "Small landlocked country in Western Europe, known for its banking industry.",
+    "capital": "Luxembourg city"
+  },
+  "mo": {
+    "name": "Macao",
+    "hint": "Special administrative region of China, known for its casinos and Portuguese colonial history.",
+    "capital": "N/a"
+  },
+  "mk": {
+    "name": "North Macedonia",
+    "hint": "Balkan country known for its ancient ruins and lakes.",
+    "capital": "Skopje"
+  },
+  "mg": {
+    "name": "Madagascar",
+    "hint": "Island nation off the southeastern coast of Africa, famous for its unique biodiversity.",
+    "capital": "Antananarivo"
+  },
+  "mw": {
+    "name": "Malawi",
+    "hint": "Landlocked country in East Africa, known for its beautiful lake, Lake Malawi.",
+    "capital": "Lilongwe"
+  },
+  "my": {
+    "name": "Malaysia",
+    "hint": "Southeast Asian country, with a mix of modern cities and tropical rainforests.",
+    "capital": "Kuala lumpur"
+  },
+  "mv": {
+    "name": "Maldives",
+    "hint": "Tropical island nation in the Indian Ocean, famous for its luxury resorts and coral reefs.",
+    "capital": "Mal\u00e9"
+  },
+  "ml": {
+    "name": "Mali",
+    "hint": "Landlocked West African country known for its historical cities, including Timbuktu.",
+    "capital": "Bamako"
+  },
+  "mt": {
+    "name": "Malta",
+    "hint": "Small Mediterranean island country known for its historic sites and strategic location.",
+    "capital": "Valletta"
+  },
+  "mh": {
+    "name": "Marshall Islands",
+    "hint": "Pacific island country known for its atolls and World War II history.",
+    "capital": "Majuro"
+  },
+  "mq": {
+    "name": "Martinique",
+    "hint": "Caribbean island, an overseas region of France, known for its volcanic landscapes.",
+    "capital": "Fort-de-france"
+  },
+  "mr": {
+    "name": "Mauritania",
+    "hint": "West African country known for its vast deserts and ancient trade routes.",
+    "capital": "Nouakchott"
+  },
+  "mu": {
+    "name": "Mauritius",
+    "hint": "Island nation in the Indian Ocean, known for its beaches and multicultural society.",
+    "capital": "Port louis"
+  },
+  "yt": {
+    "name": "Mayotte",
+    "hint": "Overseas region of France, located in the Indian Ocean near Madagascar.",
+    "capital": "Mamoudzou"
+  },
+  "mx": {
+    "name": "Mexico",
+    "hint": "Country in North America known for its rich culture, ancient ruins, and beautiful beaches.",
+    "capital": "Mexico city"
+  },
+  "fm": {
+    "name": "Micronesia, Federated States Of",
+    "hint": "Island nation in the Pacific Ocean, known for its small islands and coral reefs.",
+    "capital": "Palikir"
+  },
+  "md": {
+    "name": "Moldova",
+    "hint": "Landlocked country in Eastern Europe, known for its wine production and Soviet history.",
+    "capital": "Chi\u0219in\u0103u"
+  },
+  "mc": {
+    "name": "Monaco",
+    "hint": "Tiny principality on the French Riviera, famous for luxury, casinos, and the Grand Prix.",
+    "capital": "Monaco"
+  },
+  "mn": {
+    "name": "Mongolia",
+    "hint": "Landlocked country in Central Asia, known for its vast steppes and nomadic culture.",
+    "capital": "Ulaanbaatar"
+  },
+  "me": {
+    "name": "Montenegro",
+    "hint": "Balkan country with a beautiful Adriatic coastline and rugged mountain landscapes.",
+    "capital": "Podgorica"
+  },
+  "ms": {
+    "name": "Montserrat",
+    "hint": "British overseas territory in the Caribbean, known for its volcanic activity.",
+    "capital": "Plymouth"
+  },
+  "ma": {
+    "name": "Morocco",
+    "hint": "North African country, famous for its deserts, mountains, and imperial cities.",
+    "capital": "Rabat"
+  },
+  "mz": {
+    "name": "Mozambique",
+    "hint": "Southeastern African country known for its coastline along the Indian Ocean.",
+    "capital": "Maputo"
+  },
+  "mm": {
+    "name": "Myanmar",
+    "hint": "Southeast Asian country known for its temples, including Bagan and its political history.",
+    "capital": "Naypyidaw"
+  },
+  "na": {
+    "name": "Namibia",
+    "hint": "Southwest African country, famous for the Namib Desert and diverse wildlife.",
+    "capital": "Windhoek"
+  },
+  "nr": {
+    "name": "Nauru",
+    "hint": "Small island country in the Pacific, known for its phosphate mining industry.",
+    "capital": "Yaren district"
+  },
+  "np": {
+    "name": "Nepal",
+    "hint": "Landlocked country in South Asia, home to Mount Everest, the world's highest peak.",
+    "capital": "Kathmandu"
+  },
+  "nl": {
+    "name": "Netherlands",
+    "hint": "European country famous for its windmills, canals, and tulip fields.",
+    "capital": "Amsterdam"
+  },
+  "an": {
+    "name": "Netherlands Antilles",
+    "hint": "Former Caribbean territories of the Netherlands, now split into different regions.",
+    "capital": "N/a"
+  },
+  "nc": {
+    "name": "New Caledonia",
+    "hint": "French overseas territory in the southwest Pacific, known for its coral reefs and beaches.",
+    "capital": "N/a"
+  },
+  "nz": {
+    "name": "New Zealand",
+    "hint": "Island nation in the Pacific, famous for its scenic landscapes and indigenous Maori culture.",
+    "capital": "Wellington"
+  },
+  "ni": {
+    "name": "Nicaragua",
+    "hint": "Central American country known for its volcanic landscapes and lakes.",
+    "capital": "Managua"
+  },
+  "ne": {
+    "name": "Niger",
+    "hint": "Landlocked West African country with vast deserts and rich cultural history.",
+    "capital": "Niamey"
+  },
+  "ng": {
+    "name": "Nigeria",
+    "hint": "West African country, known for its large population, oil industry, and cultural diversity.",
+    "capital": "Abuja"
+  },
+  "nu": {
+    "name": "Niue",
+    "hint": "Small island country in the Pacific Ocean, known for its coral reefs and isolation.",
+    "capital": "Alofi"
+  },
+  "nf": {
+    "name": "Norfolk Island",
+    "hint": "Small Australian external territory in the Pacific Ocean, known for its unique pine trees.",
+    "capital": "N/a"
+  },
+  "mp": {
+    "name": "Northern Mariana Islands",
+    "hint": "U.S. territories in the Pacific, known for their tropical climate and beaches.",
+    "capital": "Saipan"
+  },
+  "no": {
+    "name": "Norway",
+    "hint": "Scandinavian country known for its fjords, mountains, and rich Viking history.",
+    "capital": "Oslo"
+  },
+  "om": {
+    "name": "Oman",
+    "hint": "Middle Eastern country on the Arabian Peninsula, known for its natural beauty and ancient culture.",
+    "capital": "Muscat"
+  },
+  "pk": {
+    "name": "Pakistan",
+    "hint": "South Asian country known for its rich history and the Indus Valley Civilization.",
+    "capital": "Islamabad"
+  },
+  "pw": {
+    "name": "Palau",
+    "hint": "Island nation in the Pacific Ocean, known for its marine biodiversity.",
+    "capital": "Ngerulmud"
+  },
+  "ps": {
+    "name": "Palestinian Territory",
+    "hint": "Region in the Middle East, with ongoing political tensions and historical significance.",
+    "capital": "N/a"
+  },
+  "pa": {
+    "name": "Panama",
+    "hint": "Country in Central America, known for the Panama Canal and tropical rainforests.",
+    "capital": "Panama city"
+  },
+  "pg": {
+    "name": "Papua New Guinea",
+    "hint": "Island nation in the Pacific, known for its biodiversity and cultural diversity.",
+    "capital": "Port moresby"
+  },
+  "py": {
+    "name": "Paraguay",
+    "hint": "Landlocked country in South America, known for its rivers and indigenous culture.",
+    "capital": "Asunci\u00f3n"
+  },
+  "pe": {
+    "name": "Peru",
+    "hint": "South American country known for Machu Picchu, the Inca Empire, and the Amazon rainforest.",
+    "capital": "Lima"
+  },
+  "ph": {
+    "name": "Philippines",
+    "hint": "Southeast Asian archipelago with over 7,000 islands and beautiful beaches.",
+    "capital": "Manila"
+  },
+  "pn": {
+    "name": "Pitcairn Islands",
+    "hint": "Remote British overseas territory in the Pacific Ocean, with a small population.",
+    "capital": "Adamstown"
+  },
+  "pl": {
+    "name": "Poland",
+    "hint": "Central European country, known for its medieval towns and history, especially WWII.",
+    "capital": "Warsaw"
+  },
+  "pt": {
+    "name": "Portugal",
+    "hint": "Southern European country with a rich maritime history and famous for its wines.",
+    "capital": "Lisbon"
+  },
+  "pr": {
+    "name": "Puerto Rico",
+    "hint": "U.S. territory in the Caribbean, known for its beaches and Spanish colonial history.",
+    "capital": "San juan"
+  },
+  "qa": {
+    "name": "Qatar",
+    "hint": "Small but wealthy Middle Eastern country, known for its oil reserves and modern skyline.",
+    "capital": "Doha"
+  },
+  "re": {
+    "name": "R\u00e9union",
+    "hint": "French overseas region located in the Indian Ocean, known for its volcanic landscapes.",
+    "capital": "Saint-denis"
+  },
+  "ro": {
+    "name": "Romania",
+    "hint": "Eastern European country, known for its medieval castles, including Dracula's castle.",
+    "capital": "Bucharest"
+  },
+  "ru": {
+    "name": "Russian Federation",
+    "hint": "Largest country in the world, spanning Eastern Europe and northern Asia.",
+    "capital": "Moscow"
+  },
+  "rw": {
+    "name": "Rwanda",
+    "hint": "East African country known as the 'Land of a Thousand Hills' for its mountainous terrain.",
+    "capital": "Kigali"
+  },
+  "bl": {
+    "name": "Saint Barth\u00e9lemy",
+    "hint": "French overseas territory in the Caribbean, known for its beaches and luxury tourism.",
+    "capital": "Gustavia"
+  },
+  "sh": {
+    "name": "Saint Helena",
+    "hint": "Remote British overseas territory in the South Atlantic Ocean, known for its Napoleon history.",
+    "capital": "Jamestown"
+  },
+  "kn": {
+    "name": "Saint Kitts and Nevis",
+    "hint": "Small Caribbean nation, famous for its tropical climate and colonial architecture.",
+    "capital": "Basseterre"
+  },
+  "lc": {
+    "name": "Saint Lucia",
+    "hint": "Caribbean island nation, known for its twin volcanic mountains, the Pitons.",
+    "capital": "Castries"
+  },
+  "mf": {
+    "name": "Saint Martin",
+    "hint": "French and Dutch-controlled Caribbean island known for its beaches and luxury resorts.",
+    "capital": "Philipsburg"
+  },
+  "pm": {
+    "name": "Saint Pierre and Miquelon",
+    "hint": "French overseas territories off the coast of Canada, known for their fishing industry.",
+    "capital": "Saint-pierre"
+  },
+  "vc": {
+    "name": "Saint Vincent and the Grenadines",
+    "hint": "Caribbean island nation known for its volcanic landscapes and beautiful beaches.",
+    "capital": "Kingstown"
+  },
+  "ws": {
+    "name": "Samoa",
+    "hint": "Polynesian island nation in the Pacific, known for its stunning beaches and indigenous culture.",
+    "capital": "Apia"
+  },
+  "sm": {
+    "name": "San Marino",
+    "hint": "Small landlocked country in Europe, surrounded by Italy, known for its medieval architecture.",
+    "capital": "San marino"
+  },
+  "st": {
+    "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "hint": "Small island nation in the Gulf of Guinea, known for its cocoa production.",
+    "capital": "S\u00e3o tom\u00e9"
+  },
+  "sa": {
+    "name": "Saudi Arabia",
+    "hint": "Middle Eastern country, home to Mecca, the holiest city in Islam, and vast deserts.",
+    "capital": "Riyadh"
+  },
+  "sn": {
+    "name": "Senegal",
+    "hint": "West African country known for its vibrant culture, music, and the historic slave trade port of Gor\u00e9e Island.",
+    "capital": "Dakar"
+  },
+  "rs": {
+    "name": "Serbia",
+    "hint": "Balkans country known for its medieval architecture and historical significance in European wars.",
+    "capital": "Belgrade"
+  },
+  "sc": {
+    "name": "Seychelles",
+    "hint": "Archipelago in the Indian Ocean, known for its pristine beaches and biodiversity.",
+    "capital": "Victoria"
+  },
+  "sl": {
+    "name": "Sierra Leone",
+    "hint": "West African country with a rich history, including the effects of civil war and its beautiful coastline.",
+    "capital": "Freetown"
+  },
+  "sg": {
+    "name": "Singapore",
+    "hint": "Small island nation in Southeast Asia, known for its modern skyline and cleanliness.",
+    "capital": "Singapore"
+  },
+  "sk": {
+    "name": "Slovakia",
+    "hint": "Central European country known for its castles, medieval towns, and mountainous terrain.",
+    "capital": "Bratislava"
+  },
+  "si": {
+    "name": "Slovenia",
+    "hint": "Small country in Central Europe, known for its lakes, caves, and alpine landscapes.",
+    "capital": "Ljubljana"
+  },
+  "sb": {
+    "name": "Solomon Islands",
+    "hint": "Island nation in the Pacific, known for its World War II history and tropical biodiversity.",
+    "capital": "Honiara"
+  },
+  "so": {
+    "name": "Somalia",
+    "hint": "Horn of Africa country known for its rich culture and long coastline along the Indian Ocean.",
+    "capital": "Mogadishu"
+  },
+  "za": {
+    "name": "South Africa",
+    "hint": "Country at the southern tip of Africa, known for its wildlife, history of apartheid, and diverse culture.",
+    "capital": "Pretoria, bloemfontein, cape town"
+  },
+  "gs": {
+    "name": "South Georgia and the South Sandwich Islands",
+    "hint": "Remote British overseas territory in the South Atlantic, known for its wildlife and historic whaling stations.",
+    "capital": "N/a"
+  },
+  "es": {
+    "name": "Spain",
+    "hint": "Southern European country, famous for its beaches, cuisine, and cultural festivals like flamenco.",
+    "capital": "Madrid"
+  },
+  "lk": {
+    "name": "Sri Lanka",
+    "hint": "Island nation off the southeastern coast of India, known for its tea plantations and ancient temples.",
+    "capital": "Sri jayawardenepura kotte"
+  },
+  "sd": {
+    "name": "Sudan",
+    "hint": "Northeast African country, known for its ancient Egyptian history and the Sahara desert.",
+    "capital": "Khartoum"
+  },
+  "sr": {
+    "name": "Suriname",
+    "hint": "Small country in the northeastern part of South America, known for its rainforests and cultural diversity.",
+    "capital": "Paramaribo"
+  },
+  "sj": {
+    "name": "Svalbard and Jan Mayen",
+    "hint": "Norwegian territories in the Arctic, known for their polar bears and stunning winter landscapes.",
+    "capital": "N/a"
+  },
+  "sz": {
+    "name": "Eswatini",
+    "hint": "Small landlocked country in Southern Africa, known for its rich cultural traditions.",
+    "capital": "Mbabane"
+  },
+  "se": {
+    "name": "Sweden",
+    "hint": "Scandinavian country, famous for its welfare system, ABBA, and beautiful natural landscapes.",
+    "capital": "Stockholm"
+  },
+  "ch": {
+    "name": "Switzerland",
+    "hint": "Landlocked European country known for its neutrality, mountains, and high-quality watches.",
+    "capital": "Bern"
+  },
+  "sy": {
+    "name": "Syrian Arab Republic",
+    "hint": "Middle Eastern country known for its ancient history and ongoing civil conflict.",
+    "capital": "Damascus"
+  },
+  "tw": {
+    "name": "Taiwan",
+    "hint": "Island nation in East Asia, known for its technology, mountains, and vibrant cities.",
+    "capital": "Taipei"
+  },
+  "tj": {
+    "name": "Tajikistan",
+    "hint": "Central Asian country with mountainous landscapes, home to many ancient Persian cultural sites.",
+    "capital": "Dushanbe"
+  },
+  "tz": {
+    "name": "Tanzania",
+    "hint": "East African country, home to the Serengeti, Mount Kilimanjaro, and the island of Zanzibar.",
+    "capital": "Dodoma"
+  },
+  "th": {
+    "name": "Thailand",
+    "hint": "Southeast Asian country known for its beaches, temples, and vibrant street food culture.",
+    "capital": "Bangkok"
+  },
+  "tl": {
+    "name": "Timor-Leste",
+    "hint": "Southeast Asian country, known for its beaches, coral reefs, and the struggle for independence.",
+    "capital": "Dili"
+  },
+  "tg": {
+    "name": "Togo",
+    "hint": "West African country known for its beaches and diverse ethnic groups.",
+    "capital": "Lom\u00e9"
+  },
+  "tk": {
+    "name": "Tokelau",
+    "hint": "Small Pacific island territory of New Zealand, known for its coral atolls and remote location.",
+    "capital": "N/a"
+  },
+  "to": {
+    "name": "Tonga",
+    "hint": "Polynesian kingdom in the Pacific, known for its tropical climate and royal family.",
+    "capital": "Nuku'alofa"
+  },
+  "tt": {
+    "name": "Trinidad and Tobago",
+    "hint": "Caribbean twin-island nation, known for its carnival, beaches, and oil industry.",
+    "capital": "Port of spain"
+  },
+  "tn": {
+    "name": "Tunisia",
+    "hint": "North African country, known for its ancient ruins, including Carthage, and Mediterranean beaches.",
+    "capital": "Tunis"
+  },
+  "tr": {
+    "name": "Turkey",
+    "hint": "Transcontinental country straddling Europe and Asia, famous for its history, food, and unique landscapes.",
+    "capital": "Ankara"
+  },
+  "tm": {
+    "name": "Turkmenistan",
+    "hint": "Central Asian country, known for its vast deserts and the unique Door to Hell gas crater.",
+    "capital": "Ashgabat"
+  },
+  "tc": {
+    "name": "Turks and Caicos Islands",
+    "hint": "British overseas territory in the Caribbean, known for its white sandy beaches.",
+    "capital": "Cockburn town"
+  },
+  "tv": {
+    "name": "Tuvalu",
+    "hint": "Small island nation in the Pacific Ocean, known for its low elevation and vulnerability to climate change.",
+    "capital": "Funafuti"
+  },
+  "ug": {
+    "name": "Uganda",
+    "hint": "East African country, known for its wildlife, including mountain gorillas, and Lake Victoria.",
+    "capital": "Kampala"
+  },
+  "ua": {
+    "name": "Ukraine",
+    "hint": "Eastern European country, famous for its historical landmarks, vast agricultural land, and recent conflicts.",
+    "capital": "Kyiv"
+  },
+  "ae": {
+    "name": "United Arab Emirates",
+    "hint": "Federation of seven states in the Middle East, known for its skyscrapers, luxury shopping, and oil wealth.",
+    "capital": "Abu dhabi"
+  },
+  "gb": {
+    "name": "United Kingdom",
+    "hint": "Country in Europe comprising England, Scotland, Wales, and Northern Ireland, known for its monarchy and historical significance.",
+    "capital": "London"
+  },
+  "us": {
+    "name": "United States",
+    "hint": "Country in North America, known for its global influence, diverse culture, and landmarks like the Statue of Liberty.",
+    "capital": "Washington, d.c."
+  },
+  "um": {
+    "name": "United States Outlying Islands",
+    "hint": "U.S. territories located in the Pacific and Caribbean, mostly unincorporated and sparsely populated.",
+    "capital": "N/a"
+  },
+  "uy": {
+    "name": "Uruguay",
+    "hint": "Small South American country, known for its beaches, high quality of life, and progressive policies.",
+    "capital": "Montevideo"
+  },
+  "uz": {
+    "name": "Uzbekistan",
+    "hint": "Central Asian country known for its ancient Silk Road cities like Samarkand and Bukhara.",
+    "capital": "Tashkent"
+  },
+  "vu": {
+    "name": "Vanuatu",
+    "hint": "Pacific island nation, known for its tropical climate, volcanoes, and indigenous culture.",
+    "capital": "Port vila"
+  },
+  "ve": {
+    "name": "Venezuela",
+    "hint": "Country in South America, rich in oil reserves, but facing economic and political challenges.",
+    "capital": "Caracas"
+  },
+  "vn": {
+    "name": "Vietnam",
+    "hint": "Southeast Asian country, known for its historical landmarks, beautiful landscapes, and delicious cuisine.",
+    "capital": "Hanoi"
+  },
+  "vg": {
+    "name": "Virgin Islands, British",
+    "hint": "British overseas territory in the Caribbean, known for its luxury tourism and sailing opportunities.",
+    "capital": "Road town"
+  },
+  "vi": {
+    "name": "Virgin Islands, U.S.",
+    "hint": "U.S. territory in the Caribbean, known for its beaches, national parks, and tourism.",
+    "capital": "Charlotte amalie"
+  },
+  "wf": {
+    "name": "Wallis and Futuna",
+    "hint": "French overseas territory in the South Pacific, known for its remote location and traditional Polynesian culture.",
+    "capital": "Mata-utu"
+  },
+  "eh": {
+    "name": "Western Sahara",
+    "hint": "Disputed region in North Africa, claimed by both Morocco and the Sahrawi Arab Democratic Republic.",
+    "capital": "N/a"
+  },
+  "ye": {
+    "name": "Yemen",
+    "hint": "Country on the Arabian Peninsula, known for its ancient cities and ongoing civil conflict.",
+    "capital": "Sana'a"
+  },
+  "zm": {
+    "name": "Zambia",
+    "hint": "Landlocked country in southern Africa, known for its wildlife, including Victoria Falls.",
+    "capital": "Lusaka"
+  },
+  "zw": {
+    "name": "Zimbabwe",
+    "hint": "Landlocked country in southern Africa, known for its national parks, historical ruins, and former colonial legacy.",
+    "capital": "Harare"
+  }
+}

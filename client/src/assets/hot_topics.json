@@ -1,0 +1,915 @@
+[
+    {
+        "topic": "How should a sandwich be cut?",
+        "category": "Food",
+        "options": [
+            "Diagonally",
+            "Horizontally",
+            "Not cut at all",
+            "Into triangles"
+        ],
+        "id": "hot_001"
+    },
+    {
+        "topic": "What's the best way to eat pizza?",
+        "category": "Food",
+        "options": [
+            "With hands",
+            "With fork and knife",
+            "Folded in half",
+            "Crust first"
+        ],
+        "id": "hot_002"
+    },
+    {
+        "topic": "Which is better for studying?",
+        "category": "School",
+        "options": [
+            "Complete silence",
+            "Instrumental music",
+            "Nature sounds",
+            "Low background chatter"
+        ],
+        "id": "hot_003"
+    },
+    {
+        "topic": "Best time to do homework?",
+        "category": "School",
+        "options": [
+            "Right after school",
+            "After dinner",
+            "Early morning",
+            "Late at night"
+        ],
+        "id": "hot_004"
+    },
+    {
+        "topic": "What's the ideal room temperature?",
+        "category": "Lifestyle",
+        "options": [
+            "18-20°C (64-68°F)",
+            "21-23°C (70-73°F)",
+            "24-26°C (75-79°F)",
+            "It depends on the season"
+        ],
+        "id": "hot_005"
+    },
+    {
+        "topic": "Which superpower would you choose?",
+        "category": "Pop Culture",
+        "options": [
+            "Flying",
+            "Invisibility",
+            "Time travel",
+            "Mind reading"
+        ],
+        "id": "hot_006"
+    },
+    {
+        "topic": "Best way to take notes?",
+        "category": "School",
+        "options": [
+            "By hand",
+            "Laptop/tablet",
+            "Voice recording",
+            "Mind maps"
+        ],
+        "id": "hot_007"
+    },
+    {
+        "topic": "Pineapple on pizza?",
+        "category": "Food",
+        "options": [
+            "Absolutely yes!",
+            "Never!",
+            "Sometimes",
+            "Only with ham"
+        ],
+        "id": "hot_008"
+    },
+    {
+        "topic": "Morning person or night owl?",
+        "category": "Lifestyle",
+        "options": [
+            "Early bird",
+            "Night owl",
+            "Somewhere in between",
+            "It depends on the day"
+        ],
+        "id": "hot_009"
+    },
+    {
+        "topic": "Best movie genre for group watching?",
+        "category": "Pop Culture",
+        "options": [
+            "Comedy",
+            "Action",
+            "Horror",
+            "Sci-fi"
+        ],
+        "id": "hot_010"
+    },
+    {
+        "topic": "How do you prefer to receive feedback?",
+        "category": "School",
+        "options": [
+            "Written comments",
+            "Face-to-face discussion",
+            "Peer review",
+            "Self-assessment first"
+        ],
+        "id": "hot_011"
+    },
+    {
+        "topic": "What's the best breakfast drink?",
+        "category": "Food",
+        "options": [
+            "Coffee",
+            "Tea",
+            "Orange juice",
+            "Water"
+        ],
+        "id": "hot_012"
+    },
+    {
+        "topic": "Ideal weekend activity?",
+        "category": "Lifestyle",
+        "options": [
+            "Outdoor adventure",
+            "Reading/relaxing",
+            "Hanging with friends",
+            "Binge-watching shows"
+        ],
+        "id": "hot_013"
+    },
+    {
+        "topic": "Best way to remember things?",
+        "category": "School",
+        "options": [
+            "Write it down",
+            "Repeat it aloud",
+            "Make associations",
+            "Set phone reminders"
+        ],
+        "id": "hot_014"
+    },
+    {
+        "topic": "Cats or dogs?",
+        "category": "Preferences",
+        "options": [
+            "Dogs",
+            "Cats",
+            "Both!",
+            "Neither (other pets)"
+        ],
+        "id": "hot_015"
+    },
+    {
+        "topic": "How do you pronounce gif?",
+        "category": "Pop Culture",
+        "options": [
+            "Gif",
+            "Jif"
+        ],
+        "id": "hot_016"
+    },
+    {
+        "topic": "Is the dress blue and black or white and gold?",
+        "category": "Pop Culture",
+        "options": [
+            "Blue & black",
+            "White & gold"
+        ],
+        "id": "hot_017"
+    },
+    {
+        "topic": "What came first, the chicken or the egg?",
+        "category": "Philosophy",
+        "options": [
+            "Chicken",
+            "Egg"
+        ],
+        "id": "hot_018"
+    },
+    {
+        "topic": "Should a sandwich be cut diagonally or horizontally?",
+        "category": "Food",
+        "options": [
+            "Diagonally",
+            "Horizontally"
+        ],
+        "id": "hot_019"
+    },
+    {
+        "topic": "Is cereal a soup?",
+        "category": "Food",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_020"
+    },
+    {
+        "topic": "Toilet paper over or under?",
+        "category": "Lifestyle",
+        "options": [
+            "Over",
+            "Under"
+        ],
+        "id": "hot_021"
+    },
+    {
+        "topic": "Pepsi or Coke?",
+        "category": "Food",
+        "options": [
+            "Pepsi",
+            "Coke"
+        ],
+        "id": "hot_022"
+    },
+    {
+        "topic": "Is pineapple on pizza good?",
+        "category": "Food",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_023"
+    },
+    {
+        "topic": "Star Wars or Star Trek?",
+        "category": "Pop Culture",
+        "options": [
+            "Star Wars",
+            "Star Trek"
+        ],
+        "id": "hot_024"
+    },
+    {
+        "topic": "Would a dog wear pants like this, or like this?",
+        "category": "Fun",
+        "options": [
+            "Like this",
+            "No, like this"
+        ],
+        "id": "hot_025"
+    },
+    {
+        "topic": "Could Jack have fit on the door in the movie Titanic?",
+        "category": "Pop Culture",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_026"
+    },
+    {
+        "topic": "Are hot dogs a sandwich?",
+        "category": "Food",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_027"
+    },
+    {
+        "topic": "Marvel or DC?",
+        "category": "Pop Culture",
+        "options": [
+            "Marvel",
+            "DC"
+        ],
+        "id": "hot_028"
+    },
+    {
+        "topic": "Should we get rid of daylight saving?",
+        "category": "Lifestyle",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_029"
+    },
+    {
+        "topic": "Xbox or Playstation?",
+        "category": "Pop Culture",
+        "options": [
+            "Xbox",
+            "Playstation"
+        ],
+        "id": "hot_030"
+    },
+    {
+        "topic": "Are we living in a simulation?",
+        "category": "Philosophy",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_031"
+    },
+    {
+        "topic": "Is Die Hard a Christmas movie?",
+        "category": "Pop Culture",
+        "options": [
+            "Yes",
+            "No"
+        ],
+        "id": "hot_032"
+    },
+    {
+        "topic": "Middle brownie piece, or edge piece?",
+        "category": "Food",
+        "options": [
+            "Middle",
+            "Edge"
+        ],
+        "id": "hot_033"
+    },
+    {
+        "topic": "Sock shoe sock shoe or sock sock shoe shoe?",
+        "category": "Lifestyle",
+        "options": [
+            "First",
+            "Second"
+        ],
+        "id": "hot_034"
+    },
+    {
+        "topic": "iPhone or Android?",
+        "category": "Technology",
+        "options": [
+            "iPhone",
+            "Android"
+        ],
+        "id": "hot_035"
+    },
+    {
+        "topic": "Does a straw have one hole or two?",
+        "category": "Fun",
+        "options": [
+            "One",
+            "Two"
+        ],
+        "id": "hot_036"
+    },
+    {
+        "topic": "Smooth or chunky peanut butter?",
+        "category": "Food",
+        "options": [
+            "Smooth",
+            "Chunky"
+        ],
+        "id": "hot_037"
+    },
+    {
+        "topic": "Best school lunch option?",
+        "category": "Food",
+        "options": [
+            "Pasta",
+            "Sandwich",
+            "Rice bowl",
+            "Salad"
+        ],
+        "id": "hot_038"
+    },
+    {
+        "topic": "Paper books or e-books?",
+        "category": "Lifestyle",
+        "options": [
+            "Paper",
+            "E-books",
+            "Both",
+            "Audiobooks"
+        ],
+        "id": "hot_039"
+    },
+    {
+        "topic": "Morning workout or evening workout?",
+        "category": "Lifestyle",
+        "options": [
+            "Morning",
+            "Evening",
+            "Neither",
+            "Whenever possible"
+        ],
+        "id": "hot_040"
+    },
+    {
+        "topic": "Best note-taking app?",
+        "category": "School",
+        "options": [
+            "OneNote",
+            "Notion",
+            "Google Docs",
+            "Apple Notes"
+        ],
+        "id": "hot_041"
+    },
+    {
+        "topic": "Group projects: love or hate?",
+        "category": "School",
+        "options": [
+            "Love",
+            "Hate",
+            "Depends on group",
+            "Prefer solo"
+        ],
+        "id": "hot_042"
+    },
+    {
+        "topic": "Which season is best?",
+        "category": "Lifestyle",
+        "options": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+        ],
+        "id": "hot_043"
+    },
+    {
+        "topic": "Ideal class length?",
+        "category": "School",
+        "options": [
+            "45 minutes",
+            "60 minutes",
+            "75 minutes",
+            "90+ minutes"
+        ],
+        "id": "hot_044"
+    },
+    {
+        "topic": "Best transportation to school?",
+        "category": "Lifestyle",
+        "options": [
+            "Walk",
+            "Bike",
+            "Bus",
+            "Car"
+        ],
+        "id": "hot_045"
+    },
+    {
+        "topic": "Study snacks: sweet or savory?",
+        "category": "Food",
+        "options": [
+            "Sweet",
+            "Savory",
+            "Both",
+            "No snacks"
+        ],
+        "id": "hot_046"
+    },
+    {
+        "topic": "Preferred test format?",
+        "category": "School",
+        "options": [
+            "Multiple choice",
+            "Short answer",
+            "Projects",
+            "Oral exams"
+        ],
+        "id": "hot_047"
+    },
+    {
+        "topic": "Best break activity between classes?",
+        "category": "School",
+        "options": [
+            "Stretching",
+            "Chatting",
+            "Phone time",
+            "Snack"
+        ],
+        "id": "hot_048"
+    },
+    {
+        "topic": "Ideal classroom layout?",
+        "category": "School",
+        "options": [
+            "Rows",
+            "U-shape",
+            "Groups",
+            "Flexible"
+        ],
+        "id": "hot_049"
+    },
+    {
+        "topic": "Best study companion?",
+        "category": "School",
+        "options": [
+            "Music",
+            "Silence",
+            "Pomodoro timer",
+            "Friends"
+        ],
+        "id": "hot_050"
+    },
+    {
+        "topic": "Best school subject?",
+        "category": "School",
+        "options": [
+            "Math",
+            "Science",
+            "Languages",
+            "Arts"
+        ],
+        "id": "hot_051"
+    },
+    {
+        "topic": "Recess: indoors or outdoors?",
+        "category": "Lifestyle",
+        "options": [
+            "Indoors",
+            "Outdoors",
+            "Either",
+            "Skip it"
+        ],
+        "id": "hot_052"
+    },
+    {
+        "topic": "Preferred water bottle type?",
+        "category": "Lifestyle",
+        "options": [
+            "Plastic",
+            "Metal",
+            "Glass",
+            "Carton"
+        ],
+        "id": "hot_053"
+    },
+    {
+        "topic": "Lock screen: photo or art?",
+        "category": "Technology",
+        "options": [
+            "Photo",
+            "Art",
+            "Abstract",
+            "Solid color"
+        ],
+        "id": "hot_054"
+    },
+    {
+        "topic": "Notifications: on or off during study?",
+        "category": "Technology",
+        "options": [
+            "On",
+            "Off",
+            "Only priority",
+            "Scheduled"
+        ],
+        "id": "hot_055"
+    },
+    {
+        "topic": "Which messaging app?",
+        "category": "Technology",
+        "options": [
+            "WhatsApp",
+            "iMessage",
+            "Discord",
+            "Telegram"
+        ],
+        "id": "hot_056"
+    },
+    {
+        "topic": "Best way to learn vocab?",
+        "category": "School",
+        "options": [
+            "Flashcards",
+            "Reading",
+            "Apps",
+            "Writing"
+        ],
+        "id": "hot_057"
+    },
+    {
+        "topic": "Math: calculator or mental?",
+        "category": "School",
+        "options": [
+            "Calculator",
+            "Mental",
+            "Depends",
+            "Paper first"
+        ],
+        "id": "hot_058"
+    },
+    {
+        "topic": "Lunch: hot or cold?",
+        "category": "Food",
+        "options": [
+            "Hot",
+            "Cold",
+            "Mixed",
+            "Depends"
+        ],
+        "id": "hot_059"
+    },
+    {
+        "topic": "Ice cream in a cone or cup?",
+        "category": "Food",
+        "options": [
+            "Cone",
+            "Cup",
+            "Waffle cone",
+            "Either"
+        ],
+        "id": "hot_060"
+    },
+    {
+        "topic": "Water: still or sparkling?",
+        "category": "Food",
+        "options": [
+            "Still",
+            "Sparkling",
+            "Flavored",
+            "Any"
+        ],
+        "id": "hot_061"
+    },
+    {
+        "topic": "Best PE activity?",
+        "category": "School",
+        "options": [
+            "Basketball",
+            "Soccer",
+            "Running",
+            "Dance"
+        ],
+        "id": "hot_062"
+    },
+    {
+        "topic": "Music to focus: lo-fi or classical?",
+        "category": "School",
+        "options": [
+            "Lo-fi",
+            "Classical",
+            "Ambient",
+            "No music"
+        ],
+        "id": "hot_063"
+    },
+    {
+        "topic": "Best classroom tech?",
+        "category": "Technology",
+        "options": [
+            "Smartboard",
+            "Tablets",
+            "Laptops",
+            "Document camera"
+        ],
+        "id": "hot_064"
+    },
+    {
+        "topic": "Take-home tests: good or bad?",
+        "category": "School",
+        "options": [
+            "Good",
+            "Bad",
+            "Depends",
+            "Only for some subjects"
+        ],
+        "id": "hot_065"
+    },
+    {
+        "topic": "Most productive day of the week?",
+        "category": "Lifestyle",
+        "options": [
+            "Monday",
+            "Wednesday",
+            "Friday",
+            "Sunday"
+        ],
+        "id": "hot_066"
+    },
+    {
+        "topic": "Naps: power nap or longer?",
+        "category": "Lifestyle",
+        "options": [
+            "15–20 min",
+            "30–45 min",
+            "60+ min",
+            "No naps"
+        ],
+        "id": "hot_067"
+    },
+    {
+        "topic": "Which breakfast wins?",
+        "category": "Food",
+        "options": [
+            "Pancakes",
+            "Waffles",
+            "Cereal",
+            "Eggs & toast"
+        ],
+        "id": "hot_068"
+    },
+    {
+        "topic": "Preferred reading format?",
+        "category": "School",
+        "options": [
+            "Printed",
+            "PDF",
+            "E-reader",
+            "Website"
+        ],
+        "id": "hot_069"
+    },
+    {
+        "topic": "Best way to present?",
+        "category": "School",
+        "options": [
+            "Slides",
+            "Poster",
+            "Live demo",
+            "Video"
+        ],
+        "id": "hot_070"
+    },
+    {
+        "topic": "School start time: earlier or later?",
+        "category": "School",
+        "options": [
+            "Earlier",
+            "Later",
+            "Current is fine",
+            "Flexible"
+        ],
+        "id": "hot_071"
+    },
+    {
+        "topic": "Homework load: too much or fine?",
+        "category": "School",
+        "options": [
+            "Too much",
+            "Too little",
+            "Just right",
+            "Depends"
+        ],
+        "id": "hot_072"
+    },
+    {
+        "topic": "Best campus hangout?",
+        "category": "Lifestyle",
+        "options": [
+            "Courtyard",
+            "Library",
+            "Cafeteria",
+            "Gym"
+        ],
+        "id": "hot_073"
+    },
+    {
+        "topic": "Locker organization style?",
+        "category": "Lifestyle",
+        "options": [
+            "Minimal",
+            "Decorated",
+            "Stacked",
+            "Chaotic"
+        ],
+        "id": "hot_074"
+    },
+    {
+        "topic": "Preferred weather for school?",
+        "category": "Lifestyle",
+        "options": [
+            "Sunny",
+            "Cloudy",
+            "Rainy",
+            "Snowy"
+        ],
+        "id": "hot_075"
+    },
+    {
+        "topic": "Favorite pen type?",
+        "category": "Lifestyle",
+        "options": [
+            "Gel",
+            "Ballpoint",
+            "Fountain",
+            "Marker"
+        ],
+        "id": "hot_076"
+    },
+    {
+        "topic": "Best snack bar flavor?",
+        "category": "Food",
+        "options": [
+            "Chocolate",
+            "Peanut",
+            "Fruit",
+            "Cookie"
+        ],
+        "id": "hot_077"
+    },
+    {
+        "topic": "Would you rather: extra recess or shorter day?",
+        "category": "School",
+        "options": [
+            "Extra recess",
+            "Shorter day",
+            "Alternate weekly",
+            "No change"
+        ],
+        "id": "hot_078"
+    },
+    {
+        "topic": "Headphones: over-ear or in-ear?",
+        "category": "Technology",
+        "options": [
+            "Over-ear",
+            "In-ear",
+            "Open-ear",
+            "Speakers"
+        ],
+        "id": "hot_079"
+    },
+    {
+        "topic": "Preferred screen size for study?",
+        "category": "Technology",
+        "options": [
+            "Phone",
+            "Tablet",
+            "Laptop",
+            "Monitor"
+        ],
+        "id": "hot_080"
+    },
+    {
+        "topic": "Timers: Pomodoro or countdown?",
+        "category": "School",
+        "options": [
+            "Pomodoro",
+            "Countdown",
+            "Stopwatch",
+            "No timer"
+        ],
+        "id": "hot_081"
+    },
+    {
+        "topic": "Best way to wake up?",
+        "category": "Lifestyle",
+        "options": [
+            "Alarm",
+            "Sunlight",
+            "Music",
+            "Coffee"
+        ],
+        "id": "hot_082"
+    },
+    {
+        "topic": "Which sport is most fun to watch?",
+        "category": "Pop Culture",
+        "options": [
+            "Soccer",
+            "Basketball",
+            "Tennis",
+            "Esports"
+        ],
+        "id": "hot_083"
+    },
+    {
+        "topic": "Travel: mountains or beach?",
+        "category": "Lifestyle",
+        "options": [
+            "Mountains",
+            "Beach",
+            "City",
+            "Countryside"
+        ],
+        "id": "hot_084"
+    },
+    {
+        "topic": "Vacation style?",
+        "category": "Lifestyle",
+        "options": [
+            "Adventure",
+            "Relax",
+            "Cultural",
+            "Staycation"
+        ],
+        "id": "hot_085"
+    },
+    {
+        "topic": "Best board game night pick?",
+        "category": "Fun",
+        "options": [
+            "Strategy",
+            "Party",
+            "Co-op",
+            "Trivia"
+        ],
+        "id": "hot_086"
+    },
+    {
+        "topic": "Preferred coding language to start with?",
+        "category": "Technology",
+        "options": [
+            "Python",
+            "JavaScript",
+            "Java",
+            "C#"
+        ],
+        "id": "hot_087"
+    }
+]

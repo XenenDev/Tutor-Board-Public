@@ -1,0 +1,668 @@
+[
+    {
+        "question": "What is 25 + 17?",
+        "answer": "42",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 15% of 80?",
+        "answer": "12",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "If you buy 3 items at $4.50 each, how much do you spend?",
+        "answer": "$13.50",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 8 × 7?",
+        "answer": "56",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is half of 94?",
+        "answer": "47",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "Solve for x: 3x + 5 = 20",
+        "answer": "x = 5",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "A rectangle has length 8m and width 5m. What is its area?",
+        "answer": "40 m²",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "If f(x) = 2x² + 3x - 1, what is f(2)?",
+        "answer": "13",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "Solve the system: 2x + y = 7, x - y = 2",
+        "answer": "x = 3, y = 1",
+        "difficulty": "Hard",
+        "category": "Systems"
+    },
+    {
+        "question": "What is the slope of the line passing through (2,3) and (5,9)?",
+        "answer": "2",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "Find the derivative of f(x) = 4x³ - 2x² + 5x - 1",
+        "answer": "f'(x) = 12x² - 4x + 5",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "A ball is thrown upward with initial velocity 64 ft/s. When will it hit the ground? (h = -16t² + 64t)",
+        "answer": "t = 4 seconds",
+        "difficulty": "Insane",
+        "category": "Physics Word Problem"
+    },
+    {
+        "question": "Find the limit: lim(x→3) (x² - 9)/(x - 3)",
+        "answer": "6",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "A company's profit P(x) = -2x² + 100x - 800 where x is units sold. Find the maximum profit.",
+        "answer": "$450 at x = 25 units",
+        "difficulty": "Insane",
+        "category": "Optimization"
+    },
+    {
+        "question": "Integrate: ∫(3x² + 2x - 1)dx",
+        "answer": "x³ + x² - x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "What is 9 + 6?",
+        "answer": "15",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 20% of 50?",
+        "answer": "10",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "If you have 5 apples and eat 2, how many are left?",
+        "answer": "3",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 7 × 6?",
+        "answer": "42",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 100 divided by 4?",
+        "answer": "25",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is the next number in the sequence: 2, 4, 6, 8, ...?",
+        "answer": "10",
+        "difficulty": "Easy",
+        "category": "Sequences"
+    },
+    {
+        "question": "What is 3 squared?",
+        "answer": "9",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 50 minus 18?",
+        "answer": "32",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "If you buy 2 books at $7 each, how much do you spend?",
+        "answer": "$14",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 5 × 9?",
+        "answer": "45",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is half of 60?",
+        "answer": "30",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 11 + 13?",
+        "answer": "24",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 8 × 5?",
+        "answer": "40",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 100 - 37?",
+        "answer": "63",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 6 × 7?",
+        "answer": "42",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "Solve for y: 2y + 4 = 18",
+        "answer": "y = 7",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "A triangle has base 10cm and height 6cm. What is its area?",
+        "answer": "30 cm²",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "If g(x) = x² - 4x + 7, what is g(3)?",
+        "answer": "4",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "Solve the system: x + 2y = 8, 3x - y = 5",
+        "answer": "x = 3, y = 2.5",
+        "difficulty": "Hard",
+        "category": "Systems"
+    },
+    {
+        "question": "What is the slope of the line passing through (1,2) and (4,8)?",
+        "answer": "2",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "Find the value of x: 5x - 3 = 2x + 9",
+        "answer": "x = 4",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "A circle has radius 7cm. What is its area? (Use π ≈ 3.14)",
+        "answer": "153.86 cm²",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "If h(x) = 3x - 2, what is h(-1)?",
+        "answer": "-5",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "Solve for x: 4x + 7 = 3x + 15",
+        "answer": "x = 8",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "What is the distance between (0,0) and (6,8)?",
+        "answer": "10",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "If a rectangle has perimeter 24cm and length 7cm, what is its width?",
+        "answer": "5cm",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "Find the midpoint between (2,4) and (6,8)",
+        "answer": "(4,6)",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "If f(x) = x³ - 2x, what is f(2)?",
+        "answer": "4",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "Solve for y: 2y - 5 = 9",
+        "answer": "y = 7",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Find the derivative of f(x) = x⁴ - 3x² + 2x",
+        "answer": "f'(x) = 4x³ - 6x + 2",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate the integral: ∫(2x + 3)dx",
+        "answer": "x² + 3x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Find the limit: lim(x→0) (sin x)/x",
+        "answer": "1",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "A projectile is launched with velocity 20 m/s. When does it reach max height? (h = -5t² + 20t)",
+        "answer": "t = 2 seconds",
+        "difficulty": "Insane",
+        "category": "Physics Word Problem"
+    },
+    {
+        "question": "Find the maximum value of f(x) = -x² + 6x + 2",
+        "answer": "11 at x = 3",
+        "difficulty": "Insane",
+        "category": "Optimization"
+    },
+    {
+        "question": "Integrate: ∫(4x³ - 2x + 7)dx",
+        "answer": "x⁴ - x² + 7x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Find the derivative of f(x) = 5x² - 4x + 1",
+        "answer": "f'(x) = 10x - 4",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate the limit: lim(x→2) (x³ - 8)/(x - 2)",
+        "answer": "12",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "A company's revenue R(x) = -x² + 20x. Find the maximum revenue.",
+        "answer": "$100 at x = 10 units",
+        "difficulty": "Insane",
+        "category": "Optimization"
+    },
+    {
+        "question": "Integrate: ∫(6x² - 4x + 2)dx",
+        "answer": "2x³ - 2x² + 2x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Find the derivative of f(x) = 7x⁴ - 3x³ + 2x",
+        "answer": "f'(x) = 28x³ - 9x² + 2",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate the limit: lim(x→1) (x² - 1)/(x - 1)",
+        "answer": "2",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "A ball is thrown upward with velocity 30 m/s. When does it hit the ground? (h = -5t² + 30t)",
+        "answer": "t = 6 seconds",
+        "difficulty": "Insane",
+        "category": "Physics Word Problem"
+    },
+    {
+        "question": "Find the maximum value of f(x) = -3x² + 12x - 5",
+        "answer": "7 at x = 2",
+        "difficulty": "Insane",
+        "category": "Optimization"
+    },
+    {
+        "question": "Integrate: ∫(x² + 4x + 4)dx",
+        "answer": "(1/3)x³ + 2x² + 4x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Find the derivative of f(x) = 2x⁵ - x³ + 4x",
+        "answer": "f'(x) = 10x⁴ - 3x² + 4",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate the limit: lim(x→-2) (x² - 4)/(x + 2)",
+        "answer": "-4",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "What is 14 + 29?",
+        "answer": "43",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 18 − 7?",
+        "answer": "11",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 12 × 4?",
+        "answer": "48",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 72 ÷ 8?",
+        "answer": "9",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 35% of 200?",
+        "answer": "70",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "A pen costs $1.20. How much for 5 pens?",
+        "answer": "$6.00",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 3³?",
+        "answer": "27",
+        "difficulty": "Easy",
+        "category": "Powers"
+    },
+    {
+        "question": "What is the next number: 5, 10, 15, 20, ...?",
+        "answer": "25",
+        "difficulty": "Easy",
+        "category": "Sequences"
+    },
+    {
+        "question": "What is 90 − 45?",
+        "answer": "45",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "What is 7 × 8?",
+        "answer": "56",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    },
+    {
+        "question": "Solve for x: x + 9 = 21",
+        "answer": "x = 12",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Solve for x: 6x − 18 = 0",
+        "answer": "x = 3",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "A right triangle has legs 6 and 8. What is the hypotenuse?",
+        "answer": "10",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "Find the area of a circle with radius 5 (π≈3.14)",
+        "answer": "78.5",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "What is the slope of the line y = 3x − 7?",
+        "answer": "3",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "If f(x)=2x+1, find f(−3)",
+        "answer": "−5",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "If g(x)=x²−1, compute g(5)",
+        "answer": "24",
+        "difficulty": "Hard",
+        "category": "Functions"
+    },
+    {
+        "question": "Solve the system: x + y = 9, x − y = 1",
+        "answer": "x = 5, y = 4",
+        "difficulty": "Hard",
+        "category": "Systems"
+    },
+    {
+        "question": "Find the distance between (−1,2) and (3,−2)",
+        "answer": "√32 (≈5.657)",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "A rectangle has perimeter 30 and length 11. Width?",
+        "answer": "4",
+        "difficulty": "Hard",
+        "category": "Geometry"
+    },
+    {
+        "question": "Differentiate f(x)=x³−x",
+        "answer": "f'(x)=3x²−1",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Differentiate f(x)=sin x",
+        "answer": "f'(x)=cos x",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate ∫(x)dx",
+        "answer": "(1/2)x² + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Find lim(x→∞) (3x²+1)/(x²−4)",
+        "answer": "3",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "A projectile has h(t)=−5t²+40t. Max height?",
+        "answer": "80 meters",
+        "difficulty": "Insane",
+        "category": "Physics Word Problem"
+    },
+    {
+        "question": "Max of f(x)=−x²+8x−12",
+        "answer": "4 at x = 4",
+        "difficulty": "Insane",
+        "category": "Optimization"
+    },
+    {
+        "question": "Integrate ∫(6x−5)dx",
+        "answer": "3x²−5x + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Differentiate f(x)=e^x",
+        "answer": "f'(x)=e^x",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Evaluate lim(x→0) (1−cos x)/x²",
+        "answer": "1/2",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "Solve for x: 2x²−8x+6=0",
+        "answer": "x = 1 or x = 3",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Find vertex of y = x² − 4x + 1",
+        "answer": "(2, −3)",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Equation of line through (2,3) slope 4",
+        "answer": "y − 3 = 4(x − 2)",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "Find midpoint between (−2,5) and (6,1)",
+        "answer": "(2, 3)",
+        "difficulty": "Hard",
+        "category": "Coordinate Geometry"
+    },
+    {
+        "question": "Simplify: (x^2·x^3)",
+        "answer": "x^5",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Simplify: (2x)^3",
+        "answer": "8x^3",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Factor: x²−9",
+        "answer": "(x−3)(x+3)",
+        "difficulty": "Hard",
+        "category": "Algebra"
+    },
+    {
+        "question": "Solve: 5^(x)=25",
+        "answer": "x = 2",
+        "difficulty": "Hard",
+        "category": "Exponents"
+    },
+    {
+        "question": "What is log₁₀(1000)?",
+        "answer": "3",
+        "difficulty": "Hard",
+        "category": "Logarithms"
+    },
+    {
+        "question": "Find derivative: f(x)=ln x",
+        "answer": "f'(x)=1/x",
+        "difficulty": "Insane",
+        "category": "Calculus"
+    },
+    {
+        "question": "Integrate ∫(1/x)dx",
+        "answer": "ln|x| + C",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Limit lim(x→1) (x³−1)/(x−1)",
+        "answer": "3",
+        "difficulty": "Insane",
+        "category": "Limits"
+    },
+    {
+        "question": "Area under v(t)=4t from 0 to 3",
+        "answer": "18",
+        "difficulty": "Insane",
+        "category": "Integration"
+    },
+    {
+        "question": "Compound interest: $1000 at 5% yearly for 2 years (no add-ons)",
+        "answer": "$1102.50",
+        "difficulty": "Hard",
+        "category": "Financial Math"
+    },
+    {
+        "question": "Mean of 4, 8, 10, 18",
+        "answer": "10",
+        "difficulty": "Hard",
+        "category": "Statistics"
+    },
+    {
+        "question": "Median of 3, 7, 9, 12, 15",
+        "answer": "9",
+        "difficulty": "Hard",
+        "category": "Statistics"
+    },
+    {
+        "question": "Probability of rolling a 6 on fair die",
+        "answer": "1/6",
+        "difficulty": "Hard",
+        "category": "Probability"
+    },
+    {
+        "question": "What is 0.25 as a fraction?",
+        "answer": "1/4",
+        "difficulty": "Easy",
+        "category": "Fractions"
+    },
+    {
+        "question": "Convert 3/5 to percent",
+        "answer": "60%",
+        "difficulty": "Easy",
+        "category": "Percents"
+    },
+    {
+        "question": "What is 7²?",
+        "answer": "49",
+        "difficulty": "Easy",
+        "category": "Powers"
+    },
+    {
+        "question": "What is 144 ÷ 12?",
+        "answer": "12",
+        "difficulty": "Easy",
+        "category": "Mental Math"
+    }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "word": "demander",
+    "meaning": "to ask",
+    "example": "Je vais demander de l'aide à mon professeur."
+  },
+  {
+    "word": "répondre",
+    "meaning": "to answer",
+    "example": "Elle a répondu à toutes les questions du test."
+  },
+  {
+    "word": "trouver",
+    "meaning": "to find",
+    "example": "Nous allons trouver un bon restaurant ce soir."
+  },
+  {
+    "word": "manger",
+    "meaning": "to eat",
+    "example": "Je vais manger une pizza pour le déjeuner."
+  },
+  {
+    "word": "lire",
+    "meaning": "to read",
+    "example": "Il aime lire des livres avant de dormir."
+  },
+  {
+    "word": "écrire",
+    "meaning": "to write",
+    "example": "Elle aime écrire des lettres à ses amis."
+  },
+  {
+    "word": "jouer",
+    "meaning": "to play",
+    "example": "Les enfants vont jouer au parc cette après-midi."
+  },
+  {
+    "word": "aller",
+    "meaning": "to go",
+    "example": "Nous allons au cinéma ce soir."
+  },
+  {
+    "word": "faire",
+    "meaning": "to do/make",
+    "example": "Il fait ses devoirs tous les soirs."
+  },
+  {
+    "word": "parler",
+    "meaning": "to speak or talk",
+    "example": "Il aime parler français avec ses amis."
+  },
+  {
+    "word": "écouter",
+    "meaning": "to listen",
+    "example": "Elle écoute de la musique relaxante le soir."
+  },
+  {
+    "word": "regarder",
+    "meaning": "to watch or look at",
+    "example": "Nous aimons regarder les films le week-end."
+  },
+  {
+    "word": "chercher",
+    "meaning": "to look for or search",
+    "example": "Il cherche ses clés partout dans la maison."
+  },
+  {
+    "word": "penser",
+    "meaning": "to think",
+    "example": "Elle pense à ses vacances en été."
+  },
+  {
+    "word": "acheter",
+    "meaning": "to buy",
+    "example": "Ils vont acheter des fruits au marché."
+  },
+  {
+    "word": "vendre",
+    "meaning": "to sell",
+    "example": "Il veut vendre sa vieille voiture."
+  },
+  {
+    "word": "sourire",
+    "meaning": "to smile",
+    "example": "Elle aime sourire aux gens qu'elle rencontre."
+  },
+  {
+    "word": "travailler",
+    "meaning": "to work",
+    "example": "Il doit travailler dur pour réussir ses examens."
+  },
+  {
+    "word": "choisir",
+    "meaning": "to choose",
+    "example": "Nous devons choisir un film pour ce soir."
+  },
+  {
+    "word": "ajouter",
+    "meaning": "to add",
+    "example": "Peux-tu ajouter du sucre dans mon café, s'il te plaît?"
+  },
+  {
+    "word": "finir",
+    "meaning": "to finish",
+    "example": "Ils veulent finir leur projet avant la date limite."
+  },
+  {
+    "word": "porter",
+    "meaning": "to wear",
+    "example": "J'adore porter des vêtements confortables."
+  },
+  {
+    "word": "réussir",
+    "meaning": "to succeed",
+    "example": "Elle espère réussir à son examen de français."
+  },
+  {
+    "word": "aider",
+    "meaning": "to help",
+    "example": "Je vais aider mes amis avec leurs tâches."
+  },
+  {
+    "word": "venir",
+    "meaning": "to come",
+    "example": "Tu veux venir au cinéma ce week-end?"
+  },
+  {
+    "word": "marcher",
+    "meaning": "to walk",
+    "example": "J'aime marcher dans le parc chaque matin."
+  },
+  {
+    "word": "entrer",
+    "meaning": "to enter",
+    "example": "Il est important d'entrer dans la salle à l'heure."
+  },
+  {
+    "word": "prendre",
+    "meaning": "to take",
+    "example": "Tu devrais prendre un parapluie s'il pleut."
+  },
+  {
+    "word": "sembler",
+    "meaning": "to seem",
+    "example": "Elle semble très heureuse aujourd'hui."
+  },
+  {
+    "word": "ouvrir",
+    "meaning": "to open",
+    "example": "Peux-tu ouvrir la fenêtre, s'il te plaît ?"
+  },
+  {
+    "word": "accepter",
+    "meaning": "to agree to take something",
+    "example": "Il a décidé d'accepter l'invitation à la fête."
+  },
+  {
+    "word": "pensar",
+    "meaning": "to think about something",
+    "example": "Je dois réfléchir avant de prendre une décision."
+  },
+  {
+    "word": "donner",
+    "meaning": "to give something",
+    "example": "Elle a décidé de donner son vieux livre à la bibliothèque."
+  },
+  {
+    "word": "rougir",
+    "meaning": "to turn red due to embarrassment",
+    "example": "Elle a commencé à rougir quand elle a vu son ami."
+  },
+  {
+    "word": "souhaiter",
+    "meaning": "to express a desire for something",
+    "example": "Je souhaite passer de bonnes vacances."
+  },
+  {
+    "word": "souvenir",
+    "meaning": "to remember something",
+    "example": "J'essaie de me souvenir de mon premier jour d'école."
+  },
+  {
+    "word": "décrire",
+    "meaning": "to explain or characterize something using words",
+    "example": "Elle a réussi à décrire son livre préféré avec beaucoup de détails."
+  },
+  {
+    "word": "partager",
+    "meaning": "to give a portion of something to others",
+    "example": "Il aime partager ses bonbons avec ses amis."
+  },
+  {
+    "word": "voyager",
+    "meaning": "to go from one place to another, especially for pleasure",
+    "example": "Nous voulons voyager en France cet été."
+  },
+  {
+    "word": "chanter",
+    "meaning": "to produce music with the voice",
+    "example": "Elle aime chanter des chansons sous la douche."
+  },
+  {
+    "word": "apprendre",
+    "meaning": "to gain knowledge or skills through study or experience",
+    "example": "Il veut apprendre à jouer de la guitare."
+  },
+  {
+    "word": "promettre",
+    "meaning": "to promise someone that something will happen",
+    "example": "Elle promet de l'aider avec ses devoirs."
+  },
+  {
+    "word": "apporter",
+    "meaning": "to bring something to a place",
+    "example": "Peux-tu apporter le gâteau à la fête ?"
+  },
+  {
+    "word": "réparer",
+    "meaning": "to fix or mend something that is broken",
+    "example": "Il va réparer sa vélo samedi."
+  },
+  {
+    "word": "s'excuser",
+    "meaning": "to express regret for something that has been done",
+    "example": "Elle a dû s'excuser après avoir annulé le rendez-vous."
+  },
+  {
+    "word": "achetez",
+    "meaning": "to buy something",
+    "example": "Nous allons acheter des légumes au marché."
+  },
+  {
+    "word": "vouloir",
+    "meaning": "to want something",
+    "example": "Elle veut un nouveau livre pour son anniversaire."
+  },
+  {
+    "word": "terminer",
+    "meaning": "to finish",
+    "example": "Nous devons terminer ce projet avant la date limite."
+  },
+  {
+    "word": "pouvoir",
+    "meaning": "to be able to do something",
+    "example": "Je peux parler anglais et français."
+  },
+  {
+    "word": "mentir",
+    "meaning": "to tell a lie or not tell the truth",
+    "example": "Il a menti pour cacher la vérité."
+  },
+  {
+    "word": "présenter",
+    "meaning": "to introduce or present something or someone",
+    "example": "Le professeur présente un nouveau sujet en classe."
+  },
+  {
+    "word": "descendre",
+    "meaning": "to go down, to descend",
+    "example": "Il va descendre les escaliers rapidement."
+  },
+  {
+    "word": "montrer",
+    "meaning": "to show",
+    "example": "Peux-tu me montrer ton livre préféré ?"
+  },
+  {
+    "word": "découvrir",
+    "meaning": "to find out or learn something new",
+    "example": "En lisant ce livre, j'ai découvert de nouvelles idées."
+  },
+  {
+    "word": "améliorer",
+    "meaning": "to make something better",
+    "example": "Je veux améliorer mon français chaque jour."
+  },
+  {
+    "word": "obéir",
+    "meaning": "to follow orders or rules",
+    "example": "Les enfants doivent obéir à leurs parents."
+  },
+  {
+    "word": "réaliser",
+    "meaning": "to accomplish or make real",
+    "example": "Il a réalisé son rêve de devenir médecin."
+  },
+  {
+    "word": "encourager",
+    "meaning": "to give support and confidence",
+    "example": "Les enseignants encouragent les élèves à pratiquer."
+  },
+  {
+    "word": "expliquer",
+    "meaning": "to make something clear by describing it",
+    "example": "Peux-tu expliquer ce que tu as lu?"
+  },
+  {
+    "word": "réfléchir",
+    "meaning": "to think carefully about something",
+    "example": "Il faut réfléchir avant de prendre une décision."
+  },
+  {
+    "word": "envoyer",
+    "meaning": "to send something to someone",
+    "example": "Je vais envoyer un message à ma mère."
+  },
+  {
+    "word": "savoir",
+    "meaning": "to know (a fact or information)",
+    "example": "Je sais que demain est un jour férié."
+  },
+  {
+    "word": "arriver",
+    "meaning": "to arrive or reach a place",
+    "example": "Il arrive à l'école à 8 heures."
+  },
+  {
+    "word": "rester",
+    "meaning": "to stay or remain in a place",
+    "example": "Nous allons rester à la maison ce soir."
+  },
+  {
+    "word": "temps",
+    "meaning": "time or weather",
+    "example": "Je n'ai pas le temps de terminer mes devoirs."
+  },
+  {
+    "word": "partir",
+    "meaning": "to leave or depart from a place",
+    "example": "Nous allons partir en vacances la semaine prochaine."
+  },
+  {
+    "word": "inviter",
+    "meaning": "to invite someone",
+    "example": "Je vais inviter mes amis à ma fête d'anniversaire."
+  },
+  {
+    "word": "proposer",
+    "meaning": "to suggest something",
+    "example": "Je vais proposer une nouvelle idée au groupe."
+  },
+  {
+    "word": "imaginer",
+    "meaning": "to imagine something",
+    "example": "Elle aime imaginer des histoires fantastiques."
+  },
+  {
+    "word": "sainteres",
+    "meaning": "to roughly calculate or to do poorly and hesitate when doing something",
+    "example": "Elle aime à lever la tête quand elle essaie de comprendre le mot."
+  },
+  {
+    "word": "balancer",
+    "meaning": "mindful squabbler, sore dreamer allows moods or ideas materializing",
+    "example": "Je veux vraiment se balancer jusqu'à aboutissant quelque chose dedans."
+  },
+  {
+    "word": "éveiller",
+    "meaning": "to awaken or to stir up interest in something",
+    "example": "Les enseignants cherchent à éveiller la curiosité des élèves."
+  },
+  {
+    "word": "cultiver",
+    "meaning": "to grow or develop something carefully",
+    "example": "Elle cultive des fleurs dans son jardin."
+  },
+  {
+    "word": "rouvrir",
+    "meaning": "to open again or resume something after closure",
+    "example": "Le musée va rouvrir demain."
+  },
+  {
+    "word": "aménager",
+    "meaning": "to arrange or organize a place for a specific purpose",
+    "example": "Ils vont aménager une salle de classe dans l'ancien gymnase."
+  },
+  {
+    "word": "développer",
+    "meaning": "to expand, grow or make something more advanced",
+    "example": "Il veut développer ses compétences en art."
+  },
+  {
+    "word": " surveiller",
+    "meaning": "to watch or keep an eye on something",
+    "example": "Le professeur surveille ses élèves pendant l'examen."
+  },
+  {
+    "word": "simplifier",
+    "meaning": "to make something simpler or easier to understand",
+    "example": "Peut-on simplifier les règles du jeu pour les enfants ?"
+  },
+  {
+    "word": "décider",
+    "meaning": "to make a choice or a decision about something",
+    "example": "Il doit décider où aller en vacances cette année."
+  },
+  {
+    "word": "aligner",
+    "meaning": "to arrange in a straight line or in proper position",
+    "example": "Il est important d'aligner les meubles dans la salle pour avoir un bon espace."
+  },
+  {
+    "word": "accueillir",
+    "meaning": "to welcome someone or something",
+    "example": "Les professeurs aiment accueillir les nouveaux élèves avec un grand sourire."
+  },
+  {
+    "word": "classifier",
+    "meaning": "to arrange in categories or groups",
+    "example": "Vous devez classifier vos livres par genre pour les retrouver facilement."
+  },
+  {
+    "word": "décorer",
+    "meaning": "to add special items to make something more beautiful",
+    "example": "Nous allons décorer la salle pour la fête d’anniversaire."
+  },
+  {
+    "word": "illustrer",
+    "meaning": "to explain or make something clear with pictures or examples",
+    "example": "L’enseignant va illustrer la leçon avec des images."
+  },
+  {
+    "word": "mélanger",
+    "meaning": "to combine two or more things together",
+    "example": "Il faut bien mélanger la farine et le sucre pour la recette."
+  },
+  {
+    "word": "organiser",
+    "meaning": "to arrange or plan something in a structured way",
+    "example": "Nous allons organiser une sortie scolaire le mois prochain."
+  },
+  {
+    "word": "préférer",
+    "meaning": "to like one thing more than another",
+    "example": "J’aime les pommes, mais je préfère les poires."
+  },
+  {
+    "word": "rejoindre",
+    "meaning": "to join someone or something",
+    "example": "Je vais rejoindre mes amis au parc cet après-midi."
+  },
+  {
+    "word": "surprendre",
+    "meaning": "to cause someone to feel amazement by doing something unexpected",
+    "example": "Il a réussi à surprendre tout le monde avec son cadeau."
+  },
+  {
+    "word": "utiliser",
+    "meaning": "to use",
+    "example": "J'aime utiliser mon ordinateur pour faire des recherches."
+  },
+  {
+    "word": "explorer",
+    "meaning": "to explore",
+    "example": "Nous pouvons explorer la forêt ce week-end."
+  },
+  {
+    "word": "excuser",
+    "meaning": "to excuse or to forgive someone",
+    "example": "Tu peux excuser mon retard, s'il te plaît?"
+  },
+  {
+    "word": "observer",
+    "meaning": "to watch carefully to learn something",
+    "example": "Les enfants aiment observer les étoiles la nuit."
+  },
+  {
+    "word": "approcher",
+    "meaning": "to come closer to someone or something",
+    "example": "Il faut s'approcher lentement des animaux."
+  }
+]

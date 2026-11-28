@@ -1,0 +1,617 @@
+{
+  "1": [
+    {
+      "question": "Which was invented earlier?",
+      "correct_answer": "Basketball",
+      "incorrect_answers": [
+        "Caesar Salad"
+      ]
+    },
+    {
+      "question": "The boiling point of water is 99.97 degrees Celsius at standard atmospheric pressure.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "How many inches from corner to corner are the school boards?",
+      "correct_answer": "75 inches",
+      "incorrect_answers": [
+        "65 inches",
+        "70 inches",
+        "80 inches"
+      ]
+    },
+    {
+      "question": "Ms. Ali is a very good ice skater.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "The Weeknd's real name is Abel Tesfaye.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which artist released the hit single 'drivers license' in 2021?",
+      "correct_answer": "Olivia Rodrigo",
+      "incorrect_answers": [
+        "Billie Eilish",
+        "Ariana Grande",
+        "Dua Lipa"
+      ]
+    },
+    {
+      "question": "Which of these planets experiences the fastest rotation on its axis, making its days incredibly short?",
+      "correct_answer": "Jupiter",
+      "incorrect_answers": [
+        "Earth",
+        "Mars",
+        "Saturn"
+      ]
+    },    
+    {
+      "question": "The human body has 206 bones.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which Thai king is credited with the creation of the Thai alphabet?",
+      "correct_answer": "King Ramkhamhaeng",
+      "incorrect_answers": [
+        "King Rama I",
+        "King Chulalongkorn",
+        "King Bhumibol Adulyadej"
+      ]
+    },
+    {
+      "question": "Mrs. Barbara has never taught in which country?",
+      "correct_answer": "Malaysia",
+      "incorrect_answers": [
+        "Qatar",
+        "Thailand",
+        "Korea"
+      ]
+    },
+    {
+      "question": "Which was developed earlier?",
+      "correct_answer": "Electric Iron",
+      "incorrect_answers": [
+        "Electric Fan"
+      ]
+    },
+    {
+      "question": "Mr. Juan has a resting heart rate as low as 32 beats per minute in his sleep.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which planet is known as the 'Red Planet'?",
+      "correct_answer": "Mars",
+      "incorrect_answers": [
+        "Venus",
+        "Jupiter",
+        "Saturn"
+      ]
+    },
+    {
+      "question": "Which of the following elements has the highest atomic number?",
+      "correct_answer": "Plutonium (Pu)",
+      "incorrect_answers": [
+        "Uranium (U)",
+        "Neptunium (Np)",
+        "Americium (Am)"
+      ]
+    },
+    {
+      "question": "Australia is both a country and a continent.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    }
+  ],
+  "2": [
+    {
+      "question": "Mr. Christophe grew up in which African country?",
+      "correct_answer": "Congo",
+      "incorrect_answers": [
+        "Chad",
+        "Nigeria",
+        "South Africa"
+      ]
+    },
+    {
+      "question": "The Brazilian Highlands cover over 1.5 million square miles and are home to many different species of animals.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which social media platform is known for its 15 to 60-second short-form videos?",
+      "correct_answer": "TikTok",
+      "incorrect_answers": [
+        "Instagram",
+        "Snapchat",
+        "Twitter"
+      ]
+    },
+    {
+      "question": "Billie Eilish's debut album is titled 'When We All Fall Asleep, Where Do We Go?'",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "The Danube River flows through ten countries in Europe.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which two sports did Mr. Martin play the most in school?",
+      "correct_answer": "Football and Basketball",
+      "incorrect_answers": [
+        "Basketball and Tennis",
+        "Football and Rugby",
+        "Tennis and Cricket"
+      ]
+    },
+    {
+      "question": "There are more boys than girls in the school",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "Who wrote the play 'Romeo and Juliet'?",
+      "correct_answer": "William Shakespeare",
+      "incorrect_answers": [
+        "Charles Dickens",
+        "Mark Twain",
+        "Jane Austen"
+      ]
+    },
+    {
+      "question": "The ice cream cone was invented before the ice cream sundae.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Mr. David can speak fluent Thai.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which Thai festival is known for its elaborate boat races and marks the end of Buddhist Lent?",
+      "correct_answer": "Ok Phansa",
+      "incorrect_answers": [
+        "Songkran",
+        "Loy Krathong",
+        "Bun Bang Fai"
+      ]
+    },
+    {
+      "question": "Which element has the chemical symbol 'O'?",
+      "correct_answer": "Oxygen",
+      "incorrect_answers": [
+        "Gold",
+        "Osmium",
+        "Oganesson"
+      ]
+    },
+    {
+      "question": "Photosynthesis can occur in certain species of bacteria.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Golf was invented before tennis.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "What is the primary function of red blood cells?",
+      "correct_answer": "Carrying oxygen",
+      "incorrect_answers": [
+        "Fighting infections",
+        "Producing antibodies",
+        "Clotting blood"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "question": "Which streaming service has the most subscribers globally?",
+      "correct_answer": "Netflix",
+      "incorrect_answers": [
+        "Disney+",
+        "Amazon Prime Video",
+        "Hulu"
+      ]
+    },
+    {
+      "question": "Which country spans the most time zones, making it the most 'time-travel-friendly' nation?",
+      "correct_answer": "France",
+      "incorrect_answers": [
+        "Russia",
+        "United States",
+        "Canada"
+      ]
+    },    
+    {
+      "question": "Which Thai province is known for being the largest producer of durian, the 'king of fruits' in Thailand?",
+      "correct_answer": "Chanthaburi",
+      "incorrect_answers": [
+        "Nakhon Ratchasima",
+        "Songkhla",
+        "Chachoengsao"
+      ]
+    },    
+    {
+      "question": "The human heart has three chambers.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "The television series 'Stranger Things' is set in the 1990s.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "Which was developed earlier?",
+      "correct_answer": "Cricket",
+      "incorrect_answers": [
+        "Baseball"
+      ]
+    },
+    {
+      "question": "The hot dog was invented before the hamburger.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "The largest organ in the human body is the lungs.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "Which of the following is the largest mammal in the world?",
+      "correct_answer": "Blue Whale",
+      "incorrect_answers": [
+        "African Elephant",
+        "Giraffe",
+        "Hippopotamus"
+      ]
+    },
+    {
+      "question": "What is Mr. Mike's favorite sports team?",
+      "correct_answer": "Carlisle United",
+      "incorrect_answers": [
+        "Chelsea",
+        "Arsenal",
+        "Manchester United"
+      ]
+    },
+    {
+      "question": "Which planet is known as the 'Earth's twin' due to similar size and composition?",
+      "correct_answer": "Venus",
+      "incorrect_answers": [
+        "Mars",
+        "Jupiter",
+        "Mercury"
+      ]
+    },
+    {
+      "question": "Mr. Lewis has lived in Thailand for over 9 years.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "How many couches are in the secondary office?",
+      "correct_answer": "4",
+      "incorrect_answers": [
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "question": "What is Mr. Jeremy's middle name?",
+      "correct_answer": "Paul",
+      "incorrect_answers": [
+        "Henry",
+        "James",
+        "Louis"
+      ]
+    },
+    {
+      "question": "The Great Wall of China can be seen from space with the naked eye.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    }
+  ],
+  "4": [
+    {
+      "question": "Humans have five primary senses.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which of the following countries is NOT part of the United Kingdom?",
+      "correct_answer": "Ireland",
+      "incorrect_answers": [
+        "England",
+        "Scotland",
+        "Wales"
+      ]
+    },
+    {
+      "question": "What sport has Mr. Juan never played?",
+      "correct_answer": "Cricket",
+      "incorrect_answers": [
+        "Beach Volleyball",
+        "Futsal",
+        "Spartan Racing"
+      ]
+    },
+    {
+      "question": "Which continent is the driest?",
+      "correct_answer": "Antarctica",
+      "incorrect_answers": [
+        "Africa",
+        "Australia",
+        "South America"
+      ]
+    },
+    {
+      "question": "Mr. Alasdair's favorite KitKat flavor is original chocolate.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "Which artist is known for the 2023 hit song 'Flowers'?",
+      "correct_answer": "Miley Cyrus",
+      "incorrect_answers": [
+        "Selena Gomez",
+        "Doja Cat",
+        "Lizzo"
+      ]
+    },
+    {
+      "question": "Which of the following is a UNESCO World Heritage site located in Thailand?",
+      "correct_answer": "Ayutthaya Historical Park",
+      "incorrect_answers": [
+        "Angkor Wat",
+        "Borobudur Temple",
+        "Shwedagon Pagoda"
+      ]
+    },
+    {
+      "question": "What is Mr. Lee's favorite genre of music?",
+      "correct_answer": "Jungle",
+      "incorrect_answers": [
+        "Jazz",
+        "Rock",
+        "Alternative"
+      ]
+    },
+    {
+      "question": "BTS has officially disbanded.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "Which was invented earlier?",
+      "correct_answer": "Electric Vacuum Cleaner",
+      "incorrect_answers": [
+        "Electric Washing Machine"
+      ]
+    },
+    {
+      "question": "The Great Wall of China is visible from space with the naked eye.",
+      "correct_answer": "False",
+      "incorrect_answers": [
+        "True"
+      ]
+    },
+    {
+      "question": "What is the total number of computers in our school's computer lab?",
+      "correct_answer": "23",
+      "incorrect_answers": [
+        "20",
+        "25",
+        "18"
+      ]
+    },
+    {
+      "question": "Water can exist in three states of matter at the same time.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which came first?",
+      "correct_answer": "Football (Soccer)",
+      "incorrect_answers": [
+        "Basketball"
+      ]
+    },
+    {
+      "question": "Lightning is hotter than the surface of the sun.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "question": "What is Mr. Martin's favorite football team?",
+      "correct_answer": "Chelsea",
+      "incorrect_answers": [
+        "Manchester United",
+        "Arsenal",
+        "Crystal Palace FC"
+      ]
+    },
+    {
+      "question": "Which movie became the highest-grossing film of all time in 2019?",
+      "correct_answer": "Avengers: Endgame",
+      "incorrect_answers": [
+        "Avatar",
+        "Titanic",
+        "Star Wars: The Force Awakens"
+      ]
+    },
+    {
+      "question": "How deep is the deepest end of the large school pool?",
+      "correct_answer": "1.8m",
+      "incorrect_answers": [
+        "1.5m",
+        "2.0m",
+        "2.5m"
+      ]
+    },
+    {
+      "question": "Light travels faster than sound.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which country is the largest by land area?",
+      "correct_answer": "Russia",
+      "incorrect_answers": [
+        "Canada",
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "question": "How many students were in the first graduating class?",
+      "correct_answer": "9 students",
+      "incorrect_answers": [
+        "5 students",
+        "12 students",
+        "15 students"
+      ]
+    },
+    {
+      "question": "Which of these is NOT a type of renewable energy?",
+      "correct_answer": "Nuclear",
+      "incorrect_answers": [
+        "Solar",
+        "Wind",
+        "Geothermal"
+      ]
+    },
+    {
+      "question": "What is the hardest natural substance on Earth?",
+      "correct_answer": "Diamond",
+      "incorrect_answers": [
+        "Steel",
+        "Titanium",
+        "Granite"
+      ]
+    },
+    {
+      "question": "Who won the Grammy for Album of the Year in 2024?",
+      "correct_answer": "Taylor Swift",
+      "incorrect_answers": [
+        "Olivia Rodrigo",
+        "SZA",
+        "Bad Bunny"
+      ]
+    },
+    {
+      "question": "Which of the following countries is part of insular Southeast Asia?",
+      "correct_answer": "Indonesia",
+      "incorrect_answers": [
+        "Thailand",
+        "Vietnam",
+        "Myanmar"
+      ]
+    },
+    {
+      "question": "The Sahara Desert is the largest hot desert in the world.",
+      "correct_answer": "True",
+      "incorrect_answers": [
+        "False"
+      ]
+    },
+    {
+      "question": "Which was invented earlier?",
+      "correct_answer": "Electric Toaster",
+      "incorrect_answers": [
+        "Electric Kettle"
+      ]
+    },
+    {
+      "question": "Which was invented earlier?",
+      "correct_answer": "Spaghetti",
+      "incorrect_answers": [
+        "Pizza"
+      ]
+    },
+    {
+      "question": "Mr. Rich has a West Ham tattoo on which limb?",
+      "correct_answer": "Right leg",
+      "incorrect_answers": [
+        "Right arm",
+        "Left arm",
+        "Left leg"
+      ]
+    },
+    {
+      "question": "Which Thai dish is known for its combination of spicy, sour, sweet, and salty flavors, and includes ingredients like shrimp, peanuts, and bean sprouts?",
+      "correct_answer": "Som Tam",
+      "incorrect_answers": [
+        "Tom Yum Goong",
+        "Pad Thai",
+        "Massaman Curry"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "word": "analizar",
+    "meaning": "to examine something methodically and in detail, often to understand it better",
+    "example": "Es importante analizar los datos antes de sacar conclusiones."
+  },
+  {
+    "word": "evaluar",
+    "meaning": "to assess or estimate the nature, ability, or value of something",
+    "example": "Los profesores deben evaluar el progreso de sus estudiantes regularmente."
+  },
+  {
+    "word": "investigar",
+    "meaning": "to carry out research or a detailed inquiry into a subject",
+    "example": "Voy a investigar más sobre el tema antes de escribir el ensayo."
+  },
+  {
+    "word": "argumentar",
+    "meaning": "to present reasons or evidence in support of an idea, action, or theory",
+    "example": "El estudiante sabe cómo argumentar su punto de vista con claridad."
+  },
+  {
+    "word": "sostener",
+    "meaning": "to maintain or support an idea or position, often during a discussion or debate",
+    "example": "Ella pudo sostener su argumento a pesar de las críticas."
+  },
+  {
+    "word": "inspirar",
+    "meaning": "to fill someone with the urge or ability to do or feel something",
+    "example": "El discurso del autor inspiró a todos los presentes."
+  },
+  {
+    "word": "contextualizar",
+    "meaning": "to place something within its context to promote understanding",
+    "example": "Es necesario contextualizar la obra para comprender su mensaje."
+  },
+  {
+    "word": "reflexionar",
+    "meaning": "to think deeply or carefully about something",
+    "example": "Debemos reflexionar sobre nuestras decisiones antes de actuar."
+  },
+  {
+    "word": "contrastar",
+    "meaning": "to compare in such a way as to emphasize differences",
+    "example": "El estudio pretende contrastar las opiniones de diferentes autores."
+  },
+  {
+    "word": "transformar",
+    "meaning": "to make a thorough or dramatic change in form, appearance, or character",
+    "example": "La tecnología ha transformado la educación en las últimas décadas."
+  },
+  {
+    "word": "coordinar",
+    "meaning": "to arrange or organize in a harmonious way",
+    "example": "Es importante coordinar los esfuerzos del equipo para alcanzar el objetivo."
+  },
+  {
+    "word": "articular",
+    "meaning": "to express or produce a thought clearly and effectively",
+    "example": "Él sabe articular sus ideas de manera que otros las entiendan fácilmente."
+  },
+  {
+    "word": "potenciar",
+    "meaning": "to enhance or increase in power or ability",
+    "example": "El programa fue diseñado para potenciar las habilidades de los estudiantes."
+  },
+  {
+    "word": "consolidar",
+    "meaning": "to make something stronger or more solid",
+    "example": "Necesitamos consolidar nuestra relación con los socios estratégicos."
+  },
+  {
+    "word": "promover",
+    "meaning": "to support or actively encourage a cause or proposal",
+    "example": "La organización trabaja para promover el reciclaje en la comunidad."
+  },
+  {
+    "word": "instruir",
+    "meaning": "to educate or provide direction on how to do something",
+    "example": "Los profesores deben instruir a sus alumnos sobre las técnicas de estudio."
+  },
+  {
+    "word": "asumir",
+    "meaning": "to take on a responsibility or task",
+    "example": "Ella decide asumir el liderazgo del proyecto."
+  },
+  {
+    "word": "prestigiar",
+    "meaning": "to give status or respect to someone or something",
+    "example": "Nombrar a un experto puede prestigiar la actividad."
+  },
+  {
+    "word": "fomentar",
+    "meaning": "to encourage or promote the development of something",
+    "example": "Es crucial fomentar un ambiente de cooperación en el aula."
+  },
+  {
+    "word": "determinar",
+    "meaning": "to establish the specifics or the outcome of something",
+    "example": "El investigador puede determinar las causas del problema a través del análisis."
+  },
+  {
+    "word": "elaborar",
+    "meaning": "to develop or produce something with a specific method or process",
+    "example": "Es importante elaborar un plan antes de comenzar el proyecto."
+  },
+  {
+    "word": "deducir",
+    "meaning": "to infer or conclude information from evidence and reasoning rather than from explicit statements",
+    "example": "Podemos deducir que el experimento fue exitoso por los resultados obtenidos."
+  },
+  {
+    "word": "evaluarse",
+    "meaning": "to assess oneself or the characteristics of something carefully",
+    "example": "Es esencial evaluarse diariamente para mejorar."
+  },
+  {
+    "word": "justificar",
+    "meaning": "to provide valid reasons or explanations for an action or opinion",
+    "example": "El estudiante tuvo que justificar su respuesta durante el debate."
+  },
+  {
+    "word": "caracterizar",
+    "meaning": "to describe the distinctive traits or qualities of something",
+    "example": "La profesora pidió a los alumnos caracterizar los elementos del texto."
+  },
+  {
+    "word": "concluir",
+    "meaning": "to arrive at a final decision or opinion after reasoning",
+    "example": "Podemos concluir que la telenovela refleja la realidad social."
+  },
+  {
+    "word": "modificar",
+    "meaning": "to change or alter something, often to improve or adapt it.",
+    "example": "Decidí modificar mi enfoque después de recibir comentarios."
+  },
+  {
+    "word": "integrar",
+    "meaning": "to combine or bring together different parts into a whole",
+    "example": "En clase discutimos cómo integrar diferentes perspectivas en un ensayo."
+  },
+  {
+    "word": "priorizar",
+    "meaning": "to arrange or deal with in order of importance",
+    "example": "Es crucial priorizar las tareas según sus fechas de entrega."
+  },
+  {
+    "word": "precisar",
+    "meaning": "to specify or clarify something; to define the details more clearly.",
+    "example": "Es importante precisar los objetivos del proyecto antes de comenzar."
+  },
+  {
+    "word": "impartir",
+    "meaning": "to impart or convey knowledge or skills; to teach.",
+    "example": "El profesor va a impartir una clase sobre historia contemporánea."
+  },
+  {
+    "word": "tematizar",
+    "meaning": "to set or develop a theme for discussion or analysis.",
+    "example": "El autor decide tematizar su novela en torno a la búsqueda de identidad."
+  },
+  {
+    "word": "fracturar",
+    "meaning": "to fracture or break something in a physical, metaphorical, or abstract sense.",
+    "example": "El gran terremoto fracturó varios edificios en la ciudad."
+  },
+  {
+    "word": "alimentar",
+    "meaning": "to nourish, support, or contribute to the growth or development of something.",
+    "example": "Es esencial alimentar la creatividad en el aula."
+  },
+  {
+    "word": "cultivar",
+    "meaning": "to cultivate, nurture or develop a skill, quality, or growth of something.",
+    "example": "Debemos cultivar el respeto mutuo entre los estudiantes."
+  },
+  {
+    "word": "desarrollar",
+    "meaning": "to develop, expand or elaborate on an idea, plan, or skill.",
+    "example": "Es importante desarrollar habilidades de pensamiento crítico desde una edad temprana."
+  },
+  {
+    "word": "establecer",
+    "meaning": "to establish, set up, or create a foundation for something.",
+    "example": "El objetivo es establecer un diálogo constante entre alumnos y profesores."
+  },
+  {
+    "word": "diferenciar",
+    "meaning": "to differentiate or distinguish between different elements or concepts.",
+    "example": "Es crucial diferenciar entre causas y efectos en la investigación."
+  },
+  {
+    "word": "asesorar",
+    "meaning": "to advise or counsel someone on a specific matter.",
+    "example": "Es importante asesorar a los estudiantes sobre sus opciones académicas."
+  },
+  {
+    "word": "ilustrar",
+    "meaning": "to explain or clarify a concept through examples or images.",
+    "example": "El maestro usó un gráfico para ilustrar el proceso de la fotosíntesis."
+  },
+  {
+    "word": "anticipar",
+    "meaning": "to foresee or predict something that will happen.",
+    "example": "Es crucial anticipar los posibles problemas antes de iniciar el proyecto."
+  },
+  {
+    "word": "convencer",
+    "meaning": "to persuade someone to believe or do something.",
+    "example": "Necesito convencer a mis amigos de que participen en la actividad."
+  },
+  {
+    "word": "sistematizar",
+    "meaning": "to organize or arrange things methodically.",
+    "example": "Deberíamos sistematizar la información para facilitar el análisis."
+  },
+  {
+    "word": "progresar",
+    "meaning": "to move forward or make advances towards a goal.",
+    "example": "El grupo ha logrado progresar en la investigación del problema."
+  },
+  {
+    "word": "facilitar",
+    "meaning": "to make a process easier or more attainable.",
+    "example": "Estas herramientas ayudarán a facilitar el aprendizaje de los estudiantes."
+  },
+  {
+    "word": "oscilar",
+    "meaning": "to fluctuate or swing back and forth between different points.",
+    "example": "La temperatura oscila entre 15 y 25 grados durante la primavera."
+  },
+  {
+    "word": "avanzar",
+    "meaning": "to progress or move forward in an endeavor or situation.",
+    "example": "Es esencial avanzar en nuestras metas para completar el curso."
+  },
+  {
+    "word": "atribuir",
+    "meaning": "to assign or ascribe a quality or characteristic to someone or something",
+    "example": "El maestro atribuye el éxito del examen a la dedicación de los estudiantes."
+  },
+  {
+    "word": "rigorizar",
+    "meaning": "to make something more rigorous or strict",
+    "example": "Es necesario rigorizar el proceso de evaluación para garantizar resultados más completos."
+  },
+  {
+    "word": "redefinir",
+    "meaning": "to define something again or differently",
+    "example": "El autor decidió redefinir el concepto de justicia en su obra."
+  },
+  {
+    "word": "especificar",
+    "meaning": "to state something clearly and in detail",
+    "example": "Es importante especificar las condiciones del contrato."
+  },
+  {
+    "word": "persuadir",
+    "meaning": "to convince someone to do or believe something",
+    "example": "Logró persuadir a la audiencia con sus argumentos bien fundamentados."
+  },
+  {
+    "word": "acentuar",
+    "meaning": "to emphasize or highlight something",
+    "example": "El profesor acentúa la importancia de la lectura crítica en sus clases."
+  },
+  {
+    "word": "adquirir",
+    "meaning": "to obtain or gain possession of something",
+    "example": "Decidí adquirir nuevos materiales para el proyecto escolar."
+  },
+  {
+    "word": "explicar",
+    "meaning": "to make something clear or easy to understand by describing it in detail",
+    "example": "La ponencia del especialista explica las causas del cambio climático."
+  },
+  {
+    "word": "asimilar",
+    "meaning": "to take in information and understand it thoroughly",
+    "example": "Es importante asimilar los conceptos discutidos en clase para aprobar el examen."
+  },
+  {
+    "word": "destacar",
+    "meaning": "to emphasize or to stand out",
+    "example": "El profesor pidió que destacaran los puntos más importantes del texto."
+  },
+  {
+    "word": "discutir",
+    "meaning": "to argue or discuss a topic in detail",
+    "example": "Vamos a discutir las implicaciones de esta teoría en la próxima clase."
+  },
+  {
+    "word": "contribuir",
+    "meaning": "to provide or add to a common goal or object",
+    "example": "Todos los estudiantes deben contribuir con sus ideas al proyecto grupal."
+  },
+  {
+    "word": "reforzar",
+    "meaning": "to strengthen or support an idea or argument",
+    "example": "Los ejemplos concretos ayudan a reforzar la tesis del ensayo."
+  },
+  {
+    "word": "aproximar",
+    "meaning": "to bring nearer or to calculate an estimate",
+    "example": "El estimador puede aproximar el costo del nuevo proyecto."
+  },
+  {
+    "word": "visualizar",
+    "meaning": "to make something visible or perceptible, often mentally",
+    "example": "Es útil visualizar el tema antes de comenzar a escribir."
+  },
+  {
+    "word": "organizar",
+    "meaning": "to arrange or set up in an orderly way, often relating to events or activities.",
+    "example": "Debemos organizar el evento con anticipación para evitar problemas."
+  },
+  {
+    "word": "implementarse",
+    "meaning": "to be put into effect or action, especially a plan or method.",
+    "example": "Las nuevas políticas se implementarán el próximo mes."
+  },
+  {
+    "word": "reflejar",
+    "meaning": "to show an image or idea; to indicate or express something, typically related to feelings or thoughts.",
+    "example": "El espejo refleja la realidad tal como es."
+  },
+  {
+    "word": "enunciar",
+    "meaning": "to express or state clearly and concisely, particularly in formal settings.",
+    "example": "Ella va a enunciar las reglas del debate antes de comenzar."
+  },
+  {
+    "word": "complementar",
+    "meaning": "to enhance or complete something by adding necessary elements or details.",
+    "example": "Las imágenes ayudan a complementar el texto de la presentación."
+  },
+  {
+    "word": "explorar",
+    "meaning": "to investigate or study in detail, often involving inquiry and discovery.",
+    "example": "Los científicos van a explorar las causas del cambio climático."
+  },
+  {
+    "word": "revisar",
+    "meaning": "to look over carefully; to examine or assess the quality or correctness of something.",
+    "example": "Es fundamental revisar el ensayo antes de entregarlo."
+  },
+  {
+    "word": "optar",
+    "meaning": "to choose or decide on something among alternatives or options.",
+    "example": "Los estudiantes deben optar por una especialización al finalizar los dos primeros años."
+  },
+  {
+    "word": "sintetizar",
+    "meaning": "to combine different elements into a coherent whole; to summarize complex information into simpler forms.",
+    "example": "Es necesario sintetizar la información para facilitar su comprensión."
+  },
+  {
+    "word": "puntualizar",
+    "meaning": "to clarify or specify more precisely, especially a detail in a larger context.",
+    "example": "Es importante puntualizar los aspectos que hemos discutido en la reunión para evitar malentendidos."
+  },
+  {
+    "word": "preguntar",
+    "meaning": "to ask about something in order to obtain information or clarification.",
+    "example": "En clase, es fundamental preguntar si no se entiende algún concepto."
+  },
+  {
+    "word": "distinguir",
+    "meaning": "to recognize or point out the differences between things.",
+    "example": "El profesor enseña a los estudiantes a distinguir entre hechos y opiniones."
+  },
+  {
+    "word": "interpretar",
+    "meaning": "to explain or represent the meaning of information, art, or a performance.",
+    "example": "Los alumnos deben aprender a interpretar textos literarios para comprender mejor su mensaje."
+  },
+  {
+    "word": "participar",
+    "meaning": "to take part or be involved in an activity or event.",
+    "example": "Todos los estudiantes deben participar en el proyecto de grupo para contribuir con sus ideas."
+  },
+  {
+    "word": "enfocar",
+    "meaning": "to direct attention or effort towards a particular aspect or purpose.",
+    "example": "Es necesario enfocar el análisis en las causas del problema."
+  },
+  {
+    "word": "compatibilizar",
+    "meaning": "to make compatible or to adjust to work well together.",
+    "example": "El objetivo es compatibilizar las diferentes opiniones de los miembros del equipo."
+  },
+  {
+    "word": "manifestar",
+    "meaning": "to show or express something, especially feelings, thoughts, or attitudes.",
+    "example": "Ella decidió manifestar su descontento durante la reunión."
+  },
+  {
+    "word": "prevenir",
+    "meaning": "to take action to stop something from happening.",
+    "example": "Es importante prevenir enfermedades con hábitos saludables."
+  },
+  {
+    "word": "valorar",
+    "meaning": "to assess or evaluate the worth or significance of something.",
+    "example": "El maestro va a valorar los trabajos de sus estudiantes mañana."
+  },
+  {
+    "word": "condicionar",
+    "meaning": "to set the conditions or constraints that influence something or someone.",
+    "example": "El tiempo puede condicionar nuestras actividades al aire libre."
+  },
+  {
+    "word": "omitir",
+    "meaning": "to exclude or to leave something out; not to mention something.",
+    "example": "Decidió omitir algunos detalles en su presentación para que fuera más clara."
+  },
+  {
+    "word": "destinar",
+    "meaning": "to allocate or assign something for a specific purpose.",
+    "example": "El gobierno destinará recursos para mejorar la educación en las zonas rurales."
+  },
+  {
+    "word": "imponer",
+    "meaning": "to force or establish something, often a rule, obligation, or tax.",
+    "example": "El alcalde decidió imponer nuevas restricciones para cuidar el medio ambiente."
+  },
+  {
+    "word": "generar",
+    "meaning": "to produce or create something, often in the context of processes or effects.",
+    "example": "La nueva política generará más oportunidades de empleo."
+  },
+  {
+    "word": "expandir",
+    "meaning": "to increase in size, scope, or influence; to spread out.",
+    "example": "La empresa planea expandir sus operaciones a otros mercados internacionales."
+  },
+  {
+    "word": "desempeñar",
+    "meaning": "to carry out or perform a task or role.",
+    "example": "Ella debe desempeñar su papel como representante de la clase."
+  },
+  {
+    "word": "definir",
+    "meaning": "to state the exact meaning or scope of something.",
+    "example": "Es importante definir claramente los términos en el debate."
+  },
+  {
+    "word": "experimentar",
+    "meaning": "to experience or undergo something, usually through direct involvement.",
+    "example": "Los estudiantes van a experimentar un cambio positivo en su aprendizaje."
+  },
+  {
+    "word": "comunicar",
+    "meaning": "to convey information or express ideas effectively.",
+    "example": "El profesor puede comunicar conceptos complejos de manera sencilla."
+  },
+  {
+    "word": "afirmar",
+    "meaning": "to state a fact or belief confidently and forcefully.",
+    "example": "Es necesario afirmar nuestras posiciones en la reunión."
+  },
+  {
+    "word": "razonar",
+    "meaning": "to think, understand, and form judgments logically",
+    "example": "Es importante razonar las decisiones antes de tomarlas."
+  },
+  {
+    "word": "significar",
+    "meaning": "to represent or mean something",
+    "example": "El símbolo que usó significa paz y armonía."
+  },
+  {
+    "word": "exponer",
+    "meaning": "to set forth an idea or argument for consideration",
+    "example": "En la presentación, los estudiantes van a exponer sus hallazgos."
+  },
+  {
+    "word": "iluminar",
+    "meaning": "to provide insight or clarity on a topic",
+    "example": "El estudio busca iluminar la relación entre la salud y la alimentación."
+  },
+  {
+    "word": "modular",
+    "meaning": "to adjust or change parts of a system or idea",
+    "example": "El equipo desea modular su enfoque para mejorar los resultados."
+  },
+  {
+    "word": "redactar",
+    "meaning": "to write or compose a text in a structured manner.",
+    "example": "Es importante redactar bien los ensayos para que sean claros y coherentes."
+  },
+  {
+    "word": "implicitamente",
+    "meaning": "in a way that is suggested but not directly stated.",
+    "example": "Su mensaje implícitamente critica las decisiones del gobierno."
+  },
+  {
+    "word": "desglosar",
+    "meaning": "to break down a concept or subject into detailed parts.",
+    "example": "Voy a desglosar las teorías como complemento a mi presentación."
+  },
+  {
+    "word": "segregar",
+    "meaning": "to separate or divide, often used to denote differentiation.",
+    "example": "El enfoque de este estudio es segregar los tipos de errores en la investigación."
+  },
+  {
+    "word": "estipular",
+    "meaning": "to specify or establish criteria, conditions, or guidelines.",
+    "example": "El contrato estipula claramente las responsabilidades de ambas partes."
+  },
+  {
+    "word": "ratificar",
+    "meaning": "to formally approve or confirm something, especially an agreement or decision.",
+    "example": "El comité decidió ratificar la propuesta discutida en la reunión anterior."
+  },
+  {
+    "word": "delimitar",
+    "meaning": "to define or put a limit on specific areas or concepts.",
+    "example": "Es fundamental delimitar los objetivos del proyecto antes de comenzar."
+  },
+  {
+    "word": "diseminar",
+    "meaning": "to spread or disseminate information widely",
+    "example": "Es importante diseminar los resultados de la investigación para que todos puedan beneficiarse de ellos."
+  },
+  {
+    "word": "refinar",
+    "meaning": "to refine or improve something, often through a process of removing impurities",
+    "example": "El equipo está trabajando para refinar la técnica de producción del nuevo material."
+  },
+  {
+    "word": "concretar",
+    "meaning": "to specify or make something more concrete and definite",
+    "example": "Necesitamos concretar los detalles del proyecto antes de presentarlo."
+  },
+  {
+    "word": "invertir",
+    "meaning": "to invest time or resources into something for a future benefit",
+    "example": "Decidimos invertir en nuestra educación para obtener mejores oportunidades laborales."
+  },
+  {
+    "word": "maldir",
+    "meaning": "to criticize or scold harshly",
+    "example": "Sus compañeros de clase se atrevieron a maldirlo por no participar en el evento."
+  },
+  {
+    "word": "debatir",
+    "meaning": "to debate or discuss different sides of an issue",
+    "example": "El grupo se reunió para debatir sobre las soluciones al problema del cambio climático."
+  },
+  {
+    "word": "enriquecer",
+    "meaning": "to enrich or enhance something, often to improve its quality",
+    "example": "Leer literatura de diferentes culturas puede enriquecer nuestra comprensión del mundo."
+  },
+  {
+    "word": "realizar",
+    "meaning": "to carry out, to make something happen or to take action that accomplishes a task or goal.",
+    "example": "Decidí realizar un proyecto sobre energías renovables."
+  },
+  {
+    "word": "comparar",
+    "meaning": "to examine the similarities and differences between two or more entities.",
+    "example": "Vamos a comparar las diferentes teorías sobre el origen del universo."
+  },
+  {
+    "word": "sustentar",
+    "meaning": "to sustain or support an idea, argument, or position with evidence or reasoning.",
+    "example": "Es fundamental sustentar nuestras afirmaciones con datos concretos."
+  },
+  {
+    "word": "evocar",
+    "meaning": "to call to mind or to bring forth emotions, memories, or ideas through expression.",
+    "example": "El poema evoca recuerdos de mi infancia muy entrañables."
+  },
+  {
+    "word": "desafiar",
+    "meaning": "to challenge someone to do something or to confront an obstacle.",
+    "example": "Los estudiantes decidieron desafiar sus propios límites y enfrentar un nuevo reto."
+  },
+  {
+    "word": "intervenir",
+    "meaning": "to take part or become involved in a situation or process to alter its course or outcome.",
+    "example": "El profesor tuvo que intervenir en la discusión para mediar entre las partes."
+  },
+  {
+    "word": "reivindicar",
+    "meaning": "to claim or assert a right, entitlement, or position, often in a defensive manner.",
+    "example": "Los ciudadanos salieron a la calle para reivindicar sus derechos."
+  },
+  {
+    "word": "adoptar",
+    "meaning": "to take up or accept a new idea, method, or strategy, often formally.",
+    "example": "La universidad decidió adoptar un nuevo enfoque en la enseñanza."
+  },
+  {
+    "word": "validar",
+    "meaning": "to confirm or support the correctness or truth of something",
+    "example": "Es importante validar los resultados del experimento a través de otros estudios."
+  },
+  {
+    "word": "formalizar",
+    "meaning": "to make something official or structured, typically in terms of procedures or agreements",
+    "example": "Necesitamos formalizar el acuerdo antes de proceder con el proyecto."
+  },
+  {
+    "word": "proporcionar",
+    "meaning": "to provide or supply something that is necessary or useful",
+    "example": "La bibliografía proporcionará herramientas útiles para la investigación."
+  },
+  {
+    "word": "diseñar",
+    "meaning": "to plan or create something with a specific purpose, often used in context with projects, objects, or plans",
+    "example": "Decidí diseñar un plan de estudio para mejorar mis calificaciones."
+  },
+  {
+    "word": "resaltar",
+    "meaning": "to highlight or make something stand out.",
+    "example": "Es importante resaltar los aspectos positivos en una evaluación."
+  },
+  {
+    "word": "comprometer",
+    "meaning": "to commit or engage in a responsibility or obligation.",
+    "example": "Ella no quiere comprometer sus ideales por una oferta de trabajo."
+  },
+  {
+    "word": "proclamar",
+    "meaning": "to proclaim or announce officially.",
+    "example": "El gobierno decidió proclamar el nuevo estado de emergencia."
+  },
+  {
+    "word": "interceptar",
+    "meaning": "to intercept or stop something in its course.",
+    "example": "La policía logró interceptar el tráfico de drogas en la frontera."
+  },
+  {
+    "word": "contraponer",
+    "meaning": "to contrast or set against something else.",
+    "example": "Es útil contraponer diferentes teorías para llegar a una conclusión informada."
+  },
+  {
+    "word": "efervescente",
+    "meaning": "characterized by excitement or enthusiasm, often in a tangible or visible way.",
+    "example": "Su personalidad efervescente hizo que las reuniones fueran más dinámicas."
+  },
+  {
+    "word": "evidenciar",
+    "meaning": "to make evident or clear.",
+    "example": "Los datos evidencian la necesidad de cambios en la política pública."
+  },
+  {
+    "word": "maximizar",
+    "meaning": "to make the most of something; to increase something to its fullest potential.",
+    "example": "Debemos maximizar los recursos disponibles para el proyecto."
+  },
+  {
+    "word": "persista",
+    "meaning": "to continue resolutely despite difficulties",
+    "example": "Es fundamental que persista en sus estudios a pesar de los obstáculos."
+  },
+  {
+    "word": "suscitar",
+    "meaning": "to provoke or initiate a response or reaction",
+    "example": "El discurso del autor logró suscitar un gran interés entre los jóvenes."
+  },
+  {
+    "word": "denotar",
+    "meaning": "to indicate or signify explicitly",
+    "example": "El uso de ciertos términos puede denotar un cambio en el enfoque del tema."
+  },
+  {
+    "word": "consolar",
+    "meaning": "to comfort someone in distress",
+    "example": "Traté de consolar a mi amigo después de recibir la mala noticia."
+  },
+  {
+    "word": "emprender",
+    "meaning": "to begin or undertake a project or task",
+    "example": "Decidí emprender un nuevo viaje de estudios en el extranjero."
+  },
+  {
+    "word": "navegar",
+    "meaning": "to sail or navigate through a body of water or experience",
+    "example": "Es interesante aprender a navegar las complejidades del derecho."
+  },
+  {
+    "word": "transmitir",
+    "meaning": "to convey or communicate information or emotions",
+    "example": "La película logra transmitir un mensaje poderoso sobre la paz."
+  },
+  {
+    "word": "resuena",
+    "meaning": "to resonate or produce a lasting impact",
+    "example": "Sus palabras resuenan en mí mucho después de escucharlas."
+  },
+  {
+    "word": "presentar",
+    "meaning": "To show, introduce, or deliver something to an audience.",
+    "example": "Voy a presentar mi proyecto en la próxima reunión."
+  },
+  {
+    "word": "construir",
+    "meaning": "To build or assemble something.",
+    "example": "Ellos quieren construir una casa ecológica en su barrio."
+  },
+  {
+    "word": "combinar",
+    "meaning": "To mix different elements together.",
+    "example": "Es importante combinar los ingredientes en el orden correcto."
+  },
+  {
+    "word": "expedir",
+    "meaning": "To issue or send out formally.",
+    "example": "La escuela decidió expedir certificados de asistencia a los estudiantes."
+  },
+  {
+    "word": "compenetrar",
+    "meaning": "To penetrate or deeply understand others' feelings or thoughts.",
+    "example": "Es esencial compenetrar las emociones de los colegas para trabajar en equipo."
+  },
+  {
+    "word": "teorizar",
+    "meaning": "To develop or propose theories on a subject.",
+    "example": "Los científicos van a teorizar sobre cómo mejorar este proceso."
+  },
+  {
+    "word": "materializar",
+    "meaning": "To make something tangible or bring something into reality.",
+    "example": "Sus ideas finalmente se materializaron en un proyecto exitoso."
+  },
+  {
+    "word": "fundamentar",
+    "meaning": "To base or ground something on a foundation of reasoning or evidence.",
+    "example": "Es necesario fundamentar tu opinión en datos sólidos."
+  },
+  {
+    "word": "conceptualizar",
+    "meaning": "To form a concept or idea of something.",
+    "example": "Es importante conceptualizar los problemas antes de buscar soluciones."
+  },
+  {
+    "word": "interpelar",
+    "meaning": "To question or call upon someone, often in a formal context.",
+    "example": "El abogado decidió interpelar al testigo durante el juicio."
+  },
+  {
+    "word": "demandar",
+    "meaning": "To require or ask for something in a formal context, often legally.",
+    "example": "Decidí demandar a la empresa por incumplimiento de contrato."
+  },
+  {
+    "word": "reformar",
+    "meaning": "To change or improve something by alteration or restructuring.",
+    "example": "El gobierno propone reformar las leyes de educación para mejorar el sistema."
+  },
+  {
+    "word": "coherenciar",
+    "meaning": "To make something coherent, to connect ideas logically.",
+    "example": "La presentación necesita coherenciar mejor sus argumentos."
+  },
+  {
+    "word": "divulgar",
+    "meaning": "To make something known or public, especially information or knowledge.",
+    "example": "La periodista busca Divulgar información sobre el escándalo financiero."
+  },
+  {
+    "word": "reinterpretar",
+    "meaning": "To interpret again or differently, particularly in a fresh or new way.",
+    "example": "El artista decidió reinterpretar el clásico para atraer a nuevos espectadores."
+  },
+  {
+    "word": "asincronizar",
+    "meaning": "To separate events or actions in time, causing them to happen independently.",
+    "example": "Necesitamos asincronizar las tareas para evitar conflictos de programación."
+  },
+  {
+    "word": "interactuar",
+    "meaning": "to act upon or influence each other",
+    "example": "Los estudiantes deben interactuar más en las actividades grupales."
+  },
+  {
+    "word": "conectar",
+    "meaning": "to join or seize together, to relate ideas or things",
+    "example": "Es fundamental conectar los conceptos para entender mejor el tema."
+  },
+  {
+    "word": "distorsionar",
+    "meaning": "to twist or misrepresent facts or truth",
+    "example": "No debes distorsionar la información en tu presentación."
+  },
+  {
+    "word": "equilibrar",
+    "meaning": "to bring into or maintain a state of equilibrium",
+    "example": "Debemos equilibrar el trabajo con momentos de descanso."
+  },
+  {
+    "word": "cuestionar",
+    "meaning": "to interrogate or challenge the validity of something",
+    "example": "Es importante cuestionar las afirmaciones que no tienen pruebas."
+  },
+  {
+    "word": "idealizar",
+    "meaning": "to conceive of something as perfect or better than it is in reality",
+    "example": "Algunas personas tienden a idealizar el pasado."
+  },
+  {
+    "word": "optimizar",
+    "meaning": "to make the best or most effective use of a resource.",
+    "example": "Debemos optimizar nuestros recursos para mejorar la productividad."
+  },
+  {
+    "word": "deconstruir",
+    "meaning": "to analyze something in a detailed or critical way, often to challenge established norms",
+    "example": "El propósito de la obra es deconstruir el concepto de belleza."
+  },
+  {
+    "word": "aprobar",
+    "meaning": "to express a favorable opinion or consent; to endorse",
+    "example": "El director va a aprobar el nuevo currículo escolar."
+  },
+  {
+    "word": "filtrarse",
+    "meaning": "to be passed through or emerge after undergoing separation; to infiltrate information",
+    "example": "La noticia se filtró a los medios antes de ser anunciada oficialmente."
+  },
+  {
+    "word": "indagar",
+    "meaning": "to inquire or investigate in depth",
+    "example": "Los estudiantes deben indagar sobre los diferentes matices de la literatura en su ensayo."
+  },
+  {
+    "word": "conceder",
+    "meaning": "to grant or confess",
+    "example": "Es importante conceder que hay múltiples perspectivas sobre este asunto."
+  },
+  {
+    "word": "expulsar",
+    "meaning": "to expel or remove forcefully",
+    "example": "El consejo decidió expulsar a los miembros que no cumplieran con las reglas."
+  },
+  {
+    "word": "considerar",
+    "meaning": "to consider or take into account",
+    "example": "Antes de tomar una decisión, debemos considerar todas las opciones posibles."
+  },
+  {
+    "word": "proseguir",
+    "meaning": "to continue or proceed",
+    "example": "Después del interludio, decidimos proseguir con la presentación."
+  },
+  {
+    "word": "depender",
+    "meaning": "to depend or rely on",
+    "example": "La cantidad de recursos que necesitas dependerá del alcance de tu investigación."
+  },
+  {
+    "word": "habilitar",
+    "meaning": "to enable or empower",
+    "example": "El gobierno quiere habilitar a más jóvenes para que se involucren en la política."
+  },
+  {
+    "word": "motivar",
+    "meaning": "to motivate or inspire action",
+    "example": "Es fundamental motivar a los alumnos para que se interesen en sus estudios."
+  },
+  {
+    "word": "trascender",
+    "meaning": "to transcend or go beyond limits",
+    "example": "Ese autor logra trascender las preocupaciones de su época a través de su obra."
+  },
+  {
+    "word": "confirmar",
+    "meaning": "to establish the truth or correctness of something",
+    "example": "Necesitamos confirmar los resultados antes de publicar el informe."
+  },
+  {
+    "word": "producir",
+    "meaning": "to create or generate something",
+    "example": "La fábrica tiene la capacidad de producir mil unidades diarias."
+  },
+  {
+    "word": "orientar",
+    "meaning": "to guide or direct someone or something",
+    "example": "Es importante orientar a los estudiantes en la elección de sus carreras."
+  },
+  {
+    "word": "suscribir",
+    "meaning": "to agree to an opinion or term",
+    "example": "Ella decidió suscribir al proyecto debido a su relevancia."
+  },
+  {
+    "word": "reconocer",
+    "meaning": "to identify or acknowledge something or someone",
+    "example": "Es crucial reconocer los esfuerzos de todo el equipo."
+  },
+  {
+    "word": "realzar",
+    "meaning": "to enhance or bring more attention to something",
+    "example": "El artista usó colores brillantes para realzar la belleza de su obra."
+  },
+  {
+    "word": "impulsar",
+    "meaning": "to drive or promote the development of something",
+    "example": "La organización busca impulsar proyectos que mejoren la educación en las zonas rurales."
+  },
+  {
+    "word": "eliminar",
+    "meaning": "to remove or get rid of something",
+    "example": "El plan del gobierno es eliminar la pobreza en la región para el año 2030."
+  },
+  {
+    "word": "reclutar",
+    "meaning": "to recruit or enlist individuals for a specific purpose",
+    "example": "La empresa decidió reclutar nuevos talentos para su equipo de trabajo."
+  },
+  {
+    "word": "estimular",
+    "meaning": "to stimulate or encourage activity or growth",
+    "example": "El objetivo del taller es estimular la creatividad entre los jóvenes artistas."
+  },
+  {
+    "word": "verificar",
+    "meaning": "to verify or confirm the accuracy of something",
+    "example": "Es esencial verificar los datos antes de incluirlos en el informe."
+  },
+  {
+    "word": "además",
+    "meaning": "used to add additional information or points, similar to 'furthermore' or 'in addition'.",
+    "example": "Además de estudiar, también trabajo a tiempo parcial."
+  },
+  {
+    "word": "subsidiar",
+    "meaning": "to provide financial assistance or support, often in the form of a subsidy.",
+    "example": "El gobierno decidió subsidiar las cuentas de luz para los hogares de bajos ingresos."
+  },
+  {
+    "word": "condenar",
+    "meaning": "to officially declare someone as guilty and punish them for a crime or wrongdoing.",
+    "example": "El tribunal decidió condenar al acusado a cinco años de prisión."
+  },
+  {
+    "word": "iniciar",
+    "meaning": "to start or begin a particular process or activity.",
+    "example": "Decidimos iniciar un nuevo proyecto de investigación el mes pasado."
+  },
+  {
+    "word": "cooperar",
+    "meaning": "to work together with others to achieve a common goal or outcome.",
+    "example": "Las dos organizaciones decidieron cooperar en el evento benéfico."
+  },
+  {
+    "word": "conversar",
+    "meaning": "to engage in spoken exchange of thoughts, ideas, or feelings with others.",
+    "example": "Cada semana, ellos se reúnen para conversar sobre distintos temas."
+  },
+  {
+    "word": "lograr",
+    "meaning": "to achieve or attain a specific goal or desired outcome.",
+    "example": "Ella logró obtener una beca para su universidad."
+  },
+  {
+    "word": "difundir",
+    "meaning": "to spread or disseminate information, ideas, or health resources.",
+    "example": "Es importante difundir la información sobre la salud en la comunidad."
+  },
+  {
+    "word": "sobrepasar",
+    "meaning": "to exceed or surpass a limit or goal.",
+    "example": "Esfuérzate por sobrepasar tus propios límites."
+  },
+  {
+    "word": "adaptar",
+    "meaning": "to modify or adjust to new conditions or environments.",
+    "example": "Es fundamental adaptar nuestro enfoque a las necesidades del proyecto."
+  },
+  {
+    "word": "aclarar",
+    "meaning": "to clarify or make something clear and understandable.",
+    "example": "El maestro tuvo que aclarar algunos conceptos difíciles durante la clase."
+  },
+  {
+    "word": "promulgar",
+    "meaning": "to officially announce or put into effect a rule or law.",
+    "example": "El gobierno decidió promulgar una nueva Ley."
+  },
+  {
+    "word": "cohesionar",
+    "meaning": "to unite or bring together different parts to work as a whole.",
+    "example": "El evento sirvió para cohesionar al grupo de trabajo y fortalecer relaciones."
+  },
+  {
+    "word": "avaliar",
+    "meaning": "to assess or evaluate the quality or effectiveness of something.",
+    "example": "Los profesores deben avaliar el rendimiento de los estudiantes a domicilio."
+  },
+  {
+    "word": "indispensable",
+    "meaning": "absolutely necessary or essential.",
+    "example": "La educación es un elemento indispensable para el desarrollo de una sociedad."
+  },
+  {
+    "word": "constratar",
+    "meaning": "to build or contribute to a type of structure or argument.",
+    "example": "Es importante relativizar la información y contrastar diferentes perspectivas antes de llegar a una conclusión."
+  },
+  {
+    "word": "recuperar",
+    "meaning": "to regain or restore something lost or mislaid.",
+    "example": "Esperamos recuperar la confianza del público tras la crisis."
+  },
+  {
+    "word": "adherir",
+    "meaning": "to stick to or support a particular principle or belief.",
+    "example": "Debes adherir a las normas del grupo para tener éxito."
+  },
+  {
+    "word": "informar",
+    "meaning": "to provide knowledge or news about something.",
+    "example": "El periódico debe informar sobre los sucesos del día con rigurosidad."
+  }
+]
